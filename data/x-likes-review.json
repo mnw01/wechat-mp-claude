@@ -1,0 +1,287 @@
+{
+  "2026-12-07/2124712503662047253-1.jpg": {
+    "status": "rejected",
+    "reason": "explicit",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2124712503662047253-2.jpg": {
+    "status": "used",
+    "job": "2026-12-07-card-x",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2124712503662047253-3.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2124712503662047253-4.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2127198427104874707-1.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128359826761658699-1.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128498698376343585-1.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128598538687070354-1.jpg": {
+    "status": "used",
+    "job": "2026-12-07-card-x",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128672598380949752-1.jpg": {
+    "status": "rejected",
+    "reason": "explicit",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128672598380949752-2.jpg": {
+    "status": "rejected",
+    "reason": "explicit",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128709926738665777-1.jpg": {
+    "status": "rejected",
+    "reason": "explicit",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128709926738665777-2.jpg": {
+    "status": "rejected",
+    "reason": "explicit",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128762738453447071-1.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128799065236210085-1.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128799065236210085-2.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128799065236210085-3.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128828778386423847-1.jpg": {
+    "status": "rejected",
+    "reason": "explicit",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128828778386423847-2.jpg": {
+    "status": "rejected",
+    "reason": "explicit",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128828778386423847-3.jpg": {
+    "status": "used",
+    "job": "2026-12-07-card-x",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128828778386423847-4.jpg": {
+    "status": "rejected",
+    "reason": "explicit",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128832186946351129-1.jpg": {
+    "status": "rejected",
+    "reason": "low-quality",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128838591757369369-1.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128838591757369369-2.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128841922638692786-1.jpg": {
+    "status": "rejected",
+    "reason": "explicit",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128860996991324241-1.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128860996991324241-2.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128860996991324241-3.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128860996991324241-4.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128860996991324241-5.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128860996991324241-6.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128866769196757171-1.jpg": {
+    "status": "rejected",
+    "reason": "explicit",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128881473604423891-1.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128881473604423891-10.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128881473604423891-11.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128881473604423891-12.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128881473604423891-13.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128881473604423891-14.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128881473604423891-15.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128881473604423891-16.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128881473604423891-17.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128881473604423891-18.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128881473604423891-19.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128881473604423891-2.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128881473604423891-20.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128881473604423891-3.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128881473604423891-4.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128881473604423891-5.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128881473604423891-6.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128881473604423891-7.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128881473604423891-8.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128881473604423891-9.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128990572954476844-1.jpg": {
+    "status": "rejected",
+    "reason": "explicit",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128995263175901327-1.jpg": {
+    "status": "rejected",
+    "reason": "explicit",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2128995263175901327-2.jpg": {
+    "status": "used",
+    "job": "2026-12-07-card-x",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2129024615506977230-1.jpg": {
+    "status": "rejected",
+    "reason": "explicit",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2129505795842924891-1.jpg": {
+    "status": "rejected",
+    "reason": "not-photo",
+    "at": "2026-12-07"
+  },
+  "2026-12-07/2129580429883986170-1.jpg": {
+    "status": "rejected",
+    "reason": "explicit",
+    "at": "2026-12-07"
+  }
+}
