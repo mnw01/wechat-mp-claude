@@ -7,11 +7,10 @@
 | 时间 | 在哪 | 做什么 |
 |---|---|---|
 | 每天 05:17（Actions 常延迟几十分钟） | GitHub Actions `fetch-trending` | 抓 Trending → 提交 `data/candidates-YYYY-MM-DD.json`；失败则提交 `data/fetch-failed-YYYY-MM-DD.txt` |
-| 每天 05:47 | GitHub Actions `fetch-x-likes` | 抓自己 X 最近点赞里的照片 → 提交 `inbox/x-likes/YYYY-MM-DD/`；失败则提交 `data/x-likes-failed-YYYY-MM-DD.txt` |
 | 每天 06:37 | 云端「公众号日更·写稿」 | 读候选 → 按 wechat-daily 写稿 → 提交到 `outbox/` |
 | 每周日 06:13 | 云端「公众号周刊·写稿」 | 按 wechat-weekly 搜集+写稿 → 提交到 `outbox/` |
 | 每天 06:52 | 云端「公众号图文卡片·写稿」 | 从 X 点赞图池挑图写卡片（见下文「图文卡片：X 点赞图」）；池里合格图不足 3 张就不写 |
-| 每天 07:40 | 本机计划任务 `wechat-daily` | `scripts\run-push.cmd`：git pull → `push-outbox.js` 推草稿 → 提交 `outbox/<id>.result.json` 并 git push |
+| 每天 07:40 | 本机计划任务 `wechat-daily` | `scripts\run-push.cmd`：git pull → `push-outbox.js` 推草稿 → `fetch-x-likes.js` 用本机浏览器抓 X 点赞新图进 `inbox/x-likes/<日期>/`（失败写 `data/x-likes-failed-<日期>.txt`）→ 提交并 git push |
 | 每天 08:07 | 云端「公众号·推送结果核对」 | git pull，读当天 result，汇报推没推、推的什么 |
 
 - 抓取放在 Actions：云端会话出网代理不放行 github.com/trending；raw.githubusercontent.com 可用。
@@ -65,7 +64,7 @@
 
 ## 图文卡片：X 点赞图
 
-图片由 Actions 抓进仓库 `inbox/x-likes/<日期>/`，每个日期目录有 `manifest.json`（作者、推文链接、文字）。X 标了 possibly_sensitive 的帖子抓取时已整条丢掉，同一张图（sha256 相同）只会存一次。
+图片由本机每天 07:40 推送后用浏览器抓进仓库 `inbox/x-likes/<日期>/`（所以当天抓的图次日写稿才用上），每个日期目录有 `manifest.json`（作者、推文链接、文字）。X 加了敏感内容遮罩的帖子抓取时已整条丢掉，同一张图（sha256 相同）只会存一次。图池空了且最近有 `data/x-likes-failed-*.txt`，在汇报里带上那份报错（多半是 X 登录失效，要用户在本机重新登录）。
 
 **图池** = `inbox/x-likes/*/` 下所有 jpg，减去 `data/x-likes-review.json` 里已有记录的（used = 用过，rejected = 被过滤）。
 

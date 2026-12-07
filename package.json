@@ -7,6 +7,11 @@
   },
   "scripts": {
     "fetch": "node scripts/fetch-trending.js",
-    "check": "node scripts/check-wechat-token.js"
+    "check": "node scripts/check-wechat-token.js",
+    "x-login": "node scripts/fetch-x-likes.js --login",
+    "x-likes": "node scripts/fetch-x-likes.js"
+  },
+  "dependencies": {
+    "playwright-core": "^1.49.0"
   }
 }

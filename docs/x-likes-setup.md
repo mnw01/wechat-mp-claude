@@ -1,38 +1,51 @@
-# X 点赞图 → 图文卡片：一次性配置
+# X 点赞图 → 图文卡片：本机一次性配置
 
-## 你需要准备的
+抓取在你自己的电脑上跑：用一个专用的浏览器配置登录 X，每天 07:40 推送完后，无头打开你的点赞页，慢慢滚几屏，把新点赞里的照片存进仓库。不用 X API，不花钱。
 
-| 项 | 在哪弄 | 说明 |
-|---|---|---|
-| X 开发者账号 + 一个 App | https://console.x.com | 用你自己的 X 账号登录开通 |
-| 按量付费额度 | console.x.com → Billing | 读自己的点赞属于 Owned Reads，$0.001/条；每天读 30 条 ≈ $0.9/月 |
-| App 权限 | App → User authentication settings | 至少 Read |
-| 4 个密钥 | App → Keys and tokens | Consumer Key/Secret（API Key/Secret）+ 你自己的 Access Token/Secret（点 Generate；改权限后要重新生成） |
+**风险（已知、已接受）**：浏览器自动化违反 X 服务条款，账号有被限流或封禁的可能；X 改版或登录过期时抓取会失败，需要修或重新登录。
 
-Access Token 是「App 所有者本人」的 OAuth 1.0a 令牌，不会过期，Actions 里直接用，不需要刷新。
+## 一次性配置（在本机仓库目录打开 PowerShell）
 
-## 放进 GitHub（不要发到对话里）
+```powershell
+cd 你的仓库目录            # run-push.cmd 所在仓库的根目录
+git pull
+npm install                # 装 playwright-core（不下载浏览器，直接用系统自带的 Edge）
+node scripts/fetch-x-likes.js --login
+```
 
-仓库 → Settings → Secrets and variables → Actions → New repository secret，建 4 个：
+最后一条会弹出一个 Edge 窗口：在里面登录你的 X 账号，看到首页时间线后**直接关掉窗口**。登录态保存在 `%USERPROFILE%\.wechat-mp\x-profile`，和你平时用的浏览器互不影响，也不进仓库。
 
-- `X_API_KEY`
-- `X_API_SECRET`
-- `X_ACCESS_TOKEN`
-- `X_ACCESS_SECRET`
+试跑一次（显示窗口，只列出不下载）：
 
-`X_USER_ID` 可选，不填就从 Access Token 的数字前缀取。
+```powershell
+node scripts/fetch-x-likes.js --headed --dry-run --no-jitter
+```
 
-## 验证
+能看到它打开点赞页、慢慢往下滚，最后输出一行 `{"ok":true,...}` 就说明好了。之后不用做别的，07:40 的计划任务会自动跑。
 
-Actions → fetch-x-likes → Run workflow。成功会提交 `inbox/x-likes/<今天>/` 和 `data/x-likes-state.json`；失败会提交 `data/x-likes-failed-<今天>.txt`，里面有原始报错（401 = 密钥不对，402/403 = 没额度或权限不够）。
+## 出问题时
 
-第一次只看最近 30 条点赞，不回溯更早的。想一次多抓点可以本地跑 `node scripts/fetch-x-likes.js --max=100`（要先在环境变量里设好 4 个密钥）。
+| 现象 | 处理 |
+|---|---|
+| 报错「X 登录已失效」 | 重新跑 `node scripts/fetch-x-likes.js --login` |
+| 报错「没装 Playwright」 | 在仓库目录 `npm install` |
+| 找不到 Edge | 设环境变量 `X_BROWSER_CHANNEL=chrome` 改用 Chrome |
+| 点赞页没加载出帖子 | 可能是限流或 X 改版；先 `--headed` 看一眼页面 |
+
+失败时会提交 `data/x-likes-failed-<日期>.txt`，云端写稿任务汇报时会带上。
+
+## 降低风控做了什么
+
+- 每天只跑一次，开跑前随机等 0-3 分钟
+- 只看最近的点赞（默认最多 40 条），连续碰到 8 条已经看过的就停
+- 每次滚动距离随机，间隔 3-8 秒；图片逐张下载，间隔 1-3 秒
+- 用固定的专用浏览器配置和真实的 Edge，不每次换新指纹
 
 ## 流程
 
-1. 05:47 Actions 抓新点赞里的照片（X 标记敏感的帖子整条跳过；同图去重）
-2. 06:52 云端写稿：看图过滤（疑似未成年、裸露露骨、非真人照片一律不用），挑 3-6 张写一篇，不足 3 张就攒到明天
-3. 07:40 本机推草稿箱（图片从仓库里取，上传为微信素材）
+1. 07:40 本机推送完，抓新点赞里的照片（带敏感遮罩的帖子整条跳过；同图去重）
+2. 次日 06:52 云端写稿：看图过滤（疑似未成年、裸露露骨、不是真人照片一律不用），挑 3-6 张写一篇，不足 3 张就攒着
+3. 次日 07:40 本机推草稿箱（图片从仓库里取，上传为微信素材）
 4. 你在公众号后台核对后自己发布
 
 细节见 `docs/cloud-mode.md`「图文卡片：X 点赞图」。

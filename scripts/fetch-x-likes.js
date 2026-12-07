@@ -2,185 +2,218 @@
 'use strict';
 
 /**
- * 抓取自己 X 账号最近点赞的帖子里的照片，存进仓库给「图文卡片」写稿用。
- * 由 GitHub Actions（.github/workflows/fetch-x-likes.yml）每天跑一次。
+ * 用本机浏览器（Playwright + Edge）打开你自己的 X 点赞页，抓新点赞里的照片存进仓库，给「图文卡片」写稿用。
+ * 本机 run-push.cmd 每天推送完顺带跑一次；抓到的图第二天 06:52 写稿时进图池。
  *
  * 用法：
- *   node scripts/fetch-x-likes.js              抓最近点赞（默认 30 条）
- *   node scripts/fetch-x-likes.js --max=50     一次最多看多少条点赞（5-100）
- *   node scripts/fetch-x-likes.js --dry-run    只打印将要下载的图，不下载不写状态
+ *   node scripts/fetch-x-likes.js --login      首次：弹出浏览器窗口，你手动登录 X，登录好后关掉窗口
+ *   node scripts/fetch-x-likes.js              日常：无头打开点赞页，慢速滚动，抓新图
+ *   node scripts/fetch-x-likes.js --headed     日常抓取但显示窗口（排查用）
+ *   node scripts/fetch-x-likes.js --max=40     最多看多少条点赞（默认 40）
+ *   node scripts/fetch-x-likes.js --dry-run    只列出将要下载的图，不下载不写状态
  *
- * 凭证（环境变量，来自 Actions secrets，绝不进仓库）：
- *   X_API_KEY / X_API_SECRET           应用的 Consumer Key / Secret
- *   X_ACCESS_TOKEN / X_ACCESS_SECRET   你自己账号的 Access Token / Secret（开发者后台直接生成，不会过期）
- *   X_USER_ID                          可选；不填则从 Access Token 的「数字-」前缀取
+ * 登录态：存在专用浏览器配置目录 %USERPROFILE%\.wechat-mp\x-profile（可用 X_PROFILE_DIR 改），
+ * 不碰你平时用的 Chrome/Edge 配置，也不进仓库。
+ * 浏览器：默认用系统自带的 Edge（channel=msedge），可用 X_BROWSER_CHANNEL=chrome 改。
  *
- * 用 OAuth 1.0a 用户上下文调 GET /2/users/:id/liked_tweets。按量计费下读自己的数据属于
- * Owned Reads（$0.001/条，2026-12 核实），每天 30 条约 $0.03。
+ * 降低风控：每天只跑一次；开跑前随机等 0-3 分钟；只看最近一屏一屏的点赞，碰到连续已见过的就停；
+ * 每次滚动距离和间隔都随机（3-8 秒）；图片用同一浏览器会话按普通请求下载，间隔 1-3 秒。
  *
  * 输出：
- *   inbox/x-likes/<北京日期>/<推文id>-<序号>.jpg
- *   inbox/x-likes/<北京日期>/manifest.json   每张图的来源（作者、推文链接、文字、sensitive 标记）
- *   data/x-likes-state.json                  已见过的推文 id + 图片 sha256（去重，含跨推文的同图）
+ *   inbox/x-likes/<北京日期>/<推文id>-<序号>.jpg + manifest.json
+ *   data/x-likes-state.json   已见过的推文 id + 图片 sha256（去重，含跨推文的同图）
+ *   最后一行 stdout 是 JSON 结果（ok/error），失败时 run-push.cmd 会写 data/x-likes-failed-<日期>.txt
  *
- * 自动过滤（抓取阶段能做的部分）：X 标记 possibly_sensitive 的帖子整条不抓；只要 type=photo。
- * 人物年龄、裸露等看图判断由写稿环节做（见 docs/cloud-mode.md「图文卡片」）。
+ * 自动过滤（抓取阶段）：带敏感内容遮罩的帖子整条跳过；只要 pbs.twimg.com/media 的照片（不要视频封面、头像）。
+ * 人物年龄、裸露等看图判断由写稿环节做（见 docs/cloud-mode.md「图文卡片：X 点赞图」）。
  */
 
 const fs = require('fs');
+const os = require('os');
 const path = require('path');
 const crypto = require('crypto');
 const { localDate, readJson, writeJson, PROJECT_ROOT, DATA_DIR } = require('../lib/env');
 
 const STATE_FILE = path.join(DATA_DIR, 'x-likes-state.json');
 const INBOX = path.join(PROJECT_ROOT, 'inbox', 'x-likes');
+const PROFILE_DIR = process.env.X_PROFILE_DIR || path.join(os.homedir(), '.wechat-mp', 'x-profile');
+const CHANNEL = process.env.X_BROWSER_CHANNEL || 'msedge';
 const MAX_SEEN = 5000;
+const STOP_AFTER_SEEN = 8; // 连续碰到这么多条已见过的点赞就停
 
 function arg(name, fallback) {
   const hit = process.argv.find(v => v.startsWith(`--${name}=`));
   return hit ? hit.slice(name.length + 3) : fallback;
 }
-const DRY_RUN = process.argv.includes('--dry-run');
+const flag = name => process.argv.includes(`--${name}`);
+const DRY_RUN = flag('dry-run');
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const rand = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
 
-function requireEnv(name) {
-  const v = (process.env[name] || '').trim();
-  if (!v) throw new Error(`缺少环境变量 ${name}（在仓库 Settings → Secrets and variables → Actions 里配置）`);
-  return v;
+function loadPlaywright() {
+  for (const name of ['playwright-core', 'playwright']) {
+    try { return require(name); } catch {}
+  }
+  throw new Error('没装 Playwright：在仓库目录运行 npm install');
 }
 
-// RFC 3986 编码（OAuth 1.0a 要求）
-function pct(s) {
-  return encodeURIComponent(String(s)).replace(/[!'()*]/g, c => '%' + c.charCodeAt(0).toString(16).toUpperCase());
-}
-
-function oauthHeader(method, url, query, creds) {
-  const oauth = {
-    oauth_consumer_key: creds.apiKey,
-    oauth_nonce: crypto.randomBytes(16).toString('hex'),
-    oauth_signature_method: 'HMAC-SHA1',
-    oauth_timestamp: Math.floor(Date.now() / 1000).toString(),
-    oauth_token: creds.accessToken,
-    oauth_version: '1.0',
+async function openContext(headless) {
+  const { chromium } = loadPlaywright();
+  fs.mkdirSync(PROFILE_DIR, { recursive: true });
+  const opts = {
+    headless,
+    viewport: { width: rand(1240, 1400), height: rand(820, 960) },
+    locale: 'zh-CN',
+    timezoneId: 'Asia/Shanghai',
+    args: ['--disable-blink-features=AutomationControlled'],
   };
-  const all = { ...query, ...oauth };
-  const paramStr = Object.keys(all).sort().map(k => `${pct(k)}=${pct(all[k])}`).join('&');
-  const base = [method.toUpperCase(), pct(url), pct(paramStr)].join('&');
-  const key = `${pct(creds.apiSecret)}&${pct(creds.accessSecret)}`;
-  oauth.oauth_signature = crypto.createHmac('sha1', key).update(base).digest('base64');
-  return 'OAuth ' + Object.keys(oauth).sort().map(k => `${pct(k)}="${pct(oauth[k])}"`).join(', ');
+  if (process.env.X_BROWSER_PATH) opts.executablePath = process.env.X_BROWSER_PATH;
+  else if (CHANNEL !== 'bundled') opts.channel = CHANNEL;
+  return chromium.launchPersistentContext(PROFILE_DIR, opts);
 }
 
-async function xGet(endpoint, query, creds) {
-  const url = `https://api.x.com${endpoint}`;
-  const qs = Object.keys(query).map(k => `${pct(k)}=${pct(query[k])}`).join('&');
-  const res = await fetch(`${url}?${qs}`, { headers: { Authorization: oauthHeader('GET', url, query, creds) } });
-  const text = await res.text();
-  let body;
-  try { body = JSON.parse(text); } catch { body = { raw: text.slice(0, 500) }; }
-  if (!res.ok) {
-    const hint = res.status === 401 ? '（凭证不对或已重置）'
-      : res.status === 402 || res.status === 403 ? '（账户额度不足、没开通按量付费，或应用权限不够）'
-      : res.status === 429 ? '（限流，明天再试）' : '';
-    throw new Error(`X API ${res.status}${hint}: ${JSON.stringify(body).slice(0, 500)}`);
+// 在页面里执行：把当前已渲染的推文卡片解析成结构化数据（选择器基于 data-testid，不依赖界面语言）
+function extractArticles() {
+  const out = [];
+  for (const art of document.querySelectorAll('article[data-testid="tweet"]')) {
+    const timeLink = art.querySelector('a[href*="/status/"] time');
+    const link = timeLink ? timeLink.closest('a') : art.querySelector('a[href*="/status/"]');
+    if (!link) continue;
+    const m = link.getAttribute('href').match(/^\/([^/]+)\/status\/(\d+)/);
+    if (!m) continue;
+    const textEl = art.querySelector('[data-testid="tweetText"]');
+    const photos = [...art.querySelectorAll('[data-testid="tweetPhoto"] img, img[src*="pbs.twimg.com/media/"]')]
+      .map(img => img.getAttribute('src') || '')
+      .filter(src => src.includes('pbs.twimg.com/media/'));
+    const userName = art.querySelector('[data-testid="User-Name"]');
+    const all = art.innerText || '';
+    // 敏感内容遮罩：X 会把媒体换成警告层，文字随语言变化，多种写法一起判断
+    const sensitive = /Content warning|内容警告|敏感内容|sensitive content|may contain sensitive/i.test(all)
+      || !!art.querySelector('[data-testid="sensitiveMediaWarning"], [data-testid="mediaSensitive"]');
+    out.push({
+      tweetId: m[2],
+      author: m[1],
+      authorName: userName ? (userName.innerText.split('\n')[0] || '') : '',
+      text: textEl ? textEl.innerText.slice(0, 280) : '',
+      createdAt: timeLink ? timeLink.getAttribute('datetime') || '' : '',
+      photos: [...new Set(photos)],
+      sensitive,
+    });
   }
-  return body;
+  return out;
 }
 
-async function download(url) {
-  for (let i = 0; i < 3; i++) {
-    try {
-      const res = await fetch(url);
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      return Buffer.from(await res.arrayBuffer());
-    } catch (err) {
-      if (i === 2) throw err;
-      await new Promise(r => setTimeout(r, 2000));
+// pbs.twimg.com/media/XXX?format=jpg&name=small → 统一取 jpg、medium（长边约 1200px）
+function mediumUrl(src) {
+  const u = new URL(src);
+  const base = `${u.origin}${u.pathname.replace(/\.(jpe?g|png|webp)$/i, '')}`;
+  return `${base}?format=jpg&name=medium`;
+}
+
+async function login() {
+  const ctx = await openContext(false);
+  const page = ctx.pages()[0] || await ctx.newPage();
+  await page.goto('https://x.com/login');
+  console.error('请在弹出的浏览器里登录 X（能看到首页时间线就行），然后直接关掉浏览器窗口。');
+  await new Promise(resolve => ctx.on('close', resolve));
+  console.log(JSON.stringify({ ok: true, login: true, profileDir: PROFILE_DIR }));
+}
+
+async function fetchLikes() {
+  const max = Math.max(5, parseInt(arg('max', '40'), 10) || 40);
+  if (!flag('no-jitter') && !DRY_RUN) await sleep(rand(0, 180) * 1000);
+
+  const ctx = await openContext(!flag('headed'));
+  try {
+    const page = ctx.pages()[0] || await ctx.newPage();
+    await page.goto('https://x.com/home', { waitUntil: 'domcontentloaded', timeout: 60000 });
+    const profileLink = await page.waitForSelector('a[data-testid="AppTabBar_Profile_Link"]', { timeout: 30000 })
+      .catch(() => null);
+    if (!profileLink || /\/(login|i\/flow)/.test(page.url())) {
+      throw new Error('X 登录已失效：在本机仓库目录运行 node scripts/fetch-x-likes.js --login 重新登录');
     }
-  }
-}
+    const handle = (await profileLink.getAttribute('href')).replace(/^\//, '');
+    await sleep(rand(2000, 5000));
+    await page.goto(`https://x.com/${handle}/likes`, { waitUntil: 'domcontentloaded', timeout: 60000 });
+    await page.waitForSelector('article[data-testid="tweet"]', { timeout: 30000 }).catch(() => {
+      throw new Error('点赞页没有加载出帖子（页面改版、限流或网络问题），稍后再试');
+    });
+    await sleep(rand(2500, 5000));
 
-async function main() {
-  const creds = {
-    apiKey: requireEnv('X_API_KEY'),
-    apiSecret: requireEnv('X_API_SECRET'),
-    accessToken: requireEnv('X_ACCESS_TOKEN'),
-    accessSecret: requireEnv('X_ACCESS_SECRET'),
-  };
-  const userId = (process.env.X_USER_ID || '').trim() || creds.accessToken.split('-')[0];
-  if (!/^\d+$/.test(userId)) throw new Error('取不到 X 用户 id：请配置 X_USER_ID');
-
-  const max = Math.min(100, Math.max(5, parseInt(arg('max', '30'), 10) || 30));
-  const state = readJson(STATE_FILE, { seenTweetIds: [], hashes: {} });
-  const seen = new Set(state.seenTweetIds);
-
-  const body = await xGet(`/2/users/${userId}/liked_tweets`, {
-    max_results: String(max),
-    expansions: 'attachments.media_keys,author_id',
-    'tweet.fields': 'possibly_sensitive,created_at,attachments,author_id',
-    'media.fields': 'type,url,width,height,alt_text',
-    'user.fields': 'username,name',
-  }, creds);
-
-  const tweets = body.data || [];
-  const media = new Map(((body.includes && body.includes.media) || []).map(m => [m.media_key, m]));
-  const users = new Map(((body.includes && body.includes.users) || []).map(u => [u.id, u]));
-
-  const date = localDate();
-  const dir = path.join(INBOX, date);
-  const manifestFile = path.join(dir, 'manifest.json');
-  const manifest = readJson(manifestFile, { date, images: [] });
-
-  const stats = { likesRead: tweets.length, newTweets: 0, skippedSensitive: 0, skippedNoPhoto: 0, duplicates: 0, saved: 0 };
-  for (const t of tweets) {
-    if (seen.has(t.id)) continue;
-    stats.newTweets++;
-    seen.add(t.id);
-    if (t.possibly_sensitive) { stats.skippedSensitive++; continue; }
-    const photos = ((t.attachments && t.attachments.media_keys) || [])
-      .map(k => media.get(k))
-      .filter(m => m && m.type === 'photo' && m.url);
-    if (!photos.length) { stats.skippedNoPhoto++; continue; }
-    const author = users.get(t.author_id) || {};
-
-    for (let i = 0; i < photos.length; i++) {
-      const p = photos[i];
-      // pbs.twimg.com 支持 format/name 参数：统一取 jpg、medium（长边约 1200px），控制仓库体积
-      const src = `${p.url.replace(/\.(jpe?g|png|webp)$/i, '')}?format=jpg&name=medium`;
-      const file = `${t.id}-${i + 1}.jpg`;
-      if (DRY_RUN) { console.error(`[dry-run] ${src} -> ${file}`); continue; }
-      const buf = await download(src);
-      const sha = crypto.createHash('sha256').update(buf).digest('hex');
-      if (state.hashes[sha]) { stats.duplicates++; continue; }
-      fs.mkdirSync(dir, { recursive: true });
-      fs.writeFileSync(path.join(dir, file), buf);
-      state.hashes[sha] = `${date}/${file}`;
-      manifest.images.push({
-        file,
-        sha256: sha,
-        tweetId: t.id,
-        tweetUrl: `https://x.com/${author.username || 'i'}/status/${t.id}`,
-        author: author.username || '',
-        authorName: author.name || '',
-        text: (t.text || '').slice(0, 280),
-        altText: p.alt_text || '',
-        width: p.width, height: p.height,
-        createdAt: t.created_at || '',
-      });
-      stats.saved++;
+    const state = readJson(STATE_FILE, { seenTweetIds: [], hashes: {} });
+    const seen = new Set(state.seenTweetIds);
+    const collected = new Map(); // 按页面顺序（新→旧）
+    let seenStreak = 0;
+    for (let round = 0; round < 25; round++) {
+      for (const a of await page.evaluate(extractArticles)) {
+        if (collected.has(a.tweetId)) continue;
+        collected.set(a.tweetId, a);
+        seenStreak = seen.has(a.tweetId) ? seenStreak + 1 : 0;
+      }
+      if (collected.size >= max || seenStreak >= STOP_AFTER_SEEN) break;
+      await page.mouse.wheel(0, rand(450, 900));
+      await sleep(rand(3000, 8000));
     }
-  }
 
-  if (!DRY_RUN) {
-    if (manifest.images.length) writeJson(manifestFile, manifest);
-    state.seenTweetIds = [...seen].slice(-MAX_SEEN);
-    state.lastRunAt = new Date().toISOString();
-    writeJson(STATE_FILE, state);
+    const date = localDate();
+    const dir = path.join(INBOX, date);
+    const manifestFile = path.join(dir, 'manifest.json');
+    const manifest = readJson(manifestFile, { date, images: [] });
+    const stats = { handle, likesRead: collected.size, newTweets: 0, skippedSensitive: 0, skippedNoPhoto: 0, duplicates: 0, saved: 0 };
+
+    for (const t of [...collected.values()].slice(0, max)) {
+      if (seen.has(t.tweetId)) continue;
+      stats.newTweets++;
+      seen.add(t.tweetId);
+      if (t.sensitive) { stats.skippedSensitive++; continue; }
+      if (!t.photos.length) { stats.skippedNoPhoto++; continue; }
+      for (let i = 0; i < t.photos.length; i++) {
+        const src = mediumUrl(t.photos[i]);
+        const file = `${t.tweetId}-${i + 1}.jpg`;
+        if (DRY_RUN) { console.error(`[dry-run] @${t.author} ${src} -> ${file}`); continue; }
+        await sleep(rand(1000, 3000));
+        let buf;
+        try {
+          const res = await ctx.request.get(src, { timeout: 30000 });
+          if (!res.ok()) throw new Error(`HTTP ${res.status()}`);
+          buf = await res.body();
+        } catch (err) {
+          stats.downloadErrors = (stats.downloadErrors || 0) + 1;
+          console.error(`下载失败 ${src}: ${String(err.message || err).split('\n')[0]}`);
+          continue;
+        }
+        const sha = crypto.createHash('sha256').update(buf).digest('hex');
+        if (state.hashes[sha]) { stats.duplicates++; continue; }
+        fs.mkdirSync(dir, { recursive: true });
+        fs.writeFileSync(path.join(dir, file), buf);
+        state.hashes[sha] = `${date}/${file}`;
+        manifest.images.push({
+          file, sha256: sha, tweetId: t.tweetId,
+          tweetUrl: `https://x.com/${t.author}/status/${t.tweetId}`,
+          author: t.author, authorName: t.authorName, text: t.text, createdAt: t.createdAt,
+        });
+        stats.saved++;
+      }
+    }
+
+    if (!DRY_RUN) {
+      if (manifest.images.length) writeJson(manifestFile, manifest);
+      state.seenTweetIds = [...seen].slice(-MAX_SEEN);
+      state.lastRunAt = new Date().toISOString();
+      writeJson(STATE_FILE, state);
+    }
+    console.log(JSON.stringify({ ok: true, date, dryRun: DRY_RUN, ...stats }));
+  } finally {
+    await ctx.close().catch(() => {});
   }
-  console.log(JSON.stringify({ ok: true, date, dryRun: DRY_RUN, ...stats }, null, 2));
 }
 
-main().catch(err => {
-  console.error(err.stack || String(err));
-  console.log(JSON.stringify({ ok: false, error: err.message || String(err) }));
-  process.exit(1);
-});
+module.exports = { extractArticles, mediumUrl };
+
+if (require.main === module) {
+  (flag('login') ? login() : fetchLikes()).catch(err => {
+    console.error(err.stack || String(err));
+    console.log(JSON.stringify({ ok: false, date: localDate(), error: err.message || String(err) }));
+    process.exitCode = 1;
+  });
+}
