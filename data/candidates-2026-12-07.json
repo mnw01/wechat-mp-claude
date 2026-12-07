@@ -1,0 +1,127 @@
+{
+  "ok": true,
+  "date": "2026-12-07",
+  "source": "github-trending",
+  "since": "daily",
+  "theme": {
+    "name": "个人提效 / 自动化工具",
+    "keywords": [
+      "seo",
+      "marketing",
+      "automation",
+      "content",
+      "workflow",
+      "scraper",
+      "email",
+      "analytics",
+      "newsletter",
+      "crm"
+    ],
+    "description": "优先挑普通人自己能上手、能省时间、能改善内容产出或日常工作的项目。"
+  },
+  "excludedCount": 1,
+  "excludedRepos": [
+    "ArnasDon/wacrm"
+  ],
+  "recentRepos": [
+    "arnasdon/wacrm"
+  ],
+  "candidates": [
+    {
+      "repo": "Niko1221/Strata",
+      "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "lang": "C++",
+      "totalStars": 54345,
+      "starsToday": 1170,
+      "themeScore": 3,
+      "homepage": "",
+      "pushedAt": "2026-12-05T21:13:44Z",
+      "license": "MIT",
+      "readme": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"app/host/public/brand/strata-lockup-dark.svg\">\n    <img src=\"app/host/public/brand/strata-lockup-light.svg\" alt=\"Strata\" width=\"340\">\n  </picture>\n</p>\n\n<h3 align=\"center\">Run powerful AI on your own computer.</h3>\n<p align=\"center\">Chat, code and work with images, locally.</p>\n\n<p align=\"center\">\n  <a href=\"#models\">Models</a> · <a href=\"#install\"><b>Install</b></a> ·\n  <a href=\"#hardware\">Hardware</a> · <a href=\"#tools\">Tools</a> ·\n  <a href=\"#help\">Help</a> · <a href=\"#support-strata\">Support</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/Niko1221/Strata/releases/latest\"><img src=\"https://img.shields.io/github/v/release/Niko1221/Strata?label=download&color=0ab887\" alt=\"Download Strata\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/github/license/Niko1221/Strata\" alt=\"MIT license\"></a>\n  <a href=\"https://github.com/sponsors/Niko1221\"><img src=\"https://img.shields.io/badge/Sponsor-EA4AAA?logo=githubsponsors&logoColor=fff\" alt=\"Sponsor Strata on GitHub Sponsors\"></a>\n  <a href=\"https://buymeacoffee.com/strataengine\"><img src=\"https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?logo=buymeacoffee&logoColor=000\" alt=\"Support Strata on Buy Me a Coffee\"></a>\n</p>\n\n<p align=\"center\"><sub><b>English</b> · <a href=\"docs/lang/README.zh-CN.md\">简体中文</a> · <a href=\"docs/lang/README.ja.md\">日本語</a> · <a href=\"docs/lang/README.de.md\">Deutsch</a> · <a href=\"docs/lang/README.fr.md\">"
+    },
+    {
+      "repo": "RinDig/icm-architect",
+      "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "lang": "Python",
+      "totalStars": 7476,
+      "starsToday": 2723,
+      "themeScore": 0,
+      "homepage": "",
+      "pushedAt": "2026-10-24T02:19:43Z",
+      "license": "MIT",
+      "readme": "# icm-architect\n\nAn agent skill that designs any process, idea, or problem into an **ICM workspace** (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open [Agent Skills](https://agentskills.io) format, so it works in any agent that reads `SKILL.md` (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot and others) and in any model you hand the folder to.\n\nICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files at the right moment, does the work of a multi-agent framework, and a person can open any folder and see what state the system is in.\n\n- Paper: [Interpretable Context Methodology: Folder Structure as Agent Architecture](https://arxiv.org/abs/2603.16021) (Van Clief & McDermott)\n- Community: [Clief Notes](https://www.skool.com/cliefnotes)\n\n## What it does\n\nTwo modes:\n\n- **Build**: extracts the structure already present in how you describe your work (the stages, the checks, what's stable vs. per-run), picks a form, and scaffolds the smallest workspace that carries it.\n- **Restructure**: audits an existing folder, classifies every file (catalog / contract / factory / product / dead), finds what points at each one, proposes a migration map for approval, then migrates and validates.\n\nEvery ICM is built from three primitives: a **s"
+    },
+    {
+      "repo": "thesysdev/openui",
+      "desc": "The Open Standard for Generative UI",
+      "lang": "TypeScript",
+      "totalStars": 19486,
+      "starsToday": 1056,
+      "themeScore": 0,
+      "homepage": "https://www.openui.com",
+      "pushedAt": "2026-12-07T02:49:40Z",
+      "license": "MIT",
+      "readme": "<div align=\"center\">\n\n<a href=\"https://www.openui.com\" target=\"_blank\" rel=\"noopener noreferrer\">\n  <img \n    src=\"./assets/banner.png\" \n    alt=\"OpenUI - The Open Standard for Generative UI\" \n    width=\"100%\" \n    style=\"cursor: pointer;\"\n  >\n</a>\n\n# OpenUI - The Open Standard for Generative UI\n\n<p align=\"center\">\n  <a href=\"https://github.com/thesysdev/openui/actions/workflows/build-js.yml\"><img alt=\"Build\" src=\"https://github.com/thesysdev/openui/actions/workflows/build-js.yml/badge.svg\"></a>\n  <a href=\"./LICENSE\"><img alt=\"License: MIT\" src=\"https://img.shields.io/badge/License-MIT-blue.svg\"></a>\n  <a href=\"https://discord.com/invite/Pbv5PsqUSv\"><img alt=\"Discord\" src=\"https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdiscord.com%2Fapi%2Fv10%2Finvites%2FPbv5PsqUSv%3Fwith_counts%3Dtrue&query=%24.approximate_presence_count&label=Discord&suffix=%20online&logo=discord&logoColor=white&color=5865F2\"></a>\n</p>\n\n<a href=\"https://trendshift.io/repositories/22357\" target=\"_blank\"><img src=\"https://trendshift.io/api/badge/repositories/22357\" alt=\"thesysdev%2Fopenui | Trendshift\" style=\"width: 250px; height: 55px;\" width=\"250\" height=\"55\"/></a>\n\n</div>\n\nOpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, and Angular, and React additionally ships built-in component libraries and ready-to-use chat interfaces. OpenUI Lang uses up to 67%"
+    },
+    {
+      "repo": "Infisical/infisical",
+      "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "lang": "TypeScript",
+      "totalStars": 32660,
+      "starsToday": 702,
+      "themeScore": 0,
+      "homepage": "https://infisical.com",
+      "pushedAt": "2026-12-06T20:14:25Z",
+      "license": "NOASSERTION",
+      "readme": "<h1 align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"/img/logoname-white.svg\">\n    <img width=\"300\" src=\"/img/logoname-black.svg\" alt=\"infisical\">\n  </picture>\n</h1>\n<p align=\"center\">\n  <p align=\"center\"><b>The open-source security infrastructure platform</b>: Manage secrets, certificates, keys, privileged access, and AI agent access in one platform.</p>\n</p>\n\n<h4 align=\"center\">\n  <a href=\"https://community.infisical.com/\">Community</a> |\n  <a href=\"https://infisical.com/\">Infisical Cloud</a> |\n  <a href=\"https://infisical.com/docs/self-hosting/overview\">Self-Hosting</a> |\n  <a href=\"https://infisical.com/docs/documentation/getting-started/introduction\">Docs</a> |\n  <a href=\"https://www.infisical.com\">Website</a> |\n  <a href=\"https://x.com/infisical\">X</a> |\n  <a href=\"https://infisical.com/careers\">Hiring (Remote/SF)</a>\n</h4>\n\n<h4 align=\"center\">\n  <a href=\"https://github.com/Infisical/infisical/blob/main/LICENSE\">\n    <img src=\"https://img.shields.io/badge/license-MIT-blue.svg\" alt=\"Infisical is released under the MIT license.\" />\n  </a>\n  <a href=\"https://github.com/Infisical/infisical/releases\">\n    <img src=\"https://img.shields.io/github/v/release/Infisical/infisical?label=Release&color=brightgreen\" alt=\"Latest Infisical release\" />\n  </a>\n  <a href=\"https://cloudsmith.io/~infisical/repos/\">\n    <img src=\"https://img.shields.io/badge/Downloads-6.95M-orange\" alt=\"Cloudsmith downloads\" />\n  </a>\n  <a href=\"https://community.infisical."
+    },
+    {
+      "repo": "unslothai/unsloth",
+      "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "lang": "Python",
+      "totalStars": 81733,
+      "starsToday": 476,
+      "themeScore": 0,
+      "homepage": "https://unsloth.ai",
+      "pushedAt": "2026-12-07T03:36:59Z",
+      "license": "Apache-2.0",
+      "readme": "<h1 align=\"center\" style=\"margin:0;\">\n  <a href=\"https://unsloth.ai/docs#gh-light-mode-only\"><img alt=\"Unsloth logo\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20black%20text.png\" height=\"76\" style=\"max-width:100%;\"></a>\n  <a href=\"https://unsloth.ai/docs#gh-dark-mode-only\"><img alt=\"Unsloth logo\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20white%20text.png\" height=\"76\" style=\"max-width:100%;\"></a>\n</h1>\n<h3 align=\"center\" style=\"margin: 0; margin-top: 0;\">\nUnsloth is the first desktop app to run and train models.\n</h3>\n\n<p align=\"center\">\n  <a href=\"#-features\">Features</a> •\n  <a href=\"#-get-started\">Quickstart</a> •\n  <a href=\"#-free-notebooks\">Notebooks</a> •\n  <a href=\"https://unsloth.ai/docs\">Documentation</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://unsloth.ai/docs/desktop\">\n    <img height=\"400\" alt=\"unsloth desktop\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth-desktop-qwen4.png\" />\n  </a>\n</p>\n\n## ⚡ Get started\nDownload the native Unsloth Desktop app for your operating system:\n<table>\n  <tr>\n    <td><b>Platform</b></td>\n    <td><b>Link</b></td>\n  </tr>\n  <tr>\n    <td><b>Windows (x64 and ARM64)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Windows.exe'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>macOS</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth"
+    },
+    {
+      "repo": "andrewyng/openworker",
+      "desc": "",
+      "lang": "Python",
+      "totalStars": 21484,
+      "starsToday": 427,
+      "themeScore": 0,
+      "homepage": "http://openworker.com",
+      "pushedAt": "2026-12-04T06:07:15Z",
+      "license": "MIT",
+      "readme": "<h1 align=\"center\">OpenWorker</h1>\n\n<p align=\"center\"><strong>A Desktop App for everyday work.<br>A Harness SDK to power your AI ideas.</strong></p>\n\n<p align=\"center\"><strong><a href=\"https://openworker.com\">openworker.com</a></strong> · <a href=\"#use-the-openworker-desktop-app\">Desktop App</a> · <a href=\"#build-agentic-apps-using-openworker-harness-sdk\">Harness SDK</a> · <a href=\"https://github.com/andrewyng/openworker/issues\">Issues</a></p>\n\n<p align=\"center\"><a href=\"https://trendshift.io/repositories/91434?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-91434\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/91434/daily\" alt=\"andrewyng%2Fopenworker | Trendshift\" width=\"250\" height=\"55\"/></a></p>\n\nUse the **OpenWorker Desktop App** to research, write, review code, and carry out tasks across the tools you already use. Or build your own agentic desktop and web apps with the **OpenWorker Harness SDK**.\n\nBring your choice of cloud or local models. Set permissions for your agents and decide which actions need your approval.\n\n> This README mainly covers the **OpenWorker Desktop App**. For SDK setup, examples and architecture, see the [**OpenWorker Harness SDK README**](harness/README.md).\n\n## Use the OpenWorker Desktop App\n\nAn AI coworker for your everyday work. Go from a request to a prepared brief, an organized folder, or a reviewed pull request.\n\nIt runs on your machine. Bring your "
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "desc": "Chrome DevTools for coding agents",
+      "lang": "TypeScript",
+      "totalStars": 0,
+      "starsToday": 405,
+      "themeScore": 0
+    },
+    {
+      "repo": "jundot/omlx",
+      "desc": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "lang": "Python",
+      "totalStars": 0,
+      "starsToday": 306,
+      "themeScore": 0
+    }
+  ],
+  "recentTitles": [
+    "三个人轮流抢一部手机回 WhatsApp？wacrm 让小团队自建共享收件箱和销售看板"
+  ],
+  "recentOpenings": [
+    "github-trending-2026-12-07.md: 做外贸、跨境电商或者海外独立站的小团队，很多都有这样一部「公司手机」：上面登着唯一的 WhatsApp 商业号，白天运营拿着回咨询，晚上换值班的人接手，谁跟哪个买家聊到哪一步，全靠翻聊天记录和群里一句「这个我在跟」。人一多，漏回、重复回、两个人同时给同一个人报不同说法的情况就开始出现。 想正经一点，就去看 Kommo、Trengo、respond.io、WATI 这类托管的 WhatsApp CR",
+    "github-trending-2026-07-12.md: 开完会要补一段纪要，脑子里话是成句的，手在键盘上却只有每分钟六七十字。macOS 自带的听写试过，标点靠喊、专有名词全靠猜，写两句就得回头修三处；市面上体验好的听写 App 倒是有，但基本都是订阅制，一个月十来美元，而且大多要把录音送到云端处理——为了省点打字时间，把自己说过的每句话都交出去，这笔账很多人算不过来。 于是「说话快过打字」这件事，在 Mac 上长期卡在一个尴尬位置：免费的不好用，好用",
+    "github-trending-2026-07-11.md: 想找两年前跟客户聊的一个报价，微信搜索框里换了四五个关键词，翻出来的全是无关的群消息；想把和家人的聊天记录存一份出来，发现除了截图没有像样的办法。微信用了十年，聊天记录早就成了很多人最重要的个人档案，但它被锁在一个既搜不动、也导不出的黑盒里。 换手机、重装系统的时候这种感觉最强烈：迁移聊天记录要么靠官方那个慢得离谱的一键迁移，要么认命丢掉。你的数据在你手机里，但它不属于你。"
+  ]
+}
