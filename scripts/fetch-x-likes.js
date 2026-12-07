@@ -10,7 +10,8 @@
  *   node scripts/fetch-x-likes.js              日常：在屏幕外开一个真实窗口打开点赞页，慢速滚动，抓新图（X 会拦无头浏览器）
  *   node scripts/fetch-x-likes.js --headed     日常抓取但窗口正常显示（排查用）
  *   X_HANDLE=用户名                            可选；不设则从导航自动识别并记在配置目录的 handle.txt
- *   node scripts/fetch-x-likes.js --max=40     最多看多少条点赞（默认 40）
+ *   node scripts/fetch-x-likes.js --max=60     最多处理多少条新点赞（默认 60）
+ *   node scripts/fetch-x-likes.js --deep --rounds=80   碰到看过的也继续往下翻，补抓更早的点赞（一次性用，别天天跑）
  *   node scripts/fetch-x-likes.js --dry-run    只列出将要下载的图，不下载不写状态
  *
  * 登录态：存在专用浏览器配置目录 %USERPROFILE%\.wechat-mp\x-profile（可用 X_PROFILE_DIR 改），
@@ -163,7 +164,9 @@ async function login() {
 }
 
 async function fetchLikes() {
-  const max = Math.max(5, parseInt(arg('max', '40'), 10) || 40);
+  const max = Math.max(5, parseInt(arg('max', '60'), 10) || 60);
+  const DEEP = flag('deep');
+  const rounds = Math.min(150, Math.max(5, parseInt(arg('rounds', DEEP ? '80' : '30'), 10) || 30));
   if (!flag('no-jitter') && !DRY_RUN) await sleep(rand(0, 180) * 1000);
 
   const mode = flag('headed') ? 'visible' : flag('headless') ? 'headless' : 'offscreen';
@@ -193,13 +196,21 @@ async function fetchLikes() {
     const seen = new Set(state.seenTweetIds);
     const collected = new Map(); // 按页面顺序（新→旧）
     let seenStreak = 0;
-    for (let round = 0; round < 25; round++) {
+    let newCount = 0;
+    let stale = 0; // 连续几轮没有新内容出现 = 到底了或被限流
+    for (let round = 0; round < rounds; round++) {
+      let grew = false;
       for (const a of await page.evaluate(extractArticles)) {
         if (collected.has(a.tweetId)) continue;
+        grew = true;
         collected.set(a.tweetId, a);
-        seenStreak = seen.has(a.tweetId) ? seenStreak + 1 : 0;
+        if (seen.has(a.tweetId)) seenStreak++;
+        else { seenStreak = 0; newCount++; }
       }
-      if (collected.size >= max || seenStreak >= STOP_AFTER_SEEN) break;
+      stale = grew ? 0 : stale + 1;
+      if (newCount >= max || stale >= 4 || (!DEEP && seenStreak >= STOP_AFTER_SEEN)) break;
+      // 深翻时每 15 轮多歇一会儿，像人在停下来看
+      if (DEEP && round > 0 && round % 15 === 0) await sleep(rand(15000, 30000));
       await page.mouse.wheel(0, rand(450, 900));
       await sleep(rand(3000, 8000));
     }
@@ -210,7 +221,8 @@ async function fetchLikes() {
     const manifest = readJson(manifestFile, { date, images: [] });
     const stats = { handle, likesRead: collected.size, newTweets: 0, skippedSensitive: 0, skippedNoPhoto: 0, duplicates: 0, saved: 0 };
 
-    for (const t of [...collected.values()].slice(0, max)) {
+    for (const t of collected.values()) {
+      if (stats.newTweets >= max) break;
       if (seen.has(t.tweetId)) continue;
       stats.newTweets++;
       seen.add(t.tweetId);
