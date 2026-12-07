@@ -1,0 +1,12 @@
+{
+  "name": "wechat-mp-claude",
+  "private": true,
+  "description": "公众号 GitHub 热榜日更：Claude Code skill 编排 + 确定性脚本执行",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "fetch": "node scripts/fetch-trending.js",
+    "check": "node scripts/check-wechat-token.js"
+  }
+}

@@ -1,0 +1,8 @@
+# 凭证只放本机 %USERPROFILE%\.wechat-mp\，任何 env 都不进仓库
+config/*.env
+!config/*.env.example
+*.env
+logs/
+node_modules/
+data/media-cache.json
+data/dry-run-preview.html

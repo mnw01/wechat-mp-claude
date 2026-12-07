@@ -1,0 +1,44 @@
+name: fetch-trending
+
+# 每天北京时间 05:17 抓 GitHub Trending 候选（Actions 定时常有延迟，留足到 06:37 写稿的余量）
+# 云端 Claude 会话连不上 github.com/trending，所以抓取放在这里。
+on:
+  schedule:
+    - cron: '17 21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-writes
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Fetch candidates
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node scripts/fetch-trending.js --out=data/candidates-latest.json 2> fetch-stderr.txt || true
+          cat fetch-stderr.txt
+          DATE=$(TZ=Asia/Shanghai date +%F)
+          if [ ! -f "data/candidates-$DATE.json" ]; then
+            mkdir -p data
+            tail -c 2000 fetch-stderr.txt > "data/fetch-failed-$DATE.txt"
+          fi
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet && exit 0
+          git commit -m "candidates $(TZ=Asia/Shanghai date +%F)"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
