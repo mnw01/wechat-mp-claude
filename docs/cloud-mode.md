@@ -9,8 +9,8 @@
 | 每天 05:17（Actions 常延迟几十分钟） | GitHub Actions `fetch-trending` | 抓 Trending → 提交 `data/candidates-YYYY-MM-DD.json`；失败则提交 `data/fetch-failed-YYYY-MM-DD.txt` |
 | 每天 06:37 | 云端「公众号日更·写稿」 | 读候选 → 按 wechat-daily 写稿 → 提交到 `outbox/` |
 | 每周日 06:13 | 云端「公众号周刊·写稿」 | 按 wechat-weekly 搜集+写稿 → 提交到 `outbox/` |
-| 每天 06:52 | 云端「公众号图文卡片·写稿」 | Google Drive 的 `inbox/photo-card/` 有新批次才写 |
-| 每天 07:40 | 本机计划任务 `wechat-daily` | `scripts\run-push.cmd`：git pull → `push-outbox.js` 推草稿 → 提交 `outbox/<id>.result.json` 并 git push |
+| 每天 06:52 | 云端「公众号图文卡片·写稿」 | 从 X 点赞图池挑图写卡片（见下文「图文卡片：X 点赞图」）；池里合格图不足 3 张就不写 |
+| 每天 07:40 | 本机计划任务 `wechat-daily` | `scripts\run-push.cmd`：git pull → `push-outbox.js` 推草稿 → `fetch-x-likes.js` 用本机浏览器抓 X 点赞新图进 `inbox/x-likes/<日期>/`（失败写 `data/x-likes-failed-<日期>.txt`）→ 提交并 git push |
 | 每天 08:07 | 云端「公众号·推送结果核对」 | git pull，读当天 result，汇报推没推、推的什么 |
 
 - 抓取放在 Actions：云端会话出网代理不放行 github.com/trending；raw.githubusercontent.com 可用。
@@ -45,7 +45,8 @@
 
 - daily：`target` = `github-trending-YYYY-MM-DD.md`，`repo` 必填
 - weekly：`target` = `weekly-YYYY-MM-DD.md`，`cover` 可填 og:image 的 jpg/png URL
-- card：`target` = `photo-card-YYYY-MM-DD-<批次名>.md`，`photosDir` = `inbox/photo-card/<批次名>`（相对 Google Drive 上的项目文件夹），`author` = `小P`；正文图片写占位符 `![](photo:文件名.jpg)`，本机推送时上传替换，第一张做封面
+- card（X 点赞图）：见下文「图文卡片：X 点赞图」
+- card（Drive 手动放图）：`target` = `photo-card-YYYY-MM-DD-<批次名>.md`，`photosDir` = `inbox/photo-card/<批次名>`（相对 Google Drive 上的项目文件夹），`author` = `小P`；正文图片写占位符 `![](photo:文件名.jpg)`，本机推送时上传替换，第一张做封面
 
 重跑保护：outbox 已有同 id 的 job 就不要再交付；有 `<id>.result.json` 且 status 为 pushed/skipped 说明已推过，直接汇报。
 
@@ -59,7 +60,37 @@
   - 完整 README：`curl -sL https://raw.githubusercontent.com/<owner>/<repo>/HEAD/README.md`
 - **推送**：不跑 push-draft.js，改为按上面的格式提交 outbox。
 - **汇报**：改为本次运行的最终消息（见下）。
-- **图文卡片**：图片在 Google Drive（项目文件夹 id `1QjXKEwb8FTaDyHSZktMhPAmpQ2mf_by7` 下的 `inbox/photo-card/<批次名>/`），用 Google Drive 连接器的 search_files / download_file_content 只读访问，不往 Drive 写任何东西。
+- **图文卡片**：默认来源是 X 点赞图（下一节）。旧来源（手动放图）仍可用：图片在 Google Drive（项目文件夹 id `1QjXKEwb8FTaDyHSZktMhPAmpQ2mf_by7` 下的 `inbox/photo-card/<批次名>/`），用 Google Drive 连接器的 search_files / download_file_content 只读访问，不往 Drive 写任何东西。
+
+## 图文卡片：X 点赞图
+
+图片由本机每天 07:40 推送后用浏览器抓进仓库 `inbox/x-likes/<日期>/`（所以当天抓的图次日写稿才用上），每个日期目录有 `manifest.json`（作者、推文链接、文字）。X 加了敏感内容遮罩的帖子抓取时已整条丢掉，同一张图（sha256 相同）只会存一次。图池空了且最近有 `data/x-likes-failed-*.txt`，在汇报里带上那份报错（多半是 X 登录失效，要用户在本机重新登录）。
+
+**图池** = `inbox/x-likes/*/` 下所有 jpg，减去 `data/x-likes-review.json` 里已有记录的（used = 用过，rejected = 被过滤）。
+
+**挑图和过滤（底线，不需要再问用户）**：用 Read 逐张看图池里的图，下面任何一条成立就记 rejected，不用：
+
+1. 人物可能未满 18 岁。拿不准一律当作未成年处理（校服、童颜、体型稚嫩、背景是学校等）
+2. 裸露或露骨：裸体、透视、走光、性暗示姿势、以胸臀为焦点的构图、内衣/泳装的性感向拍法
+3. 不是真人照片（插画、AI 图、截图、表情包、大段文字海报），或画面里没有人物
+4. 画质太差、主体太小，没法写出具体的动作和机位
+
+reason 只写类别（minor / explicit / not-photo / low-quality），不描述人物。从合格图里挑 3-6 张风格能串成一篇的（优先最早进池的），少于 3 张合格就不写，等明天攒够。
+
+**写稿**：照 `.claude/skills/wechat-photo-card/SKILL.md`，角度是拍照姿势、构图、光线、穿搭这类读者能照着学的东西。不写人物身份、不猜是谁、不评价身材。结尾 `>` 引用块最后加一行 `图源：X @作者1 @作者2`（从 manifest 取，按出现顺序去重）。
+
+**交付**：`id` = `YYYY-MM-DD-card-x`，job 里 `type=card`、`photosBase=repo`、`photosDir=inbox/x-likes`、`author=小P`、`target=photo-card-YYYY-MM-DD-x.md`；正文占位符写相对 photosDir 的路径：`![](photo:2026-12-08/1234567890-1.jpg)`，第一张做封面。
+
+同一次 commit 里更新 `data/x-likes-review.json`（不存在就新建），格式：
+
+```json
+{
+  "2026-12-08/1234567890-1.jpg": { "status": "used", "job": "2026-12-08-card-x", "at": "2026-12-08" },
+  "2026-12-08/1234567891-1.jpg": { "status": "rejected", "reason": "explicit", "at": "2026-12-08" }
+}
+```
+
+今天写了也好、没写也好，看过的图都要记进去（合格但这次没选上的不记，留给下次）。今天不写时只提交 review.json。
 
 ## 最终输出（用户在定时任务运行记录里看）
 
