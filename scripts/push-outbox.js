@@ -17,7 +17,7 @@
  *
  * job.json 字段：
  *   id, type(daily|weekly|card), markdown(outbox 内的文件名), target(articles/ 下的目标文件名),
- *   digest, repo, cover, author, photosDir(card 用，相对项目根)
+ *   digest, repo, cover, author, photosDir(card 用), photosBase(card 用：repo=相对仓库根，默认相对 PHOTO_ROOT)
  *
  * 只推草稿，绝不群发。成败一律看子脚本输出的 JSON，不看退出码
  * （Windows 上 Node v24 退出时会崩，退出码不可信）。
@@ -86,8 +86,11 @@ function resolveCardMarkdown(md, job) {
   const placeholders = [...md.matchAll(/!\[[^\]]*\]\(photo:([^)]+)\)/g)].map(m => m[1].trim());
   if (!placeholders.length) throw new Error('卡片稿里没有 ![](photo:文件名) 图片占位符');
   if (!job.photosDir) throw new Error('卡片 job 缺少 photosDir');
-  // 卡片图片放在 Google Drive（云端只读 Drive，本机从同步盘取），不进 git 仓库
-  const dir = path.resolve(PHOTO_ROOT, job.photosDir);
+  // 图片来源两种：photosBase=repo → 仓库内（X 点赞图，Actions 抓进 inbox/x-likes/），
+  // 否则在 Google Drive（云端只读 Drive，本机从同步盘取）
+  const dir = job.photosBase === 'repo'
+    ? path.resolve(PROJECT_ROOT, job.photosDir)
+    : path.resolve(PHOTO_ROOT, job.photosDir);
   const files = placeholders.map(name => path.join(dir, name));
   const missing = files.filter(f => !fs.existsSync(f));
   if (missing.length) throw new Error(`图片还没同步到本机或不存在: ${missing.map(f => path.basename(f)).join(', ')}`);
