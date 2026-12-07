@@ -114,9 +114,23 @@ async function login() {
   const ctx = await openContext(false);
   const page = ctx.pages()[0] || await ctx.newPage();
   await page.goto('https://x.com/login');
-  console.error('请在弹出的浏览器里登录 X（能看到首页时间线就行），然后直接关掉浏览器窗口。');
-  await new Promise(resolve => ctx.on('close', resolve));
-  console.log(JSON.stringify({ ok: true, login: true, profileDir: PROFILE_DIR }));
+  console.error('请在弹出的浏览器里用 X 账号密码登录（不要用「用 Google 登录」，Google 会拦自动化浏览器），看到首页时间线后关掉窗口。');
+  // 窗口关掉前一直检查有没有登上：能看到左侧「个人资料」入口才算
+  let handle = '';
+  let closed = false;
+  ctx.on('close', () => { closed = true; });
+  while (!closed) {
+    for (const p of ctx.pages()) {
+      const href = await p.locator('a[data-testid="AppTabBar_Profile_Link"]').first()
+        .getAttribute('href', { timeout: 500 }).catch(() => null);
+      if (href) handle = href.replace(/^\//, '');
+    }
+    await sleep(1500);
+  }
+  if (!handle) {
+    throw new Error('窗口关掉时还没检测到登录成功（没看到首页时间线）。重新运行 --login，用 X 账号密码登录，等首页出来再关窗口');
+  }
+  console.log(JSON.stringify({ ok: true, login: true, handle, profileDir: PROFILE_DIR }));
 }
 
 async function fetchLikes() {

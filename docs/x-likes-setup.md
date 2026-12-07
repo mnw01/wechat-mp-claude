@@ -13,7 +13,7 @@ npm install                # 装 playwright-core（不下载浏览器，直接�
 node scripts/fetch-x-likes.js --login
 ```
 
-最后一条会弹出一个 Edge 窗口：在里面登录你的 X 账号，看到首页时间线后**直接关掉窗口**。登录态保存在 `%USERPROFILE%\.wechat-mp\x-profile`，和你平时用的浏览器互不影响，也不进仓库。
+最后一条会弹出一个 Edge 窗口：在里面用 X 账号密码登录（不要点「用 Google 登录」，Google 会拦自动化浏览器），看到首页时间线后**直接关掉窗口**。登录态保存在 `%USERPROFILE%\.wechat-mp\x-profile`，和你平时用的浏览器互不影响，也不进仓库。
 
 试跑一次（显示窗口，只列出不下载）：
 
