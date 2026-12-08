@@ -2,16 +2,18 @@
 
 本文件给 Claude 定时任务（云端会话）读。云端会话在本仓库的工作副本里干活，用 git 提交交付；本机只负责推送。
 
-## 分工与时间表（北京时间）
+## 分工与时间表
+
+注意：用户电脑时区是 UTC+7，本机计划任务按 UTC+7 计时（07:40 = 北京 08:40）。云端任务按下表标注的时区。业务日期（文件名里的日期）一律按北京时间。
 
 | 时间 | 在哪 | 做什么 |
 |---|---|---|
-| 每天 05:17（Actions 常延迟几十分钟） | GitHub Actions `fetch-trending` | 抓 Trending → 提交 `data/candidates-YYYY-MM-DD.json`；失败则提交 `data/fetch-failed-YYYY-MM-DD.txt` |
+| 每天 05:17 北京（定时触发不可靠，新仓库常漏跑） | GitHub Actions `fetch-trending` | 抓 Trending → 提交 `data/candidates-YYYY-MM-DD.json`；失败则提交 `data/fetch-failed-YYYY-MM-DD.txt` |
 | 每天 06:37 | 云端「公众号日更·写稿」 | 读候选 → 按 wechat-daily 写稿 → 提交到 `outbox/` |
 | 每周日 06:13 | 云端「公众号周刊·写稿」 | 按 wechat-weekly 搜集+写稿 → 提交到 `outbox/` |
 | 每天 06:52 | 云端「公众号图文卡片·写稿」 | 从 X 点赞图池挑图写卡片（见下文「图文卡片：X 点赞图」）；池里合格图不足 3 张就不写 |
-| 每天 07:40 | 本机计划任务 `wechat-daily` | `scripts\run-push.cmd`：git pull → `push-outbox.js` 推草稿 → `fetch-x-likes.js` 用本机浏览器抓 X 点赞新图进 `inbox/x-likes/<日期>/`（失败写 `data/x-likes-failed-<日期>.txt`）→ 提交并 git push |
-| 每天 08:07 | 云端「公众号·推送结果核对」 | git pull，读当天 result，汇报推没推、推的什么 |
+| 每天 07:40 UTC+7（= 北京 08:40） | 本机计划任务 `wechat-daily` | `scripts\run-push.cmd`：git pull → `push-outbox.js` 推草稿 → `fetch-x-likes.js` 用本机浏览器抓 X 点赞新图进 `inbox/x-likes/<日期>/`（失败写 `data/x-likes-failed-<日期>.txt`）→ 提交并 git push |
+| 每天 08:07 UTC+7（= 北京 09:07） | 云端「公众号·推送结果核对」 | git pull，读当天 result，汇报推没推、推的什么 |
 
 - 抓取放在 Actions：云端会话出网代理不放行 github.com/trending；raw.githubusercontent.com 可用。
 - 推送放在本机：公众号 IP 白名单只认家宽 IP；凭证只在本机 `%USERPROFILE%\.wechat-mp\`，**从不进仓库**。
@@ -56,7 +58,7 @@
 
 三份 `.claude/skills/*/SKILL.md` 是写稿标准，照做。云端只改这几步：
 
-- **daily 抓取**：不跑 fetch-trending.js。`git pull` 后读 `data/candidates-<今天>.json`。没有就看 `data/fetch-failed-<今天>.txt`；两个都没有 = Actions 还没跑完或没跑，如实汇报后结束，不要编候选。
+- **daily 抓取**：不跑 fetch-trending.js。`git pull` 后读 `data/candidates-<今天>.json`。没有就主动触发 Actions：`gh api -X POST repos/mnw01/wechat-mp-claude/actions/workflows/fetch-trending.yml/dispatches -f ref=main`，然后每 30 秒 `gh api "repos/mnw01/wechat-mp-claude/actions/runs?per_page=1"` 看最新一次运行，完成后 `git pull --rebase`，最多等 10 分钟。仍然没有候选就看 `data/fetch-failed-<今天>.txt`，如实汇报后结束，不要编候选。
   - 完整 README：`curl -sL https://raw.githubusercontent.com/<owner>/<repo>/HEAD/README.md`
 - **推送**：不跑 push-draft.js，改为按上面的格式提交 outbox。
 - **汇报**：改为本次运行的最终消息（见下）。
@@ -103,7 +105,7 @@ reason 只写类别（minor / explicit / not-photo / low-quality），不描述�
 选题理由：一句话
 摘要：……
 交付：outbox/2026-12-08-daily.md（commit 短哈希）
-推送结果：08:07「推送结果核对」汇报
+推送结果：本机 07:40（UTC+7）推送，08:07（UTC+7）「推送结果核对」汇报
 ```
 
 失败时第一行写 `【公众号日更 2026-12-08】没写成：原因`，再附原始报错。
