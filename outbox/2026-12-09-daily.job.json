@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-09-daily",
+  "type": "daily",
+  "date": "2026-12-09",
+  "markdown": "2026-12-09-daily.md",
+  "target": "github-trending-2026-12-09.md",
+  "title": "显卡只有 8G，也想在自己电脑上跑大模型？Magnitude 把模型拆进显存、内存和硬盘",
+  "digest": "显存不够跑不了大模型？Magnitude 把模型分层放进显存、内存和 SSD，讲清谁适合试、怎么上手、别踩哪些坑。",
+  "repo": "magnitudedev/magnitude",
+  "cover": "",
+  "author": "",
+  "photosDir": ""
+}
