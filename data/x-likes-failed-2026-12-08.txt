@@ -1,0 +1,1 @@
+{"ok":false,"date":"2026-12-08","error":"page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://x.com/home\nCall log:\n\u001b[2m  - navigating to \"https://x.com/home\", waiting until \"domcontentloaded\"\u001b[22m\n"}

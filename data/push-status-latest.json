@@ -1,25 +1,42 @@
 {
   "ok": true,
-  "runAt": "2026-12-07T07:04:02.721Z",
-  "localDate": "2026-12-07",
+  "runAt": "2026-12-08T00:40:53.221Z",
+  "localDate": "2026-12-08",
   "dryRun": false,
   "results": [
     {
-      "id": "2026-12-07-card-x",
+      "id": "2026-12-07-card-x2",
       "type": "card",
       "date": "2026-12-07",
       "repo": "",
       "attempts": 1,
       "host": "PHQC",
       "status": "pushed",
-      "title": "不露脸也好看：背影、帽檐和镜子的 4 个拍法",
-      "digest": "不露脸也能拍好：背影看楼、帽檐遮眼、手机挡脸、镜子套镜子，4 个能照着做的姿势。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yy39CYR6mi0yqa1G7MN9e1h29uSRBtfwlrqqgYjF8vH65",
+      "title": "另一只手放哪？4 张照片里的手位拆解",
+      "digest": "撩头发、捏裤腰、手垂身侧、拿餐具回头：给空着的那只手找件事做，拍照就不僵。",
+      "media_id": "jqOYw9yOal6xfUxrJP0yy5GgJ7auvbrdN9p3-q49ahICH9quZz9n4dgvGHImpmGh",
       "imageCount": 4,
       "verifyOk": true,
       "verifyIssues": [],
-      "finishedAt": "2026-12-07T07:04:02.707Z",
-      "localDate": "2026-12-07"
+      "finishedAt": "2026-12-08T00:40:32.623Z",
+      "localDate": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-card-x",
+      "type": "card",
+      "date": "2026-12-08",
+      "repo": "",
+      "attempts": 1,
+      "host": "PHQC",
+      "status": "pushed",
+      "title": "一套驼色开衫走港岛：街口、护栏、灯墙、海边 4 个机位",
+      "digest": "同一身衣服拍四张不重样：街口抬膝、护栏后靠、灯墙抱臂、海边闭眼，靠换支点换出四种画面。",
+      "media_id": "jqOYw9yOal6xfUxrJP0yy6XzemASbNy3RVDUQAGrFduKR53Hjr9GNMu0yf2c76Fr",
+      "imageCount": 4,
+      "verifyOk": true,
+      "verifyIssues": [],
+      "finishedAt": "2026-12-08T00:40:53.218Z",
+      "localDate": "2026-12-08"
     }
   ]
 }
