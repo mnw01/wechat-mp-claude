@@ -1,0 +1,128 @@
+{
+  "ok": true,
+  "date": "2026-12-08",
+  "source": "github-trending",
+  "since": "daily",
+  "theme": {
+    "name": "AI 应用 / 自动化工具",
+    "keywords": [
+      "automation",
+      "workflow",
+      "browser",
+      "memory",
+      "assistant",
+      "ocr",
+      "search",
+      "data",
+      "integration",
+      "llm"
+    ],
+    "description": "优先挑普通人能直接用来自动化、整理资料、搜索、处理数据的 AI 应用工具；不默认偏向 Claude Code 生态。"
+  },
+  "excludedCount": 0,
+  "excludedRepos": [],
+  "recentRepos": [
+    "arnasdon/wacrm"
+  ],
+  "candidates": [
+    {
+      "repo": "Niko1221/Strata",
+      "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "lang": "C++",
+      "totalStars": 56772,
+      "starsToday": 2852,
+      "themeScore": 3,
+      "homepage": "",
+      "pushedAt": "2026-12-08T06:17:55Z",
+      "license": "MIT",
+      "readme": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"app/host/public/brand/strata-lockup-dark.svg\">\n    <img src=\"app/host/public/brand/strata-lockup-light.svg\" alt=\"Strata\" width=\"340\">\n  </picture>\n</p>\n\n<h3 align=\"center\">Run powerful AI on your own computer.</h3>\n<p align=\"center\">Chat, code and work with images, locally.</p>\n\n<p align=\"center\">\n  <a href=\"#models\">Models</a> · <a href=\"#install\"><b>Install</b></a> ·\n  <a href=\"#hardware\">Hardware</a> · <a href=\"#tools\">Tools</a> ·\n  <a href=\"#help\">Help</a> · <a href=\"#support-strata\">Support</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/Niko1221/Strata/releases/latest\"><img src=\"https://img.shields.io/github/v/release/Niko1221/Strata?label=download&color=0ab887\" alt=\"Download Strata\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/github/license/Niko1221/Strata\" alt=\"MIT license\"></a>\n  <a href=\"https://github.com/sponsors/Niko1221\"><img src=\"https://img.shields.io/badge/Sponsor-EA4AAA?logo=githubsponsors&logoColor=fff\" alt=\"Sponsor Strata on GitHub Sponsors\"></a>\n  <a href=\"https://buymeacoffee.com/strataengine\"><img src=\"https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?logo=buymeacoffee&logoColor=000\" alt=\"Support Strata on Buy Me a Coffee\"></a>\n</p>\n\n<p align=\"center\"><sub><b>English</b> · <a href=\"docs/lang/README.zh-CN.md\">简体中文</a> · <a href=\"docs/lang/README.ja.md\">日本語</a> · <a href=\"docs/lang/README.de.md\">Deutsch</a> · <a href=\"docs/lang/README.fr.md\">"
+    },
+    {
+      "repo": "bitcoin/bitcoin",
+      "desc": "Bitcoin Core integration/staging tree",
+      "lang": "C++",
+      "totalStars": 92139,
+      "starsToday": 573,
+      "themeScore": 3,
+      "homepage": "https://bitcoincore.org/en/download",
+      "pushedAt": "2026-12-07T20:34:08Z",
+      "license": "MIT",
+      "readme": "Bitcoin Core integration/staging tree\n=====================================\n\nhttps://bitcoincore.org\n\nFor an immediately usable, binary version of the Bitcoin Core software, see\nhttps://bitcoincore.org/en/download/.\n\nWhat is Bitcoin Core?\n---------------------\n\nBitcoin Core connects to the Bitcoin peer-to-peer network to download and fully\nvalidate blocks and transactions. It also includes a wallet and graphical user\ninterface, which can be optionally built.\n\nFurther information about Bitcoin Core is available in the [doc folder](/doc).\n\nLicense\n-------\n\nBitcoin Core is released under the terms of the MIT license. See [COPYING](COPYING) for more\ninformation or see https://opensource.org/license/MIT.\n\nDevelopment Process\n-------------------\n\nThe `master` branch is regularly built (see `doc/build-*.md` for instructions) and tested, but it is not guaranteed to be\ncompletely stable. [Tags](https://github.com/bitcoin/bitcoin/tags) are created\nregularly from release branches to indicate new official, stable release versions of Bitcoin Core.\n\nThe https://github.com/bitcoin-core/gui repository is used exclusively for the\ndevelopment of the GUI. Its master branch is identical in all monotree\nrepositories. Release branches and tags do not exist, so please do not fork\nthat repository unless it is for development reasons.\n\nThe contribution workflow is described in [CONTRIBUTING.md](CONTRIBUTING.md)\nand useful hints for developers can be found in [doc/developer-notes.md](doc/developer-not"
+    },
+    {
+      "repo": "unslothai/unsloth",
+      "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "lang": "Python",
+      "totalStars": 82241,
+      "starsToday": 483,
+      "themeScore": 3,
+      "homepage": "https://unsloth.ai",
+      "pushedAt": "2026-12-08T04:39:03Z",
+      "license": "Apache-2.0",
+      "readme": "<h1 align=\"center\" style=\"margin:0;\">\n  <a href=\"https://unsloth.ai/docs#gh-light-mode-only\"><img alt=\"Unsloth logo\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20black%20text.png\" height=\"76\" style=\"max-width:100%;\"></a>\n  <a href=\"https://unsloth.ai/docs#gh-dark-mode-only\"><img alt=\"Unsloth logo\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20white%20text.png\" height=\"76\" style=\"max-width:100%;\"></a>\n</h1>\n<h3 align=\"center\" style=\"margin: 0; margin-top: 0;\">\nUnsloth is the first desktop app to run and train models.\n</h3>\n\n<p align=\"center\">\n  <a href=\"#-features\">Features</a> •\n  <a href=\"#-get-started\">Quickstart</a> •\n  <a href=\"#-free-notebooks\">Notebooks</a> •\n  <a href=\"https://unsloth.ai/docs\">Documentation</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://unsloth.ai/docs/desktop\">\n    <img height=\"400\" alt=\"unsloth desktop\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth-desktop-qwen4.png\" />\n  </a>\n</p>\n\n## ⚡ Get started\nDownload the native Unsloth Desktop app for your operating system:\n<table>\n  <tr>\n    <td><b>Platform</b></td>\n    <td><b>Link</b></td>\n  </tr>\n  <tr>\n    <td><b>Windows (x64 and ARM64)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Windows.exe'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>macOS</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth"
+    },
+    {
+      "repo": "jundot/omlx",
+      "desc": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "lang": "Python",
+      "totalStars": 25066,
+      "starsToday": 305,
+      "themeScore": 3,
+      "homepage": "https://omlx.ai",
+      "pushedAt": "2026-12-08T07:03:00Z",
+      "license": "Apache-2.0",
+      "readme": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/icon-rounded-dark.svg\" width=\"140\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/images/icon-rounded-light.svg\" width=\"140\">\n    <img alt=\"oMLX\" src=\"docs/images/icon-rounded-light.svg\" width=\"140\">\n  </picture>\n</p>\n\n<h1 align=\"center\">oMLX</h1>\n<p align=\"center\"><b>LLM inference, optimized for your Mac</b><br>Continuous batching and tiered KV caching, managed directly from your menu bar.</p>\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/badge/license-Apache%202.0-blue\" alt=\"License\">\n  <img src=\"https://img.shields.io/badge/python-3.11--3.13-green\" alt=\"Python 3.11-3.13\">\n  <img src=\"https://img.shields.io/badge/platform-Apple%20Silicon-black?logo=apple\" alt=\"Apple Silicon\">\n</p>\n\n<p align=\"center\">\n  <a href=\"mailto:junkim.dot@gmail.com\">junkim.dot@gmail.com</a> · <a href=\"https://omlx.ai/me\">https://omlx.ai/me</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"#install\">Install</a> ·\n  <a href=\"#quickstart\">Quickstart</a> ·\n  <a href=\"#features\">Features</a> ·\n  <a href=\"#models\">Models</a> ·\n  <a href=\"#cli-configuration\">CLI Configuration</a> ·\n  <a href=\"https://omlx.ai/benchmarks\">Benchmarks</a> ·\n  <a href=\"https://omlx.ai\">oMLX.ai</a>\n</p>\n\n<p align=\"center\">\n  <b>English</b> ·\n  <a href=\"README.zh.md\">中文</a> ·\n  <a href=\"README.ko.md\">한국어</a> ·\n  <a href=\"README.ja.md\">日本語</a> ·\n  <a href=\"README.it.md\">Italiano</a>\n</p>\n\n---\n\n<p align=\"center\">\n  <im"
+    },
+    {
+      "repo": "flectar/mail",
+      "desc": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "lang": "Rust",
+      "totalStars": 3275,
+      "starsToday": 270,
+      "themeScore": 3,
+      "homepage": "http://flectar.com/mail/",
+      "pushedAt": "2026-12-08T05:37:44Z",
+      "license": "AGPL-3.0",
+      "readme": "<div align=\"center\">\n  <img src=\"resources/app-icon/flectar-mail-masked.png\" width=\"88\" alt=\"Flectar Mail logo\">\n  <h1 align=\"center\">\n    Flectar Mail\n  </h1>\n  <p>\n    <strong>English</strong> · <a href=\"docs/readme/README.es.md\">Español</a> · <a href=\"docs/readme/README.de.md\">Deutsch</a> ·\n    <a href=\"docs/readme/README.fr.md\">Français</a> · <a href=\"docs/readme/README.pt_BR.md\">Português (Brasil)</a> · <a href=\"docs/readme/README.ru.md\">Русский</a> ·\n    <a href=\"docs/readme/README.hi.md\">हिन्दी</a> · <a href=\"docs/readme/README.ar.md\">العربية</a> · <a href=\"docs/readme/README.zh_Hans.md\">简体中文</a>\n  </p>\n  <div align=\"center\">\n    <h3>Email, made fast again</h3>\n    <p>Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.</p>\n  </div>\n  <p>\n    <a href=\"https://flectar.com\">Website</a> ·\n    <a href=\"https://github.com/flectar/mail/issues\">Report an issue</a> ·\n    <a href=\"CONTRIBUTING.md\">Contribute</a>\n  </p>\n  <p>\n    <a href=\"LICENSE\"><img src=\"https://img.shields.io/github/license/flectar/mail?style=flat&label=license&color=2563eb\" alt=\"License: AGPL-3.0\"></a>\n    <a href=\"https://github.com/flectar/mail/releases\"><img src=\"https://img.shields.io/github/downloads/flectar/mail/total?style=flat&label=downloads&color=16a34a\" alt=\"Downloads across all releases\"></a>\n    <a href=\"https://github.com/flectar/mail/releases\"><img src=\"https://img.shields.io/github/v/release/flectar/mail?dis"
+    },
+    {
+      "repo": "thesysdev/openui",
+      "desc": "The Open Standard for Generative UI",
+      "lang": "TypeScript",
+      "totalStars": 20942,
+      "starsToday": 1306,
+      "themeScore": 0,
+      "homepage": "https://www.openui.com",
+      "pushedAt": "2026-12-08T06:18:57Z",
+      "license": "MIT",
+      "readme": "<div align=\"center\">\n\n<a href=\"https://www.openui.com\" target=\"_blank\" rel=\"noopener noreferrer\">\n  <img \n    src=\"./assets/banner.png\" \n    alt=\"OpenUI - The Open Standard for Generative UI\" \n    width=\"100%\" \n    style=\"cursor: pointer;\"\n  >\n</a>\n\n# OpenUI - The Open Standard for Generative UI\n\n<p align=\"center\">\n  <a href=\"https://github.com/thesysdev/openui/actions/workflows/build-js.yml\"><img alt=\"Build\" src=\"https://github.com/thesysdev/openui/actions/workflows/build-js.yml/badge.svg\"></a>\n  <a href=\"./LICENSE\"><img alt=\"License: MIT\" src=\"https://img.shields.io/badge/License-MIT-blue.svg\"></a>\n  <a href=\"https://discord.com/invite/Pbv5PsqUSv\"><img alt=\"Discord\" src=\"https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdiscord.com%2Fapi%2Fv10%2Finvites%2FPbv5PsqUSv%3Fwith_counts%3Dtrue&query=%24.approximate_presence_count&label=Discord&suffix=%20online&logo=discord&logoColor=white&color=5865F2\"></a>\n</p>\n\n<a href=\"https://trendshift.io/repositories/22357\" target=\"_blank\"><img src=\"https://trendshift.io/api/badge/repositories/22357\" alt=\"thesysdev%2Fopenui | Trendshift\" style=\"width: 250px; height: 55px;\" width=\"250\" height=\"55\"/></a>\n\n</div>\n\nOpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, and `@openuidev/channels` renders the same output as native, interactive messages in Slack, "
+    },
+    {
+      "repo": "RinDig/icm-architect",
+      "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "lang": "Python",
+      "totalStars": 0,
+      "starsToday": 1293,
+      "themeScore": 0
+    },
+    {
+      "repo": "magnitudedev/magnitude",
+      "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "lang": "Rust",
+      "totalStars": 0,
+      "starsToday": 1026,
+      "themeScore": 0
+    }
+  ],
+  "recentTitles": [
+    "三个人轮流抢一部手机回 WhatsApp？wacrm 让小团队自建共享收件箱和销售看板",
+    "不露脸也好看：背影、帽檐和镜子的 4 个拍法",
+    "另一只手放哪？4 张照片里的手位拆解",
+    "一套驼色开衫走港岛：街口、护栏、灯墙、海边 4 个机位"
+  ],
+  "recentOpenings": [
+    "github-trending-2026-12-07.md: 做外贸、跨境电商或者海外独立站的小团队，很多都有这样一部「公司手机」：上面登着唯一的 WhatsApp 商业号，白天运营拿着回咨询，晚上换值班的人接手，谁跟哪个买家聊到哪一步，全靠翻聊天记录和群里一句「这个我在跟」。人一多，漏回、重复回、两个人同时给同一个人报不同说法的情况就开始出现。 想正经一点，就去看 Kommo、Trengo、respond.io、WATI 这类托管的 WhatsApp CR",
+    "github-trending-2026-07-12.md: 开完会要补一段纪要，脑子里话是成句的，手在键盘上却只有每分钟六七十字。macOS 自带的听写试过，标点靠喊、专有名词全靠猜，写两句就得回头修三处；市面上体验好的听写 App 倒是有，但基本都是订阅制，一个月十来美元，而且大多要把录音送到云端处理——为了省点打字时间，把自己说过的每句话都交出去，这笔账很多人算不过来。 于是「说话快过打字」这件事，在 Mac 上长期卡在一个尴尬位置：免费的不好用，好用",
+    "github-trending-2026-07-11.md: 想找两年前跟客户聊的一个报价，微信搜索框里换了四五个关键词，翻出来的全是无关的群消息；想把和家人的聊天记录存一份出来，发现除了截图没有像样的办法。微信用了十年，聊天记录早就成了很多人最重要的个人档案，但它被锁在一个既搜不动、也导不出的黑盒里。 换手机、重装系统的时候这种感觉最强烈：迁移聊天记录要么靠官方那个慢得离谱的一键迁移，要么认命丢掉。你的数据在你手机里，但它不属于你。"
+  ]
+}
