@@ -1,0 +1,134 @@
+{
+  "ok": true,
+  "date": "2026-12-10",
+  "source": "github-trending",
+  "since": "daily",
+  "theme": {
+    "name": "开发提效 / 编程工具",
+    "keywords": [
+      "developer",
+      "debug",
+      "code",
+      "test",
+      "review",
+      "cli",
+      "sdk",
+      "terminal",
+      "editor",
+      "git"
+    ],
+    "description": "优先挑通用开发提效工具，避免连续写同一类 AI 编码助手生态。"
+  },
+  "excludedCount": 1,
+  "excludedRepos": [
+    "magnitudedev/magnitude"
+  ],
+  "recentRepos": [
+    "arnasdon/wacrm",
+    "magnitudedev/magnitude"
+  ],
+  "candidates": [
+    {
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "lang": "TypeScript",
+      "totalStars": 6251,
+      "starsToday": 463,
+      "themeScore": 6,
+      "homepage": "https://locallyuncensored.com",
+      "pushedAt": "2026-12-09T01:36:09Z",
+      "license": "AGPL-3.0",
+      "readme": "<div align=\"center\">\n\n<img src=\"logos/LU-monogram-bw.png\" alt=\"Locally Uncensored\" width=\"80\">\n\n# Locally Uncensored\n\n**The all-in-one local AI studio for your desktop. Chat, images, video and a coding agent in one app. Install it, pick a model, go.**\n\nFree and open source. In local mode everything runs on your own machine. No Docker, no terminal, no config files. The platforms are listed under [Download](#download).\n\n[![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)\n[![GitHub stars](https://img.shields.io/github/stars/PurpleDoubleD/locally-uncensored?style=social)](https://github.com/PurpleDoubleD/locally-uncensored/stargazers)\n[![GitHub last commit](https://img.shields.io/github/last-commit/PurpleDoubleD/locally-uncensored)](https://github.com/PurpleDoubleD/locally-uncensored/commits)\n[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/PurpleDoubleD/locally-uncensored/badge)](https://scorecard.dev/viewer/?uri=github.com/PurpleDoubleD/locally-uncensored)\n[![CodeQL](https://github.com/PurpleDoubleD/locally-uncensored/actions/workflows/codeql.yml/badge.svg)](https://github.com/PurpleDoubleD/locally-uncensored/actions/workflows/codeql.yml)\n[![GitHub Discussions](https://img.shields.io/github/discussions/PurpleDoubleD/locally-uncensored)](https://github.com/PurpleDoubleD/locally-uncensored/discussions)\n[![Discord](https://img.shields.io/discord/1496087522042843146?style=flat-square&logo=discord&l"
+    },
+    {
+      "repo": "elastic/elasticsearch",
+      "desc": "Free and Open Source, Distributed, RESTful Search Engine",
+      "lang": "Java",
+      "totalStars": 79204,
+      "starsToday": 196,
+      "themeScore": 3,
+      "homepage": "https://www.elastic.co/products/elasticsearch",
+      "pushedAt": "2026-12-09T22:33:55Z",
+      "license": "NOASSERTION",
+      "readme": "= Elasticsearch\n\nElasticsearch is a distributed search and analytics engine, scalable data store and vector database optimized for speed and relevance on production-scale workloads. Elasticsearch is the foundation of Elastic's open Stack platform. Search in near real-time over massive datasets, perform vector searches, integrate with generative AI applications, and much more.\n\nUse cases enabled by Elasticsearch include:\n\n* https://www.elastic.co/search-labs/blog/retrieval-augmented-generation-rag[Retrieval Augmented Generation (RAG)]\n* https://www.elastic.co/search-labs/blog/category/vector-search[Vector search]\n* Full-text search\n* Logs\n* Metrics\n* Application performance monitoring (APM)\n* Security logs\n\n\\... and more!\n\nTo learn more about Elasticsearch's features and capabilities, see our\nhttps://www.elastic.co/products/elasticsearch[product page].\n\nTo access information on https://www.elastic.co/search-labs/blog/categories/ml-research[machine learning innovations] and the latest https://www.elastic.co/search-labs/blog/categories/lucene[Lucene contributions from Elastic], more information can be found in https://www.elastic.co/search-labs[Search Labs].\n\n[[get-started]]\n== Get started\n\nThe simplest way to set up Elasticsearch is to create a managed deployment with\nhttps://www.elastic.co/cloud/as-a-service[Elasticsearch Service on Elastic\nCloud].\n\nIf you prefer to install and manage Elasticsearch yourself, you can download\nthe latest version from\nhttps://www.elastic.co/downl"
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "lang": "JavaScript",
+      "totalStars": 35359,
+      "starsToday": 175,
+      "themeScore": 1,
+      "homepage": "https://contextmode.ai",
+      "pushedAt": "2026-12-09T03:32:46Z",
+      "license": "NOASSERTION",
+      "readme": "# Context Mode\n\n**A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever.**\n\n[![npm downloads](https://img.shields.io/npm/dt/context-mode?label=npm%20downloads)](https://www.npmjs.com/package/context-mode) [![GitHub stars](https://img.shields.io/github/stars/mksglu/context-mode?style=flat&color=yellow)](https://github.com/mksglu/context-mode) [![Discord](https://img.shields.io/discord/1478479412700909750?label=Discord&logo=discord&color=5865f2)](https://discord.gg/DCN9jUgN5v) [![License: ELv2](https://img.shields.io/badge/License-ELv2-blue.svg)](LICENSE)\n\n**35K GitHub stars · 1.1M npm downloads** (read 2026-12-09, [stats.json](stats.json)) · on the Hacker News front page and GitHub Trending: [charts and sources](#adoption-stars-and-npm-downloads)\n\n> The Context Mode plugin is free and local, with its source open on GitHub. **Context Mode Gateway** is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. [See how the Gateway works](https://contextmode.ai/docs/how-saving-works?utm_source=github&utm_medium=readme&utm_content=quote)\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/readme/hero-dark.png\">\n  <img src=\"docs/assets/readme/hero-ligh"
+    },
+    {
+      "repo": "hindsightai/hindsight",
+      "desc": "Hindsight: Agent Memory That Learns",
+      "lang": "Python",
+      "totalStars": 68310,
+      "starsToday": 1563,
+      "themeScore": 0,
+      "homepage": "https://hindsight.ai/oss",
+      "pushedAt": "2026-12-09T20:17:52Z",
+      "license": "MIT",
+      "readme": "<div align=\"center\">\n\n![Hindsight Banner](./hindsight-docs/static/img/hindsight-github-banner.png)\n\n[Documentation](https://hindsight.ai/oss) • [Integrations](https://hindsight.ai/oss/integrations) • [Cookbook](https://hindsight.ai/oss/cookbook) • [Benchmarks](https://benchmarks.hindsight.ai/) • [Paper](https://arxiv.org/abs/2512.12818) • [Hindsight Cloud](https://ui.hindsight.ai)\n\n[![Release](https://github.com/hindsightai/hindsight/actions/workflows/release.yml/badge.svg)](https://github.com/hindsightai/hindsight/actions/workflows/release.yml)\n[![Version](https://img.shields.io/pypi/v/hindsight-api?logo=python&logoColor=white&label=version&color=blue)](https://pypi.org/project/hindsight-api/)\n[![PyPI Downloads](https://img.shields.io/pypi/dm/hindsight-client?logo=pypi&logoColor=white&label=PyPI&color=blue)](https://pypi.org/project/hindsight-client/)\n[![NPM Downloads](https://img.shields.io/npm/dm/%40vectorize-io%2Fhindsight-client?logo=npm&logoColor=white&label=NPM&color=blue)](https://www.npmjs.com/package/@vectorize-io/hindsight-client)\n[![Slack Community](https://img.shields.io/badge/Slack-Join%20Community-4A154B?logo=slack)](https://hindsight.ai/slack)\n[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)\n<br/>\n<p align=\"center\">\n <a href=\"https://www.star-history.com/hindsightai/hindsight\"><img src=\"https://api.star-history.com/badge?repo=hindsightai/hindsight&type=rank\" alt=\"Star History Rank\" /> <img src=\"https:/"
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "lang": "Python",
+      "totalStars": 9877,
+      "starsToday": 602,
+      "themeScore": 0,
+      "homepage": "https://decepticon.red",
+      "pushedAt": "2026-12-09T07:36:23Z",
+      "license": "Apache-2.0",
+      "readme": "[![English](https://img.shields.io/badge/Language-English-blue?style=for-the-badge)](README.md)\n[![한국어](https://img.shields.io/badge/Language-한국어-red?style=for-the-badge)](README_KO.md)\n\n<div align=\"center\">\n  <img src=\"assets/logo_banner.png\" alt=\"Decepticon Logo\">\n</div>\n\n<h1 align=\"center\">Decepticon — Autonomous Red Team Agent</h1>\n\n> **Project status:** We’re porting all of Decepticon to Rust. We’re also building a desktop app for Windows, Linux, and macOS.\n\n<p align=\"center\"><i>\"Another AI hacker? Let us guess — it runs nmap and writes a report.\"</i></p>\n\n<div align=\"center\">\n\n<a href=\"https://trendshift.io/repositories/15987?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-15987\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/15987\" alt=\"BitterSecurity%2FDecepticon | Trendshift\" width=\"250\" height=\"55\"/></a>\n<a href=\"https://trendshift.io/repositories/15987?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-15987\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/15987/daily?language=Python\" alt=\"BitterSecurity%2FDecepticon | Trendshift\" width=\"250\" height=\"55\"/></a>\n\n<br/>\n\n<a href=\"https://github.com/BitterSecurity/Decepticon/blob/main/LICENSE\">\n  <img src=\"https://img.shields.io/github/license/BitterSecurity/Decepticon?style=for-the-badge&color=blue\" alt=\"License: Apache 2.0\">\n</a>\n<a href=\"http"
+    },
+    {
+      "repo": "langbot-app/LangBot",
+      "desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "lang": "Python",
+      "totalStars": 20557,
+      "starsToday": 387,
+      "themeScore": 0,
+      "homepage": "https://space.langbot.app/cloud",
+      "pushedAt": "2026-12-09T16:29:31Z",
+      "license": "Apache-2.0",
+      "readme": "<p align=\"center\">\n<a href=\"https://langbot.app\">\n<img width=\"130\" src=\"res/logo-blue.png\" alt=\"LangBot\"/>\n</a>\n\n<div align=\"center\">\n\n<a href=\"https://www.producthunt.com/products/langbot/launches/langbot?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-langbot\" target=\"_blank\" rel=\"noopener noreferrer\"><img alt=\"LangBot - Easy-to-use global IM bot platform designed for the LLM era | Product Hunt\" width=\"250\" height=\"54\" src=\"https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=979554&amp;theme=light&amp;t=1782822143403\"></a>\n\n<h3>Production-grade platform for building agentic IM bots.</h3>\n<h4>Quickly build, debug, and ship AI bots to Slack, Discord, Telegram, WeChat, and more.</h4>\n\nEnglish / [简体中文](README_CN.md) / [繁體中文](README_TW.md) / [日本語](README_JP.md) / [Español](README_ES.md) / [Français](README_FR.md) / [한국어](README_KO.md) / [Русский](README_RU.md) / [Tiếng Việt](README_VI.md)\n\n[![Discord](https://img.shields.io/discord/1335141740050649118?logo=discord&labelColor=%20%235462eb&logoColor=%20%23f5f5f5&color=%20%235462eb)](https://discord.gg/wdNEHETs87)\n[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/langbot-app/LangBot)\n[![GitHub release (latest by date)](https://img.shields.io/github/v/release/langbot-app/LangBot)](https://github.com/langbot-app/LangBot/releases/latest)\n<img src=\"https://img.shields.io/badge/python-3.11%20~%203.14-blue.svg\" alt=\"python\">\n[![GitHub stars](https://img.shields"
+    },
+    {
+      "repo": "unslothai/unsloth",
+      "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "lang": "Python",
+      "totalStars": 0,
+      "starsToday": 344,
+      "themeScore": 0
+    },
+    {
+      "repo": "ethanplusai/sellbird",
+      "desc": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "lang": "Python",
+      "totalStars": 0,
+      "starsToday": 241,
+      "themeScore": 0
+    }
+  ],
+  "recentTitles": [
+    "三个人轮流抢一部手机回 WhatsApp？wacrm 让小团队自建共享收件箱和销售看板",
+    "不露脸也好看：背影、帽檐和镜子的 4 个拍法",
+    "另一只手放哪？4 张照片里的手位拆解",
+    "一套驼色开衫走港岛：街口、护栏、灯墙、海边 4 个机位",
+    "健身房镜前别只会举手机：正面、斜站、背影、侧后 4 个拍法",
+    "显卡只有 8G，也想在自己电脑上跑大模型？Magnitude 把模型拆进显存、内存和硬盘"
+  ],
+  "recentOpenings": [
+    "github-trending-2026-12-09.md: 下载过开源大模型的人，多半都经历过这一刻：在 Hugging Face 上看中一个口碑很好的模型，点开文件列表，几十 GB 起步；再看看自己电脑，显卡 8G 显存，内存 32G，当场劝退。退而求其次换个小一号的版本，能跑了，可回答质量和网上演示的根本不是一回事。 另一条路是老老实实买 API。写代码、改文档、跑自动化脚本，token 一天天烧下去，月底看账单才发现，最常调用的其实就是那几件小事。更",
+    "github-trending-2026-12-07.md: 做外贸、跨境电商或者海外独立站的小团队，很多都有这样一部「公司手机」：上面登着唯一的 WhatsApp 商业号，白天运营拿着回咨询，晚上换值班的人接手，谁跟哪个买家聊到哪一步，全靠翻聊天记录和群里一句「这个我在跟」。人一多，漏回、重复回、两个人同时给同一个人报不同说法的情况就开始出现。 想正经一点，就去看 Kommo、Trengo、respond.io、WATI 这类托管的 WhatsApp CR",
+    "github-trending-2026-07-12.md: 开完会要补一段纪要，脑子里话是成句的，手在键盘上却只有每分钟六七十字。macOS 自带的听写试过，标点靠喊、专有名词全靠猜，写两句就得回头修三处；市面上体验好的听写 App 倒是有，但基本都是订阅制，一个月十来美元，而且大多要把录音送到云端处理——为了省点打字时间，把自己说过的每句话都交出去，这笔账很多人算不过来。 于是「说话快过打字」这件事，在 Mac 上长期卡在一个尴尬位置：免费的不好用，好用",
+    "github-trending-2026-07-11.md: 想找两年前跟客户聊的一个报价，微信搜索框里换了四五个关键词，翻出来的全是无关的群消息；想把和家人的聊天记录存一份出来，发现除了截图没有像样的办法。微信用了十年，聊天记录早就成了很多人最重要的个人档案，但它被锁在一个既搜不动、也导不出的黑盒里。 换手机、重装系统的时候这种感觉最强烈：迁移聊天记录要么靠官方那个慢得离谱的一键迁移，要么认命丢掉。你的数据在你手机里，但它不属于你。"
+  ]
+}
