@@ -1,42 +1,47 @@
 {
   "ok": true,
-  "runAt": "2026-12-08T00:40:53.221Z",
-  "localDate": "2026-12-08",
+  "runAt": "2026-12-09T00:40:35.102Z",
+  "localDate": "2026-12-09",
   "dryRun": false,
   "results": [
     {
-      "id": "2026-12-07-card-x2",
+      "id": "2026-12-09-card-x",
       "type": "card",
-      "date": "2026-12-07",
+      "date": "2026-12-09",
       "repo": "",
       "attempts": 1,
       "host": "PHQC",
       "status": "pushed",
-      "title": "另一只手放哪？4 张照片里的手位拆解",
-      "digest": "撩头发、捏裤腰、手垂身侧、拿餐具回头：给空着的那只手找件事做，拍照就不僵。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yy5GgJ7auvbrdN9p3-q49ahICH9quZz9n4dgvGHImpmGh",
+      "title": "健身房镜前别只会举手机：正面、斜站、背影、侧后 4 个拍法",
+      "digest": "同一身运动套装在健身房拍四张不重样：正面挡脸、斜站拉远、背影举高手机、侧后抓拍，换朝向就换画面。",
+      "media_id": "jqOYw9yOal6xfUxrJP0yy_A7udRcO12o8dg3DBbhp7F6DGJdFo-hogK5-lkdoVmW",
       "imageCount": 4,
       "verifyOk": true,
       "verifyIssues": [],
-      "finishedAt": "2026-12-08T00:40:32.623Z",
-      "localDate": "2026-12-08"
+      "finishedAt": "2026-12-09T00:40:28.687Z",
+      "localDate": "2026-12-09"
     },
     {
-      "id": "2026-12-08-card-x",
-      "type": "card",
-      "date": "2026-12-08",
-      "repo": "",
+      "id": "2026-12-09-daily",
+      "type": "daily",
+      "date": "2026-12-09",
+      "repo": "magnitudedev/magnitude",
       "attempts": 1,
       "host": "PHQC",
       "status": "pushed",
-      "title": "一套驼色开衫走港岛：街口、护栏、灯墙、海边 4 个机位",
-      "digest": "同一身衣服拍四张不重样：街口抬膝、护栏后靠、灯墙抱臂、海边闭眼，靠换支点换出四种画面。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yy6XzemASbNy3RVDUQAGrFduKR53Hjr9GNMu0yf2c76Fr",
-      "imageCount": 4,
+      "title": "显卡只有 8G，也想在自己电脑上跑大模型？Magnitude 把模型拆进显存、内存和硬盘",
+      "digest": "显存不够跑不了大模型？Magnitude 把模型分层放进显存、内存和 SSD，讲清谁适合试、怎么上手、别踩哪些坑。",
+      "media_id": "jqOYw9yOal6xfUxrJP0yy3XWOZau8zXeNTMJDWzZXLH1RQr_Iug22R-yPm0fq7Nr",
       "verifyOk": true,
-      "verifyIssues": [],
-      "finishedAt": "2026-12-08T00:40:53.218Z",
-      "localDate": "2026-12-08"
+      "verifyIssues": [
+        {
+          "name": "link_count",
+          "note": "提交 2 链接 / 拉回 0 链接",
+          "known": true
+        }
+      ],
+      "finishedAt": "2026-12-09T00:40:35.100Z",
+      "localDate": "2026-12-09"
     }
   ]
 }

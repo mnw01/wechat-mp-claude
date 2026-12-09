@@ -26,5 +26,19 @@
     "repo": "",
     "media_id": "jqOYw9yOal6xfUxrJP0yy6XzemASbNy3RVDUQAGrFduKR53Hjr9GNMu0yf2c76Fr",
     "markdown": "articles\\photo-card-2026-12-08-x.md"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "健身房镜前别只会举手机：正面、斜站、背影、侧后 4 个拍法",
+    "repo": "",
+    "media_id": "jqOYw9yOal6xfUxrJP0yy_A7udRcO12o8dg3DBbhp7F6DGJdFo-hogK5-lkdoVmW",
+    "markdown": "articles\\photo-card-2026-12-09-x.md"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "显卡只有 8G，也想在自己电脑上跑大模型？Magnitude 把模型拆进显存、内存和硬盘",
+    "repo": "magnitudedev/magnitude",
+    "media_id": "jqOYw9yOal6xfUxrJP0yy3XWOZau8zXeNTMJDWzZXLH1RQr_Iug22R-yPm0fq7Nr",
+    "markdown": "articles\\github-trending-2026-12-09.md"
   }
 ]
