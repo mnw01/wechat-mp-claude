@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-10-daily",
+  "type": "daily",
+  "date": "2026-12-10",
+  "markdown": "2026-12-10-daily.md",
+  "target": "github-trending-2026-12-10.md",
+  "title": "群里天天有人问同样的问题？LangBot 把一个 AI 助手同时接进微信、飞书、钉钉和 QQ",
+  "digest": "一次部署，把 AI 助手接进企业微信、飞书、钉钉和 QQ 群，接住重复提问；附上手路径和个人号风控等坑。",
+  "repo": "langbot-app/LangBot",
+  "cover": "",
+  "author": "",
+  "photosDir": ""
+}
