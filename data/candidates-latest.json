@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "source": "github-trending",
   "since": "daily",
   "theme": {
@@ -21,8 +21,8 @@
   },
   "excludedCount": 2,
   "excludedRepos": [
-    "magnitudedev/magnitude",
-    "langbot-app/LangBot"
+    "langbot-app/LangBot",
+    "magnitudedev/magnitude"
   ],
   "recentRepos": [
     "arnasdon/wacrm",
@@ -34,23 +34,47 @@
       "repo": "PurpleDoubleD/locally-uncensored",
       "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "lang": "TypeScript",
-      "totalStars": 6738,
-      "starsToday": 504,
+      "totalStars": 7282,
+      "starsToday": 1094,
       "themeScore": 9,
       "homepage": "https://locallyuncensored.com",
-      "pushedAt": "2026-12-09T01:36:09Z",
+      "pushedAt": "2026-12-10T22:24:51Z",
       "license": "AGPL-3.0",
       "readme": "<div align=\"center\">\n\n<img src=\"logos/LU-monogram-bw.png\" alt=\"Locally Uncensored\" width=\"80\">\n\n# Locally Uncensored\n\n**The all-in-one local AI studio for your desktop. Chat, images, video and a coding agent in one app. Install it, pick a model, go.**\n\nFree and open source. In local mode everything runs on your own machine. No Docker, no terminal, no config files. The platforms are listed under [Download](#download).\n\n[![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)\n[![GitHub stars](https://img.shields.io/github/stars/PurpleDoubleD/locally-uncensored?style=social)](https://github.com/PurpleDoubleD/locally-uncensored/stargazers)\n[![GitHub last commit](https://img.shields.io/github/last-commit/PurpleDoubleD/locally-uncensored)](https://github.com/PurpleDoubleD/locally-uncensored/commits)\n[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/PurpleDoubleD/locally-uncensored/badge)](https://scorecard.dev/viewer/?uri=github.com/PurpleDoubleD/locally-uncensored)\n[![CodeQL](https://github.com/PurpleDoubleD/locally-uncensored/actions/workflows/codeql.yml/badge.svg)](https://github.com/PurpleDoubleD/locally-uncensored/actions/workflows/codeql.yml)\n[![GitHub Discussions](https://img.shields.io/github/discussions/PurpleDoubleD/locally-uncensored)](https://github.com/PurpleDoubleD/locally-uncensored/discussions)\n[![Discord](https://img.shields.io/discord/1496087522042843146?style=flat-square&logo=discord&l"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "desc": "The agent that grows with you",
+      "lang": "Python",
+      "totalStars": 270182,
+      "starsToday": 376,
+      "themeScore": 3,
+      "homepage": "https://hermesagent.com",
+      "pushedAt": "2026-12-10T22:35:23Z",
+      "license": "NOASSERTION",
+      "readme": "<p align=\"center\">\n  <img src=\"assets/banner.png\" alt=\"Hermes Agent\" width=\"100%\">\n</p>\n\n# Hermes Agent ☤\n<p align=\"center\">\n  <a href=\"https://hermes-agent.nousresearch.com/\">Hermes Agent</a> | <a href=\"https://hermes-agent.nousresearch.com/\">Hermes Desktop</a>\n</p>\n<p align=\"center\">\n  <a href=\"https://hermes-agent.nousresearch.com/docs/\"><img src=\"https://img.shields.io/badge/Docs-hermes--agent.nousresearch.com-FFD700?style=for-the-badge\" alt=\"Documentation\"></a>\n  <a href=\"https://discord.gg/NousResearch\"><img src=\"https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white\" alt=\"Discord\"></a>\n  <a href=\"https://github.com/NousResearch/hermes-agent/blob/main/LICENSE\"><img src=\"https://img.shields.io/badge/License-MIT-green?style=for-the-badge\" alt=\"License: MIT\"></a>\n  <a href=\"https://nousresearch.com\"><img src=\"https://img.shields.io/badge/Built%20by-Nous%20Research-blueviolet?style=for-the-badge\" alt=\"Built by Nous Research\"></a>\n  <a href=\"README.zh-CN.md\"><img src=\"https://img.shields.io/badge/Lang-中文-red?style=for-the-badge\" alt=\"中文\"></a>\n  <a href=\"README.ur-pk.md\"><img src=\"https://img.shields.io/badge/Lang-اردو-green?style=for-the-badge\" alt=\"اردو\"></a>\n  <a href=\"README.es.md\"><img src=\"https://img.shields.io/badge/Lang-Español-orange?style=for-the-badge\" alt=\"Español\"></a>\n</p>\n\n**The self-improving AI agent built by [Nous Research](https://nousresearch.com).** It's the only agent with a built-in learning loop — it creates skill"
+    },
+    {
+      "repo": "koala73/worldmonitor",
+      "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "lang": "TypeScript",
+      "totalStars": 92232,
+      "starsToday": 357,
+      "themeScore": 3,
+      "homepage": "https://www.worldmonitor.app",
+      "pushedAt": "2026-12-10T22:18:59Z",
+      "license": "AGPL-3.0",
+      "readme": "# World Monitor\n\n[简体中文](README.zh-CN.md) | [日本語](README.ja-JP.md) | [Русский](README.ru.md)\n\n**Real-time global intelligence dashboard** — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface.\n\nThe World Monitor name and wordmark identify the official site at [www.worldmonitor.app](https://www.worldmonitor.app), so please don't present a fork as the official site.\n\n[![GitHub stars](https://img.shields.io/github/stars/koala73/worldmonitor?style=social)](https://github.com/koala73/worldmonitor/stargazers)\n[![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)\n[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)\n[![Last commit](https://img.shields.io/github/last-commit/koala73/worldmonitor)](https://github.com/koala73/worldmonitor/commits/main)\n[![Latest release](https://img.shields.io/github/v/release/koala73/worldmonitor?style=flat)](https://github.com/koala73/worldmonitor/releases/latest)\n[![npm: worldmonitor](https://img.shields.io/npm/v/worldmonitor?logo=npm&label=npm)](https://www.npmjs.com/package/worldmonitor)\n[![skills.sh](https://skills.sh/b/koala73/worldmonitor)](https://skills.sh/koala73/worldmonitor)\n\n<p align=\"center\">\n  <a href=\"https://www.worldmonitor.app\"><img src=\"https://img.shields.io/badge/Web_App-worldmonitor.app-blue?style=for-the-badg"
     },
     {
       "repo": "elastic/elasticsearch",
       "desc": "Free and Open Source, Distributed, RESTful Search Engine",
       "lang": "Java",
-      "totalStars": 79314,
-      "starsToday": 202,
+      "totalStars": 79416,
+      "starsToday": 233,
       "themeScore": 3,
       "homepage": "https://www.elastic.co/products/elasticsearch",
-      "pushedAt": "2026-12-10T09:20:52Z",
+      "pushedAt": "2026-12-10T22:20:43Z",
       "license": "NOASSERTION",
       "readme": "= Elasticsearch\n\nElasticsearch is a distributed search and analytics engine, scalable data store and vector database optimized for speed and relevance on production-scale workloads. Elasticsearch is the foundation of Elastic's open Stack platform. Search in near real-time over massive datasets, perform vector searches, integrate with generative AI applications, and much more.\n\nUse cases enabled by Elasticsearch include:\n\n* https://www.elastic.co/search-labs/blog/retrieval-augmented-generation-rag[Retrieval Augmented Generation (RAG)]\n* https://www.elastic.co/search-labs/blog/category/vector-search[Vector search]\n* Full-text search\n* Logs\n* Metrics\n* Application performance monitoring (APM)\n* Security logs\n\n\\... and more!\n\nTo learn more about Elasticsearch's features and capabilities, see our\nhttps://www.elastic.co/products/elasticsearch[product page].\n\nTo access information on https://www.elastic.co/search-labs/blog/categories/ml-research[machine learning innovations] and the latest https://www.elastic.co/search-labs/blog/categories/lucene[Lucene contributions from Elastic], more information can be found in https://www.elastic.co/search-labs[Search Labs].\n\n[[get-started]]\n== Get started\n\nThe simplest way to set up Elasticsearch is to create a managed deployment with\nhttps://www.elastic.co/cloud/as-a-service[Elasticsearch Service on Elastic\nCloud].\n\nIf you prefer to install and manage Elasticsearch yourself, you can download\nthe latest version from\nhttps://www.elastic.co/downl"
     },
@@ -58,64 +82,40 @@
       "repo": "hindsightai/hindsight",
       "desc": "Hindsight: Agent Memory That Learns",
       "lang": "Python",
-      "totalStars": 68899,
-      "starsToday": 1573,
+      "totalStars": 69615,
+      "starsToday": 2236,
       "themeScore": 0,
       "homepage": "https://hindsight.ai/oss",
-      "pushedAt": "2026-12-10T09:31:43Z",
+      "pushedAt": "2026-12-10T22:35:48Z",
       "license": "MIT",
       "readme": "<div align=\"center\">\n\n![Hindsight Banner](./hindsight-docs/static/img/hindsight-github-banner.png)\n\n[Documentation](https://hindsight.ai/oss) • [Integrations](https://hindsight.ai/oss/integrations) • [Cookbook](https://hindsight.ai/oss/cookbook) • [Benchmarks](https://benchmarks.hindsight.ai/) • [Paper](https://arxiv.org/abs/2512.12818) • [Hindsight Cloud](https://ui.hindsight.ai)\n\n[![Release](https://github.com/hindsightai/hindsight/actions/workflows/release.yml/badge.svg)](https://github.com/hindsightai/hindsight/actions/workflows/release.yml)\n[![Version](https://img.shields.io/pypi/v/hindsight-api?logo=python&logoColor=white&label=version&color=blue)](https://pypi.org/project/hindsight-api/)\n[![PyPI Downloads](https://img.shields.io/pypi/dm/hindsight-client?logo=pypi&logoColor=white&label=PyPI&color=blue)](https://pypi.org/project/hindsight-client/)\n[![NPM Downloads](https://img.shields.io/npm/dm/%40vectorize-io%2Fhindsight-client?logo=npm&logoColor=white&label=NPM&color=blue)](https://www.npmjs.com/package/@vectorize-io/hindsight-client)\n[![Slack Community](https://img.shields.io/badge/Slack-Join%20Community-4A154B?logo=slack)](https://hindsight.ai/slack)\n[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)\n<br/>\n<p align=\"center\">\n <a href=\"https://www.star-history.com/hindsightai/hindsight\"><img src=\"https://api.star-history.com/badge?repo=hindsightai/hindsight&type=rank\" alt=\"Star History Rank\" /> <img src=\"https:/"
-    },
-    {
-      "repo": "BitterSecurity/Decepticon",
-      "desc": "Autonomous Hacking Agent for Red Team",
-      "lang": "Python",
-      "totalStars": 10309,
-      "starsToday": 601,
-      "themeScore": 0,
-      "homepage": "https://decepticon.red",
-      "pushedAt": "2026-12-09T07:36:23Z",
-      "license": "Apache-2.0",
-      "readme": "[![English](https://img.shields.io/badge/Language-English-blue?style=for-the-badge)](README.md)\n[![한국어](https://img.shields.io/badge/Language-한국어-red?style=for-the-badge)](README_KO.md)\n\n<div align=\"center\">\n  <img src=\"assets/logo_banner.png\" alt=\"Decepticon Logo\">\n</div>\n\n<h1 align=\"center\">Decepticon — Autonomous Red Team Agent</h1>\n\n> **Project status:** We’re porting all of Decepticon to Rust. We’re also building a desktop app for Windows, Linux, and macOS.\n\n<p align=\"center\"><i>\"Another AI hacker? Let us guess — it runs nmap and writes a report.\"</i></p>\n\n<div align=\"center\">\n\n<a href=\"https://trendshift.io/repositories/15987?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-15987\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/15987\" alt=\"BitterSecurity%2FDecepticon | Trendshift\" width=\"250\" height=\"55\"/></a>\n<a href=\"https://trendshift.io/repositories/15987?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-15987\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/15987/daily?language=Python\" alt=\"BitterSecurity%2FDecepticon | Trendshift\" width=\"250\" height=\"55\"/></a>\n\n<br/>\n\n<a href=\"https://github.com/BitterSecurity/Decepticon/blob/main/LICENSE\">\n  <img src=\"https://img.shields.io/github/license/BitterSecurity/Decepticon?style=for-the-badge&color=blue\" alt=\"License: Apache 2.0\">\n</a>\n<a href=\"http"
-    },
-    {
-      "repo": "unslothai/unsloth",
-      "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "lang": "Python",
-      "totalStars": 83050,
-      "starsToday": 344,
-      "themeScore": 0,
-      "homepage": "https://unsloth.ai",
-      "pushedAt": "2026-12-10T09:31:35Z",
-      "license": "Apache-2.0",
-      "readme": "<h1 align=\"center\" style=\"margin:0;\">\n  <a href=\"https://unsloth.ai/docs#gh-light-mode-only\"><img alt=\"Unsloth logo\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20black%20text.png\" height=\"76\" style=\"max-width:100%;\"></a>\n  <a href=\"https://unsloth.ai/docs#gh-dark-mode-only\"><img alt=\"Unsloth logo\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20white%20text.png\" height=\"76\" style=\"max-width:100%;\"></a>\n</h1>\n<h3 align=\"center\" style=\"margin: 0; margin-top: 0;\">\nUnsloth is the first desktop app to run and train models.\n</h3>\n\n<p align=\"center\">\n  <a href=\"#-features\">Features</a> •\n  <a href=\"#-get-started\">Quickstart</a> •\n  <a href=\"#-free-notebooks\">Notebooks</a> •\n  <a href=\"https://unsloth.ai/docs\">Documentation</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://unsloth.ai/docs/desktop\">\n    <img height=\"400\" alt=\"unsloth desktop\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth-desktop-qwen4.png\" />\n  </a>\n</p>\n\n## ⚡ Get started\nDownload the native Unsloth Desktop app for your operating system:\n<table>\n  <tr>\n    <td><b>Platform</b></td>\n    <td><b>Link</b></td>\n  </tr>\n  <tr>\n    <td><b>Windows (x64 and ARM64)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Windows.exe'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>macOS</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth"
-    },
-    {
-      "repo": "ethanplusai/sellbird",
-      "desc": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-      "lang": "Python",
-      "totalStars": 10121,
-      "starsToday": 264,
-      "themeScore": 0,
-      "homepage": "https://sellbird.ai",
-      "pushedAt": "2026-12-09T20:56:03Z",
-      "license": "AGPL-3.0",
-      "readme": "<p align=\"center\">\n  <a href=\"https://sellbird.ai\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/brand/sellbird-wordmark-white.svg\">\n      <img src=\"docs/brand/sellbird-wordmark.svg\" alt=\"Sellbird\" width=\"300\">\n    </picture>\n  </a>\n</p>\n\n<p align=\"center\"><strong>The open-source outreach platform that lives inside your agent, on your Claude or ChatGPT plan.</strong></p>\n\n<p align=\"center\">\nSellbird finds companies that need what you sell, finds the person who decides, checks their email address, writes each one a personal cold email, sends it and handles the replies.\nIt runs on your own machine, and by default nothing goes out until you approve it.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://x.com/sellbirdagent\"><img alt=\"Follow @sellbirdagent on X\" src=\"https://img.shields.io/badge/follow-%40sellbirdagent-000000?logo=x&logoColor=white\"></a>\n  <a href=\"https://github.com/ethanplusai/sellbird/stargazers\"><img alt=\"GitHub stars\" src=\"https://img.shields.io/github/stars/ethanplusai/sellbird?style=flat&logo=github&label=stars&color=244b62&cacheSeconds=3600\"></a>\n  <a href=\"https://github.com/ethanplusai/sellbird/actions/workflows/tests.yml\"><img alt=\"Tests\" src=\"https://github.com/ethanplusai/sellbird/actions/workflows/tests.yml/badge.svg\"></a>\n  <a href=\"LICENSE\"><img alt=\"License: AGPL-3.0\" src=\"https://img.shields.io/badge/license-AGPL--3.0-244b62\"></a>\n  <img alt=\"Python 3.11+\" src=\"https://img.shields.io/badge/python-3.11%2B-244b62?logo=pyth"
     },
     {
       "repo": "XiaomingX/ai-money-maker-handbook",
       "desc": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
       "lang": "CSS",
+      "totalStars": 10917,
+      "starsToday": 1193,
+      "themeScore": 0,
+      "homepage": "https://mp.jobleap4u.com/",
+      "pushedAt": "2026-12-10T11:23:24Z",
+      "license": "Apache-2.0",
+      "readme": "# 兼职赚钱方案博物馆\n\n## 贡献方式\n欢迎大家贡献关于使用AI赚钱的案例，包括文章、网站、博客、推文等。\n## 贡献方法\n - 欢迎投稿，推荐或自荐文章/软件/资源，请[提交 issue](https://github.com/XiaomingX/ai-money-maker-handbook/issues/new) 。\n## AI副业赚钱资讯合集\n这是一个关于AI副业赚钱方法、工具和平台的合集，希望帮助大家在AI时代利用智能技术赚取工作之余的额外收入。\n## 如何开始副业最稳妥\n### 四条建议\n- **做内容搞流量**：通过搞流量找到需要产品的用户，与别人合作促成交易。\n- **卖铲子而非挖金子**：挖金子风险大，卖工具更容易。\n- **不想花钱就花时间**：通过时间不断试错找到赚钱的方法。\n- **做资产而不是卖时间**：积累可以持续收益的资产，而不是一次性卖时间。\n### 一条策略\n自媒体流量是当下用AI做副业的最亲民路径。\n## 常用资源清单\n🌍 [跨境出海技术栈](https://github.com/XiaomingX/indie-hacker-tools-plus)\n\n🤖 [AI搞钱原则手册](https://github.com/XiaomingX/ai-money-maker-handbook)\n\n🛠️ [构建你自己的X](https://github.com/XiaomingX/build-your-own-xxx)\n\n📋 [1000个中国独立开发者项目](https://github.com/XiaomingX/1000-chinese-independent-developer-plus)\n\n📋 [100k-us-domains:ai导航站点数据集](https://github.com/XiaomingX/100k-us-domains)\n\n🧠 [世界上覆盖最全的优秀Qwen提示语大全](https://github.com/XiaomingX/awesome-qwen-prompt-insight)\n\n# 写给 0-1 岁的初创公司合伙人 系列文章汇总\n1. [什么是 MAU 指标，什么是 ARR、PMF](https://blog.csdn.net/2408_89348881/article/details/154359112)\n2. [可转债和可转换优先股区别](https://juejin.cn/post/7569810118169690127)\n3. [新型融资工具 SAFE 的定义和方案](https://juejin.cn/post/7570184234070573056)\n4. [出海产品运营的推广渠道](https://juejin.cn/post/7569960869959417902)\n5. [应用发布上线启动前的自查清单](https://juejin.cn/post/7570213477949636660)\n6. [出海常用技术栈组合](https://juejin.cn/post/7570341520550969359)\n7. [一文看懂：天使轮、A 轮、B 轮… 创业公司的融资轮次到底是啥？](https://juejin.cn/post/7571734313923231778)\n8. [LTV/CAC ＞ 3？详解单位经济模型的健康度](https://blog.csdn.net/2408_89348881/article/details/155064714)\n9. [定"
+    },
+    {
+      "repo": "MiniMax-AI/minimax-code",
+      "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "lang": "TypeScript",
       "totalStars": 0,
-      "starsToday": 232,
+      "starsToday": 200,
       "themeScore": 0
     },
     {
-      "repo": "rancher/rancher",
-      "desc": "Complete container management platform",
-      "lang": "Go",
+      "repo": "forcedotcom/sf-skills",
+      "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "lang": "Python",
       "totalStars": 0,
-      "starsToday": 169,
+      "starsToday": 4,
       "themeScore": 0
     }
   ],
