@@ -7,9 +7,11 @@
  *
  * 用法：
  *   node scripts/fetch-x-likes.js --login      首次：弹出浏览器窗口，你手动登录 X，登录好后关掉窗口
- *   node scripts/fetch-x-likes.js              日常：无头打开点赞页，慢速滚动，抓新图
- *   node scripts/fetch-x-likes.js --headed     日常抓取但显示窗口（排查用）
- *   node scripts/fetch-x-likes.js --max=40     最多看多少条点赞（默认 40）
+ *   node scripts/fetch-x-likes.js              日常：在屏幕外开一个真实窗口打开点赞页，慢速滚动，抓新图（X 会拦无头浏览器）
+ *   node scripts/fetch-x-likes.js --headed     日常抓取但窗口正常显示（排查用）
+ *   X_HANDLE=用户名                            可选；不设则从导航自动识别并记在配置目录的 handle.txt
+ *   node scripts/fetch-x-likes.js --max=60     最多处理多少条新点赞（默认 60）
+ *   node scripts/fetch-x-likes.js --deep --rounds=80   碰到看过的也继续往下翻，补抓更早的点赞（一次性用，别天天跑）
  *   node scripts/fetch-x-likes.js --dry-run    只列出将要下载的图，不下载不写状态
  *
  * 登录态：存在专用浏览器配置目录 %USERPROFILE%\.wechat-mp\x-profile（可用 X_PROFILE_DIR 改），
@@ -57,32 +59,37 @@ function loadPlaywright() {
   throw new Error('没装 Playwright：在仓库目录运行 npm install');
 }
 
-async function openContext(headless) {
+// mode: visible（正常窗口）| offscreen（真实窗口但放到屏幕外，日常默认；X 会拦无头浏览器）| headless
+async function openContext(mode) {
   const { chromium } = loadPlaywright();
   fs.mkdirSync(PROFILE_DIR, { recursive: true });
+  const args = ['--disable-blink-features=AutomationControlled'];
+  if (mode === 'offscreen') args.push('--window-position=-32000,-32000', '--start-minimized');
   const opts = {
-    headless,
+    headless: mode === 'headless',
     viewport: { width: rand(1240, 1400), height: rand(820, 960) },
     locale: 'zh-CN',
     timezoneId: 'Asia/Shanghai',
-    args: ['--disable-blink-features=AutomationControlled'],
+    args,
   };
   if (process.env.X_BROWSER_PATH) opts.executablePath = process.env.X_BROWSER_PATH;
   else if (CHANNEL !== 'bundled') opts.channel = CHANNEL;
   return chromium.launchPersistentContext(PROFILE_DIR, opts);
 }
 
-// 在页面里执行：把当前已渲染的推文卡片解析成结构化数据（选择器基于 data-testid，不依赖界面语言）
+// 在页面里执行：把当前已渲染的推文卡片解析成结构化数据。
+// X 2026-12 起页面上几乎没有 data-testid 了，只靠 article、/status/ 链接、time、pbs 图片地址、lang 属性这些稳定结构。
 function extractArticles() {
   const out = [];
-  for (const art of document.querySelectorAll('article[data-testid="tweet"]')) {
+  for (const art of document.querySelectorAll('article')) {
     const timeLink = art.querySelector('a[href*="/status/"] time');
-    const link = timeLink ? timeLink.closest('a') : art.querySelector('a[href*="/status/"]');
+    const link = timeLink ? timeLink.closest('a')
+      : [...art.querySelectorAll('a[href*="/status/"]')].find(a => !/\/(photo|video|analytics|retweets|likes|quotes)\b/.test(a.getAttribute('href')));
     if (!link) continue;
     const m = link.getAttribute('href').match(/^\/([^/]+)\/status\/(\d+)/);
     if (!m) continue;
-    const textEl = art.querySelector('[data-testid="tweetText"]');
-    const photos = [...art.querySelectorAll('[data-testid="tweetPhoto"] img, img[src*="pbs.twimg.com/media/"]')]
+    const textEl = art.querySelector('[data-testid="tweetText"]') || art.querySelector('div[lang]');
+    const photos = [...art.querySelectorAll('img[src*="pbs.twimg.com/media/"]')]
       .map(img => img.getAttribute('src') || '')
       .filter(src => src.includes('pbs.twimg.com/media/'));
     const userName = art.querySelector('[data-testid="User-Name"]');
@@ -110,32 +117,77 @@ function mediumUrl(src) {
   return `${base}?format=jpg&name=medium`;
 }
 
+const HANDLE_FILE = path.join(PROFILE_DIR, 'handle.txt');
+const RESERVED = new Set(['home', 'explore', 'notifications', 'messages', 'i', 'settings', 'compose', 'search',
+  'jobs', 'communities', 'premium', 'verified-choose', 'login', 'logout', 'tos', 'privacy', 'hashtag', 'grok']);
+
+async function isLoggedIn(ctx) {
+  const cookies = await ctx.cookies('https://x.com').catch(() => []);
+  return cookies.some(c => c.name === 'auth_token' && c.value);
+}
+
+// 从首页左侧导航找自己的用户名：aria-label 是「个人资料/Profile」的链接；找不到再取导航里唯一的单段路径链接
+async function detectHandle(page) {
+  return page.evaluate(reserved => {
+    const clean = a => (a && a.getAttribute('href') || '').replace(/^\//, '');
+    const byLabel = document.querySelector('a[data-testid="AppTabBar_Profile_Link"], nav a[aria-label="个人资料"], nav a[aria-label="Profile"], nav a[aria-label="個人資料"]');
+    if (byLabel && /^[A-Za-z0-9_]{1,15}$/.test(clean(byLabel))) return clean(byLabel);
+    const cands = [...document.querySelectorAll('nav a[href^="/"]')].map(clean)
+      .filter(h => /^[A-Za-z0-9_]{1,15}$/.test(h) && !reserved.includes(h.toLowerCase()));
+    return [...new Set(cands)].length === 1 ? cands[0] : '';
+  }, [...RESERVED]).catch(() => '');
+}
+
 async function login() {
-  const ctx = await openContext(false);
+  const ctx = await openContext('visible');
   const page = ctx.pages()[0] || await ctx.newPage();
   await page.goto('https://x.com/login');
-  console.error('请在弹出的浏览器里登录 X（能看到首页时间线就行），然后直接关掉浏览器窗口。');
-  await new Promise(resolve => ctx.on('close', resolve));
-  console.log(JSON.stringify({ ok: true, login: true, profileDir: PROFILE_DIR }));
+  console.error('请在弹出的浏览器里用 X 账号密码登录（不要用「用 Google 登录」，Google 会拦自动化浏览器），看到首页时间线后关掉窗口。');
+  // 窗口关掉前一直检查有没有登上：能看到左侧「个人资料」入口才算
+  let handle = '';
+  let closed = false;
+  ctx.on('close', () => { closed = true; });
+  let loggedIn = false;
+  while (!closed) {
+    loggedIn = loggedIn || await isLoggedIn(ctx);
+    for (const p of ctx.pages()) {
+      const h = await detectHandle(p);
+      if (h) handle = h;
+    }
+    await sleep(1500);
+  }
+  if (handle) fs.writeFileSync(HANDLE_FILE, handle);
+  if (!loggedIn) {
+    throw new Error('窗口关掉时还没检测到登录成功（没看到首页时间线）。重新运行 --login，用 X 账号密码登录，等首页出来再关窗口');
+  }
+  console.log(JSON.stringify({ ok: true, login: true, handle, profileDir: PROFILE_DIR }));
 }
 
 async function fetchLikes() {
-  const max = Math.max(5, parseInt(arg('max', '40'), 10) || 40);
+  const max = Math.max(5, parseInt(arg('max', '60'), 10) || 60);
+  const DEEP = flag('deep');
+  const rounds = Math.min(150, Math.max(5, parseInt(arg('rounds', DEEP ? '80' : '30'), 10) || 30));
   if (!flag('no-jitter') && !DRY_RUN) await sleep(rand(0, 180) * 1000);
 
-  const ctx = await openContext(!flag('headed'));
+  const mode = flag('headed') ? 'visible' : flag('headless') ? 'headless' : 'offscreen';
+  const ctx = await openContext(mode);
   try {
+    if (!await isLoggedIn(ctx)) {
+      throw new Error('X 登录已失效（没有登录 cookie）：在本机仓库目录运行 node scripts/fetch-x-likes.js --login 重新登录');
+    }
     const page = ctx.pages()[0] || await ctx.newPage();
     await page.goto('https://x.com/home', { waitUntil: 'domcontentloaded', timeout: 60000 });
-    const profileLink = await page.waitForSelector('a[data-testid="AppTabBar_Profile_Link"]', { timeout: 30000 })
-      .catch(() => null);
-    if (!profileLink || /\/(login|i\/flow)/.test(page.url())) {
-      throw new Error('X 登录已失效：在本机仓库目录运行 node scripts/fetch-x-likes.js --login 重新登录');
+    if (/\/(login|i\/flow)/.test(page.url())) {
+      throw new Error('X 登录已失效（被跳转到登录页）：在本机仓库目录运行 node scripts/fetch-x-likes.js --login 重新登录');
     }
-    const handle = (await profileLink.getAttribute('href')).replace(/^\//, '');
+    await page.waitForSelector('nav a[href^="/"]', { timeout: 30000 }).catch(() => {});
     await sleep(rand(2000, 5000));
+    let handle = (process.env.X_HANDLE || '').trim().replace(/^@/, '') || await detectHandle(page);
+    if (!handle && fs.existsSync(HANDLE_FILE)) handle = fs.readFileSync(HANDLE_FILE, 'utf8').trim();
+    if (!handle) throw new Error('找不到你的 X 用户名：设环境变量 X_HANDLE=你的用户名（不带 @）');
+    fs.writeFileSync(HANDLE_FILE, handle);
     await page.goto(`https://x.com/${handle}/likes`, { waitUntil: 'domcontentloaded', timeout: 60000 });
-    await page.waitForSelector('article[data-testid="tweet"]', { timeout: 30000 }).catch(() => {
+    await page.waitForSelector('article a[href*="/status/"]', { timeout: 30000 }).catch(() => {
       throw new Error('点赞页没有加载出帖子（页面改版、限流或网络问题），稍后再试');
     });
     await sleep(rand(2500, 5000));
@@ -144,13 +196,21 @@ async function fetchLikes() {
     const seen = new Set(state.seenTweetIds);
     const collected = new Map(); // 按页面顺序（新→旧）
     let seenStreak = 0;
-    for (let round = 0; round < 25; round++) {
+    let newCount = 0;
+    let stale = 0; // 连续几轮没有新内容出现 = 到底了或被限流
+    for (let round = 0; round < rounds; round++) {
+      let grew = false;
       for (const a of await page.evaluate(extractArticles)) {
         if (collected.has(a.tweetId)) continue;
+        grew = true;
         collected.set(a.tweetId, a);
-        seenStreak = seen.has(a.tweetId) ? seenStreak + 1 : 0;
+        if (seen.has(a.tweetId)) seenStreak++;
+        else { seenStreak = 0; newCount++; }
       }
-      if (collected.size >= max || seenStreak >= STOP_AFTER_SEEN) break;
+      stale = grew ? 0 : stale + 1;
+      if (newCount >= max || stale >= 4 || (!DEEP && seenStreak >= STOP_AFTER_SEEN)) break;
+      // 深翻时每 15 轮多歇一会儿，像人在停下来看
+      if (DEEP && round > 0 && round % 15 === 0) await sleep(rand(15000, 30000));
       await page.mouse.wheel(0, rand(450, 900));
       await sleep(rand(3000, 8000));
     }
@@ -161,7 +221,8 @@ async function fetchLikes() {
     const manifest = readJson(manifestFile, { date, images: [] });
     const stats = { handle, likesRead: collected.size, newTweets: 0, skippedSensitive: 0, skippedNoPhoto: 0, duplicates: 0, saved: 0 };
 
-    for (const t of [...collected.values()].slice(0, max)) {
+    for (const t of collected.values()) {
+      if (stats.newTweets >= max) break;
       if (seen.has(t.tweetId)) continue;
       stats.newTweets++;
       seen.add(t.tweetId);
