@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-10-daily",
+  "type": "daily",
+  "date": "2026-12-10",
+  "repo": "langbot-app/LangBot",
+  "attempts": 1,
+  "host": "PHQC",
+  "status": "pushed",
+  "title": "群里天天有人问同样的问题？LangBot 把一个 AI 助手同时接进微信、飞书、钉钉和 QQ",
+  "digest": "一次部署，把 AI 助手接进企业微信、飞书、钉钉和 QQ 群，接住重复提问；附上手路径和个人号风控等坑。",
+  "media_id": "jqOYw9yOal6xfUxrJP0yy4oiwfs7ypNJk38DzXw5QjCthrMB1p7tOVSLS_uvpNxd",
+  "verifyOk": true,
+  "verifyIssues": [
+    {
+      "name": "link_count",
+      "note": "提交 2 链接 / 拉回 0 链接",
+      "known": true
+    }
+  ],
+  "finishedAt": "2026-12-10T01:36:06.383Z",
+  "localDate": "2026-12-10"
+}

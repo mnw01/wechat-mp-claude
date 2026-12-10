@@ -1,37 +1,37 @@
 {
   "ok": true,
-  "runAt": "2026-12-09T00:40:35.102Z",
-  "localDate": "2026-12-09",
+  "runAt": "2026-12-10T01:36:06.385Z",
+  "localDate": "2026-12-10",
   "dryRun": false,
   "results": [
     {
-      "id": "2026-12-09-card-x",
+      "id": "2026-12-10-card-x",
       "type": "card",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "repo": "",
       "attempts": 1,
       "host": "PHQC",
       "status": "pushed",
-      "title": "健身房镜前别只会举手机：正面、斜站、背影、侧后 4 个拍法",
-      "digest": "同一身运动套装在健身房拍四张不重样：正面挡脸、斜站拉远、背影举高手机、侧后抓拍，换朝向就换画面。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yy_A7udRcO12o8dg3DBbhp7F6DGJdFo-hogK5-lkdoVmW",
+      "title": "一面石墙拍满一组：正面、回头、侧身、自拍 4 个站法",
+      "digest": "同一身吊带配阔腿裤守着一面石墙拍四张：正面手插兜、回头看远处、纯侧身拉腰线、伸手自拍，换朝向就换画面。",
+      "media_id": "jqOYw9yOal6xfUxrJP0yy8zAszwS40PnekdkfE5ml0Y0NhIfavTawc3iDetZ5u7D",
       "imageCount": 4,
       "verifyOk": true,
       "verifyIssues": [],
-      "finishedAt": "2026-12-09T00:40:28.687Z",
-      "localDate": "2026-12-09"
+      "finishedAt": "2026-12-10T01:35:54.210Z",
+      "localDate": "2026-12-10"
     },
     {
-      "id": "2026-12-09-daily",
+      "id": "2026-12-10-daily",
       "type": "daily",
-      "date": "2026-12-09",
-      "repo": "magnitudedev/magnitude",
+      "date": "2026-12-10",
+      "repo": "langbot-app/LangBot",
       "attempts": 1,
       "host": "PHQC",
       "status": "pushed",
-      "title": "显卡只有 8G，也想在自己电脑上跑大模型？Magnitude 把模型拆进显存、内存和硬盘",
-      "digest": "显存不够跑不了大模型？Magnitude 把模型分层放进显存、内存和 SSD，讲清谁适合试、怎么上手、别踩哪些坑。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yy3XWOZau8zXeNTMJDWzZXLH1RQr_Iug22R-yPm0fq7Nr",
+      "title": "群里天天有人问同样的问题？LangBot 把一个 AI 助手同时接进微信、飞书、钉钉和 QQ",
+      "digest": "一次部署，把 AI 助手接进企业微信、飞书、钉钉和 QQ 群，接住重复提问；附上手路径和个人号风控等坑。",
+      "media_id": "jqOYw9yOal6xfUxrJP0yy4oiwfs7ypNJk38DzXw5QjCthrMB1p7tOVSLS_uvpNxd",
       "verifyOk": true,
       "verifyIssues": [
         {
@@ -40,8 +40,8 @@
           "known": true
         }
       ],
-      "finishedAt": "2026-12-09T00:40:35.100Z",
-      "localDate": "2026-12-09"
+      "finishedAt": "2026-12-10T01:36:06.383Z",
+      "localDate": "2026-12-10"
     }
   ]
 }

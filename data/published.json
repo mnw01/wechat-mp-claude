@@ -40,5 +40,19 @@
     "repo": "magnitudedev/magnitude",
     "media_id": "jqOYw9yOal6xfUxrJP0yy3XWOZau8zXeNTMJDWzZXLH1RQr_Iug22R-yPm0fq7Nr",
     "markdown": "articles\\github-trending-2026-12-09.md"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "一面石墙拍满一组：正面、回头、侧身、自拍 4 个站法",
+    "repo": "",
+    "media_id": "jqOYw9yOal6xfUxrJP0yy8zAszwS40PnekdkfE5ml0Y0NhIfavTawc3iDetZ5u7D",
+    "markdown": "articles\\photo-card-2026-12-10-x.md"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "群里天天有人问同样的问题？LangBot 把一个 AI 助手同时接进微信、飞书、钉钉和 QQ",
+    "repo": "langbot-app/LangBot",
+    "media_id": "jqOYw9yOal6xfUxrJP0yy4oiwfs7ypNJk38DzXw5QjCthrMB1p7tOVSLS_uvpNxd",
+    "markdown": "articles\\github-trending-2026-12-10.md"
   }
 ]
