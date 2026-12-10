@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-11-daily",
+  "type": "daily",
+  "date": "2026-12-11",
+  "markdown": "2026-12-11-daily.md",
+  "target": "github-trending-2026-12-11.md",
+  "title": "AI 助手最烦的不是笨，是健忘：Hermes Agent 用记忆、技能和定时任务省掉重复交代",
+  "digest": "AI 助手总是记不住你？Hermes Agent 能沉淀技能、跨会话记忆、定时干活并推到聊天软件；附上手路径与成本、权限等坑。",
+  "repo": "NousResearch/hermes-agent",
+  "cover": "",
+  "author": "",
+  "photosDir": ""
+}
