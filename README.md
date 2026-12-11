@@ -90,7 +90,7 @@ claude -p "/wechat-weekly" --allowedTools "Bash(node *) Read Write Edit Glob Gre
 - 本机计划任务 `wechat-daily`（每天 07:40）：`scripts\run-push.cmd` = git pull → `scripts/push-outbox.js`（只推草稿）→ git push 结果（`outbox/<id>.result.json`、`data/push-status-latest.json`）
 - 云端「推送结果核对」（每天 08:07）汇报推没推
 - 凭证只放本机 `%USERPROFILE%\.wechat-mp\wechat-mp.env`，`run-push.cmd` 自动用 `WECHAT_MP_ENV` 指过去；`.gitignore` 挡掉所有 `*.env`
-- 图文卡片：默认每天自动从你 X 账号的点赞里抓照片（本机 07:40 推送后用浏览器抓），抓完云端马上看图，非人物图直接从 `inbox/x-likes/` 删掉（`scripts/screen-x-likes.js`），攒够 3 张合格图就写一篇，配置见 `docs/x-likes-setup.md`。手动放图到 Google Drive 的 `inbox/photo-card/<批次名>/` 的旧方式仍可用
+- 图文卡片：默认每天自动从你 X 账号的点赞里抓照片（本机 07:40 推送后用浏览器抓），抓完云端马上看图，非女性人物图直接从 `inbox/x-likes/` 删掉（`scripts/screen-x-likes.js`），攒够 3 张合格图就写一篇，配置见 `docs/x-likes-setup.md`。手动放图到 Google Drive 的 `inbox/photo-card/<批次名>/` 的旧方式仍可用
 
 旧的全本机模式（`scripts/run-daily.cmd`，本机调 claude 写稿+推送）和 `scripts/run-fetch.cmd`（本机抓取）保留作手动备用。
 

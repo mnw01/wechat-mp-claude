@@ -27,7 +27,7 @@
  *   最后一行 stdout 是 JSON 结果（ok/error），失败时 run-push.cmd 会写 data/x-likes-failed-<日期>.txt
  *
  * 自动过滤（抓取阶段）：带敏感内容遮罩的帖子整条跳过；只要 pbs.twimg.com/media 的照片（不要视频封面、头像）。
- * 看图筛选紧接着由云端「X 点赞图·筛图」任务做（scripts/screen-x-likes.js）：非人物图直接从 inbox/x-likes/ 删掉，
+ * 看图筛选紧接着由云端「X 点赞图·筛图」任务做（scripts/screen-x-likes.js）：非女性人物图直接从 inbox/x-likes/ 删掉，
  * 未成年、露点记账不用（见 docs/cloud-mode.md「存图即筛」）。
  */
 
