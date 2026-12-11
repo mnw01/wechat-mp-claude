@@ -14,6 +14,7 @@
 | 每天 06:52 | 云端「公众号图文卡片·写稿」 | 从 X 点赞图池挑图写卡片（见下文「图文卡片：X 点赞图」）；池里合格图不足 3 张就不写 |
 | 每天 07:40 UTC+7（= 北京 08:40） | 本机计划任务 `wechat-daily` | `scripts\run-push.cmd`：git pull → `push-outbox.js` 推草稿 → `fetch-x-likes.js` 用本机浏览器抓 X 点赞新图进 `inbox/x-likes/<日期>/`（失败写 `data/x-likes-failed-<日期>.txt`）→ 提交并 git push |
 | 每天 08:07 UTC+7（= 北京 09:07） | 云端「公众号·推送结果核对」 | git pull，读当天 result，汇报推没推、推的什么 |
+| 每天 08:23 UTC+7（= 北京 09:23） | 云端「公众号·X 点赞图筛图」 | git pull，用 Read 看本机刚抓的新图，非人物图直接从 `inbox/x-likes/` 删掉，minor/porn 记账，见下文「存图即筛」 |
 
 - 抓取放在 Actions：云端会话出网代理不放行 github.com/trending；raw.githubusercontent.com 可用。
 - 推送放在本机：公众号 IP 白名单只认家宽 IP；凭证只在本机 `%USERPROFILE%\.wechat-mp\`，**从不进仓库**。
@@ -69,6 +70,15 @@
 图片由本机每天 07:40 推送后用浏览器抓进仓库 `inbox/x-likes/<日期>/`（所以当天抓的图次日写稿才用上），每个日期目录有 `manifest.json`（作者、推文链接、文字）。X 加了敏感内容遮罩的帖子抓取时已整条丢掉，同一张图（sha256 相同）只会存一次。图池空了且最近有 `data/x-likes-failed-*.txt`，在汇报里带上那份报错（多半是 X 登录失效，要用户在本机重新登录）。
 
 **图池** = `inbox/x-likes/*/` 下所有 jpg，减去 `data/x-likes-review.json` 里已有记录的（used = 用过，rejected = 被过滤）。
+
+**存图即筛（2026-12-11 起）**：本机抓完图后，云端「X 点赞图·筛图」任务（08:23 UTC+7）马上看图，不等写稿：
+
+1. `node scripts/screen-x-likes.js` 列出待筛图（新抓的，以及旧口径 not-photo/explicit/low-quality 但文件还在的，`legacy=true`）
+2. 用 Read 逐张看，按下面的口径判 `keep` / `no-person` / `minor` / `porn`，写成判定文件 `{"2026-12-11/123-1.jpg": "keep", ...}`（放 /tmp，不进仓库）
+3. `node scripts/screen-x-likes.js --apply=/tmp/判定.json`：no-person 的图从 `inbox/x-likes/` 删掉并从 manifest 去掉（review.json 记 rejected/no-person）；minor/porn 记 rejected；keep 记进 `data/x-likes-screened.json`。账本里早就判了 no-person 但文件还在的也一并清掉
+4. 提交 `inbox/x-likes data/x-likes-review.json data/x-likes-screened.json` 并 push
+
+删掉的图 sha256 和推文 id 仍在 `data/x-likes-state.json`，不会被重新下载。所以写稿时图池里基本只剩人物图；写稿环节照样再看一遍（minor/porn 是底线，双保险），筛图任务漏跑时写稿照原规则自己过滤。
 
 **挑图和过滤（2026-12-07 用户定的口径）**：用 Read 逐张看图池里的图。只要画面主体是人物就可以用，真人照、AI 图、插画都行；性感、泳装、内衣、身材照都放行。只有下面三种记 rejected：
 
