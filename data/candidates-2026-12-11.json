@@ -4,89 +4,52 @@
   "source": "github-trending",
   "since": "daily",
   "theme": {
-    "name": "内容生产 / 媒体工具",
+    "name": "个人效率 / 小团队基础设施",
     "keywords": [
-      "video",
-      "screen",
-      "record",
-      "audio",
-      "podcast",
-      "markdown",
-      "document",
-      "pdf",
-      "image",
-      "design"
+      "knowledge",
+      "search",
+      "productivity",
+      "notes",
+      "calendar",
+      "task",
+      "collaboration",
+      "dashboard",
+      "workspace"
     ],
-    "description": "优先挑录屏、视频、文档、图片、音频等内容生产相关项目。"
+    "description": "优先挑个人效率、知识管理、协作和轻量基础设施相关项目。"
   },
-  "excludedCount": 2,
+  "excludedCount": 1,
   "excludedRepos": [
-    "langbot-app/LangBot",
-    "magnitudedev/magnitude"
+    "langbot-app/LangBot"
   ],
   "recentRepos": [
     "arnasdon/wacrm",
     "magnitudedev/magnitude",
-    "langbot-app/langbot"
+    "langbot-app/langbot",
+    "nousresearch/hermes-agent"
   ],
   "candidates": [
-    {
-      "repo": "PurpleDoubleD/locally-uncensored",
-      "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-      "lang": "TypeScript",
-      "totalStars": 7282,
-      "starsToday": 1094,
-      "themeScore": 9,
-      "homepage": "https://locallyuncensored.com",
-      "pushedAt": "2026-12-10T22:24:51Z",
-      "license": "AGPL-3.0",
-      "readme": "<div align=\"center\">\n\n<img src=\"logos/LU-monogram-bw.png\" alt=\"Locally Uncensored\" width=\"80\">\n\n# Locally Uncensored\n\n**The all-in-one local AI studio for your desktop. Chat, images, video and a coding agent in one app. Install it, pick a model, go.**\n\nFree and open source. In local mode everything runs on your own machine. No Docker, no terminal, no config files. The platforms are listed under [Download](#download).\n\n[![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)\n[![GitHub stars](https://img.shields.io/github/stars/PurpleDoubleD/locally-uncensored?style=social)](https://github.com/PurpleDoubleD/locally-uncensored/stargazers)\n[![GitHub last commit](https://img.shields.io/github/last-commit/PurpleDoubleD/locally-uncensored)](https://github.com/PurpleDoubleD/locally-uncensored/commits)\n[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/PurpleDoubleD/locally-uncensored/badge)](https://scorecard.dev/viewer/?uri=github.com/PurpleDoubleD/locally-uncensored)\n[![CodeQL](https://github.com/PurpleDoubleD/locally-uncensored/actions/workflows/codeql.yml/badge.svg)](https://github.com/PurpleDoubleD/locally-uncensored/actions/workflows/codeql.yml)\n[![GitHub Discussions](https://img.shields.io/github/discussions/PurpleDoubleD/locally-uncensored)](https://github.com/PurpleDoubleD/locally-uncensored/discussions)\n[![Discord](https://img.shields.io/discord/1496087522042843146?style=flat-square&logo=discord&l"
-    },
-    {
-      "repo": "NousResearch/hermes-agent",
-      "desc": "The agent that grows with you",
-      "lang": "Python",
-      "totalStars": 270182,
-      "starsToday": 376,
-      "themeScore": 3,
-      "homepage": "https://hermesagent.com",
-      "pushedAt": "2026-12-10T22:35:23Z",
-      "license": "NOASSERTION",
-      "readme": "<p align=\"center\">\n  <img src=\"assets/banner.png\" alt=\"Hermes Agent\" width=\"100%\">\n</p>\n\n# Hermes Agent ☤\n<p align=\"center\">\n  <a href=\"https://hermes-agent.nousresearch.com/\">Hermes Agent</a> | <a href=\"https://hermes-agent.nousresearch.com/\">Hermes Desktop</a>\n</p>\n<p align=\"center\">\n  <a href=\"https://hermes-agent.nousresearch.com/docs/\"><img src=\"https://img.shields.io/badge/Docs-hermes--agent.nousresearch.com-FFD700?style=for-the-badge\" alt=\"Documentation\"></a>\n  <a href=\"https://discord.gg/NousResearch\"><img src=\"https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white\" alt=\"Discord\"></a>\n  <a href=\"https://github.com/NousResearch/hermes-agent/blob/main/LICENSE\"><img src=\"https://img.shields.io/badge/License-MIT-green?style=for-the-badge\" alt=\"License: MIT\"></a>\n  <a href=\"https://nousresearch.com\"><img src=\"https://img.shields.io/badge/Built%20by-Nous%20Research-blueviolet?style=for-the-badge\" alt=\"Built by Nous Research\"></a>\n  <a href=\"README.zh-CN.md\"><img src=\"https://img.shields.io/badge/Lang-中文-red?style=for-the-badge\" alt=\"中文\"></a>\n  <a href=\"README.ur-pk.md\"><img src=\"https://img.shields.io/badge/Lang-اردو-green?style=for-the-badge\" alt=\"اردو\"></a>\n  <a href=\"README.es.md\"><img src=\"https://img.shields.io/badge/Lang-Español-orange?style=for-the-badge\" alt=\"Español\"></a>\n</p>\n\n**The self-improving AI agent built by [Nous Research](https://nousresearch.com).** It's the only agent with a built-in learning loop — it creates skill"
-    },
     {
       "repo": "koala73/worldmonitor",
       "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "lang": "TypeScript",
-      "totalStars": 92232,
-      "starsToday": 357,
-      "themeScore": 3,
+      "totalStars": 92601,
+      "starsToday": 239,
+      "themeScore": 6,
       "homepage": "https://www.worldmonitor.app",
-      "pushedAt": "2026-12-10T22:18:59Z",
+      "pushedAt": "2026-12-11T10:45:52Z",
       "license": "AGPL-3.0",
       "readme": "# World Monitor\n\n[简体中文](README.zh-CN.md) | [日本語](README.ja-JP.md) | [Русский](README.ru.md)\n\n**Real-time global intelligence dashboard** — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface.\n\nThe World Monitor name and wordmark identify the official site at [www.worldmonitor.app](https://www.worldmonitor.app), so please don't present a fork as the official site.\n\n[![GitHub stars](https://img.shields.io/github/stars/koala73/worldmonitor?style=social)](https://github.com/koala73/worldmonitor/stargazers)\n[![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)\n[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)\n[![Last commit](https://img.shields.io/github/last-commit/koala73/worldmonitor)](https://github.com/koala73/worldmonitor/commits/main)\n[![Latest release](https://img.shields.io/github/v/release/koala73/worldmonitor?style=flat)](https://github.com/koala73/worldmonitor/releases/latest)\n[![npm: worldmonitor](https://img.shields.io/npm/v/worldmonitor?logo=npm&label=npm)](https://www.npmjs.com/package/worldmonitor)\n[![skills.sh](https://skills.sh/b/koala73/worldmonitor)](https://skills.sh/koala73/worldmonitor)\n\n<p align=\"center\">\n  <a href=\"https://www.worldmonitor.app\"><img src=\"https://img.shields.io/badge/Web_App-worldmonitor.app-blue?style=for-the-badg"
-    },
-    {
-      "repo": "elastic/elasticsearch",
-      "desc": "Free and Open Source, Distributed, RESTful Search Engine",
-      "lang": "Java",
-      "totalStars": 79416,
-      "starsToday": 233,
-      "themeScore": 3,
-      "homepage": "https://www.elastic.co/products/elasticsearch",
-      "pushedAt": "2026-12-10T22:20:43Z",
-      "license": "NOASSERTION",
-      "readme": "= Elasticsearch\n\nElasticsearch is a distributed search and analytics engine, scalable data store and vector database optimized for speed and relevance on production-scale workloads. Elasticsearch is the foundation of Elastic's open Stack platform. Search in near real-time over massive datasets, perform vector searches, integrate with generative AI applications, and much more.\n\nUse cases enabled by Elasticsearch include:\n\n* https://www.elastic.co/search-labs/blog/retrieval-augmented-generation-rag[Retrieval Augmented Generation (RAG)]\n* https://www.elastic.co/search-labs/blog/category/vector-search[Vector search]\n* Full-text search\n* Logs\n* Metrics\n* Application performance monitoring (APM)\n* Security logs\n\n\\... and more!\n\nTo learn more about Elasticsearch's features and capabilities, see our\nhttps://www.elastic.co/products/elasticsearch[product page].\n\nTo access information on https://www.elastic.co/search-labs/blog/categories/ml-research[machine learning innovations] and the latest https://www.elastic.co/search-labs/blog/categories/lucene[Lucene contributions from Elastic], more information can be found in https://www.elastic.co/search-labs[Search Labs].\n\n[[get-started]]\n== Get started\n\nThe simplest way to set up Elasticsearch is to create a managed deployment with\nhttps://www.elastic.co/cloud/as-a-service[Elasticsearch Service on Elastic\nCloud].\n\nIf you prefer to install and manage Elasticsearch yourself, you can download\nthe latest version from\nhttps://www.elastic.co/downl"
     },
     {
       "repo": "hindsightai/hindsight",
       "desc": "Hindsight: Agent Memory That Learns",
       "lang": "Python",
-      "totalStars": 69615,
-      "starsToday": 2236,
+      "totalStars": 70153,
+      "starsToday": 2235,
       "themeScore": 0,
       "homepage": "https://hindsight.ai/oss",
-      "pushedAt": "2026-12-10T22:35:48Z",
+      "pushedAt": "2026-12-11T00:56:00Z",
       "license": "MIT",
       "readme": "<div align=\"center\">\n\n![Hindsight Banner](./hindsight-docs/static/img/hindsight-github-banner.png)\n\n[Documentation](https://hindsight.ai/oss) • [Integrations](https://hindsight.ai/oss/integrations) • [Cookbook](https://hindsight.ai/oss/cookbook) • [Benchmarks](https://benchmarks.hindsight.ai/) • [Paper](https://arxiv.org/abs/2512.12818) • [Hindsight Cloud](https://ui.hindsight.ai)\n\n[![Release](https://github.com/hindsightai/hindsight/actions/workflows/release.yml/badge.svg)](https://github.com/hindsightai/hindsight/actions/workflows/release.yml)\n[![Version](https://img.shields.io/pypi/v/hindsight-api?logo=python&logoColor=white&label=version&color=blue)](https://pypi.org/project/hindsight-api/)\n[![PyPI Downloads](https://img.shields.io/pypi/dm/hindsight-client?logo=pypi&logoColor=white&label=PyPI&color=blue)](https://pypi.org/project/hindsight-client/)\n[![NPM Downloads](https://img.shields.io/npm/dm/%40vectorize-io%2Fhindsight-client?logo=npm&logoColor=white&label=NPM&color=blue)](https://www.npmjs.com/package/@vectorize-io/hindsight-client)\n[![Slack Community](https://img.shields.io/badge/Slack-Join%20Community-4A154B?logo=slack)](https://hindsight.ai/slack)\n[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)\n<br/>\n<p align=\"center\">\n <a href=\"https://www.star-history.com/hindsightai/hindsight\"><img src=\"https://api.star-history.com/badge?repo=hindsightai/hindsight&type=rank\" alt=\"Star History Rank\" /> <img src=\"https:/"
     },
@@ -94,8 +57,8 @@
       "repo": "XiaomingX/ai-money-maker-handbook",
       "desc": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
       "lang": "CSS",
-      "totalStars": 10917,
-      "starsToday": 1193,
+      "totalStars": 11740,
+      "starsToday": 1184,
       "themeScore": 0,
       "homepage": "https://mp.jobleap4u.com/",
       "pushedAt": "2026-12-10T11:23:24Z",
@@ -103,36 +66,72 @@
       "readme": "# 兼职赚钱方案博物馆\n\n## 贡献方式\n欢迎大家贡献关于使用AI赚钱的案例，包括文章、网站、博客、推文等。\n## 贡献方法\n - 欢迎投稿，推荐或自荐文章/软件/资源，请[提交 issue](https://github.com/XiaomingX/ai-money-maker-handbook/issues/new) 。\n## AI副业赚钱资讯合集\n这是一个关于AI副业赚钱方法、工具和平台的合集，希望帮助大家在AI时代利用智能技术赚取工作之余的额外收入。\n## 如何开始副业最稳妥\n### 四条建议\n- **做内容搞流量**：通过搞流量找到需要产品的用户，与别人合作促成交易。\n- **卖铲子而非挖金子**：挖金子风险大，卖工具更容易。\n- **不想花钱就花时间**：通过时间不断试错找到赚钱的方法。\n- **做资产而不是卖时间**：积累可以持续收益的资产，而不是一次性卖时间。\n### 一条策略\n自媒体流量是当下用AI做副业的最亲民路径。\n## 常用资源清单\n🌍 [跨境出海技术栈](https://github.com/XiaomingX/indie-hacker-tools-plus)\n\n🤖 [AI搞钱原则手册](https://github.com/XiaomingX/ai-money-maker-handbook)\n\n🛠️ [构建你自己的X](https://github.com/XiaomingX/build-your-own-xxx)\n\n📋 [1000个中国独立开发者项目](https://github.com/XiaomingX/1000-chinese-independent-developer-plus)\n\n📋 [100k-us-domains:ai导航站点数据集](https://github.com/XiaomingX/100k-us-domains)\n\n🧠 [世界上覆盖最全的优秀Qwen提示语大全](https://github.com/XiaomingX/awesome-qwen-prompt-insight)\n\n# 写给 0-1 岁的初创公司合伙人 系列文章汇总\n1. [什么是 MAU 指标，什么是 ARR、PMF](https://blog.csdn.net/2408_89348881/article/details/154359112)\n2. [可转债和可转换优先股区别](https://juejin.cn/post/7569810118169690127)\n3. [新型融资工具 SAFE 的定义和方案](https://juejin.cn/post/7570184234070573056)\n4. [出海产品运营的推广渠道](https://juejin.cn/post/7569960869959417902)\n5. [应用发布上线启动前的自查清单](https://juejin.cn/post/7570213477949636660)\n6. [出海常用技术栈组合](https://juejin.cn/post/7570341520550969359)\n7. [一文看懂：天使轮、A 轮、B 轮… 创业公司的融资轮次到底是啥？](https://juejin.cn/post/7571734313923231778)\n8. [LTV/CAC ＞ 3？详解单位经济模型的健康度](https://blog.csdn.net/2408_89348881/article/details/155064714)\n9. [定"
     },
     {
+      "repo": "DietrichGebert/ponytail",
+      "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "lang": "JavaScript",
+      "totalStars": 208787,
+      "starsToday": 645,
+      "themeScore": 0,
+      "homepage": "https://ponytail.dev",
+      "pushedAt": "2026-12-11T01:04:04Z",
+      "license": "MIT",
+      "readme": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/logo-dark.png\">\n    <img src=\"assets/logo.png\" width=\"220\" alt=\"Ponytail, the lazy senior dev\">\n  </picture>\n</p>\n\n<h1 align=\"center\">Ponytail</h1>\n\n<p align=\"center\">\n  <em>He says nothing. He writes one line. It works.</em>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/50668?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-50668\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/50668\" alt=\"DietrichGebert%2Fponytail | Trendshift\" width=\"250\" height=\"55\"/></a>\n</p>\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/github/stars/DietrichGebert/ponytail?style=flat-square&color=111111&label=stars\" alt=\"Stars\">\n  <img src=\"https://img.shields.io/github/v/release/DietrichGebert/ponytail?style=flat-square&color=111111&label=release\" alt=\"Release\">\n  <img src=\"https://img.shields.io/npm/v/@dietrichgebert/ponytail?style=flat-square&color=111111&label=npm\" alt=\"npm\">\n  <img src=\"https://img.shields.io/badge/works%20with-20%20agents-111111?style=flat-square\" alt=\"Works with 20 agents\">\n  <img src=\"https://img.shields.io/badge/license-MIT-111111?style=flat-square\" alt=\"MIT license\">\n</p>\n\n<p align=\"center\">\n  <a href=\"https://ponytail.dev/stories\"><img src=\"assets/stories-banner.png\" alt=\"Using Ponytail at work? Tell us your story\" width=\"760\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\""
+    },
+    {
+      "repo": "xtool-org/xtool",
+      "desc": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "lang": "Swift",
+      "totalStars": 17160,
+      "starsToday": 531,
+      "themeScore": 0,
+      "homepage": "https://xtool.sh",
+      "pushedAt": "2026-12-08T13:45:15Z",
+      "license": "MIT",
+      "readme": "# xtool\n\nCross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, and macOS.\n\n> [!NOTE]\n>\n> xtool 2.0 is now in beta, with support for hot reloading, building Xcode projects, and compiling macOS apps! Feedback welcome. See [#449](https://github.com/xtool-org/xtool/pull/449) for details.\n\n## Overview\n\nxtool is a cross-platform (Linux/WSL/macOS) tool that replicates Xcode functionality with open standards.\n\n✅ Build a SwiftPM package into an iOS app\n\n✅ Sign and install iOS apps\n\n✅ Interact with Apple Developer Services programmatically\n\n## Getting Started\n\n1. Follow the guide to install `xtool`\n    - [Installation (Linux/Windows)](https://xtool.sh/documentation/xtooldocs/installation-linux)\n    - [Installation (macOS)](https://xtool.sh/documentation/xtooldocs/installation-macos)\n2. Create and run your first xtool-powered app by following the [tutorial](https://xtool.sh/tutorials/xtooldocs/first-app)!\n\n## Examples\n\n### Screenshot\n\n![A screenshot of xtool being invoked from VSCode](Documentation/xtool.docc/Resources/Cover.png)\n\n### Command line interface\n\n```bash\n$ xtool --help\nOVERVIEW: Cross-platform Xcode replacement\n\nUSAGE: xtool <subcommand>\n\nOPTIONS:\n  -h, --help              Show help information.\n\nCONFIGURATION SUBCOMMANDS:\n  setup                   Set up xtool for iOS development\n  auth                    Manage Apple Developer Services authentication\n  sdk                     Manage the Darwin Swift SDK\n\nDEVELOPMENT SUBCOMMANDS:\n  new "
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "lang": "JavaScript",
+      "totalStars": 84364,
+      "starsToday": 453,
+      "themeScore": 0,
+      "homepage": "",
+      "pushedAt": "2026-12-09T20:51:48Z",
+      "license": "MIT",
+      "readme": "# security-audit\n\nA coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated agents that reproduces findings in a sandbox.\n\nThis is the skill that seeded Cloudflare's vulnerability discovery harness, described in [Build your own vulnerability harness](https://blog.cloudflare.com/build-your-own-vulnerability-harness). The harness grew into a multi-stage, fleet-wide system; this skill is the single-repo starting point it evolved from.\n\nThe first part is for the people who use the skill. The second part is for the agent that installs and runs it, and for anyone who wants the details.\n\n## For humans\n\nAsk your coding agent, in the repository you want to check:\n\n```\nsecurity audit this codebase\nsecurity review of this branch against main\nwrite a threat model file for this repository\n```\n\nThe agent picks the workflow, reads the repository, and tells you what it plans to run, how many agents, how long, and what it will cost. It asks before it starts agents, before it sends public package names to an advisory database, and before it fetches dependency source. Your code goes only to the model provider of your harness.\n\nWhat you get: a report of security defects, each with the attack path through the code, the impact, a fix, and the verdict of a second, independent check. Questions that only code outside the repository can answer are li"
+    },
+    {
       "repo": "MiniMax-AI/minimax-code",
       "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
       "lang": "TypeScript",
       "totalStars": 0,
-      "starsToday": 200,
+      "starsToday": 201,
       "themeScore": 0
     },
     {
-      "repo": "forcedotcom/sf-skills",
-      "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-      "lang": "Python",
+      "repo": "weave-os/router",
+      "desc": "Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change.",
+      "lang": "Go",
       "totalStars": 0,
-      "starsToday": 4,
+      "starsToday": 65,
       "themeScore": 0
     }
   ],
   "recentTitles": [
-    "不露脸也好看：背影、帽檐和镜子的 4 个拍法",
-    "另一只手放哪？4 张照片里的手位拆解",
     "一套驼色开衫走港岛：街口、护栏、灯墙、海边 4 个机位",
     "健身房镜前别只会举手机：正面、斜站、背影、侧后 4 个拍法",
     "显卡只有 8G，也想在自己电脑上跑大模型？Magnitude 把模型拆进显存、内存和硬盘",
     "一面石墙拍满一组：正面、回头、侧身、自拍 4 个站法",
-    "群里天天有人问同样的问题？LangBot 把一个 AI 助手同时接进微信、飞书、钉钉和 QQ"
+    "群里天天有人问同样的问题？LangBot 把一个 AI 助手同时接进微信、飞书、钉钉和 QQ",
+    "夜里一面暖光墙，背影和影子同框的 4 种站法",
+    "AI 助手最烦的不是笨，是健忘：Hermes Agent 用记忆、技能和定时任务省掉重复交代"
   ],
   "recentOpenings": [
+    "github-trending-2026-12-11.md: 周一早上，你打开聊天窗口，第一句话照例是一段「自我介绍」：我是做什么的、这个项目用什么技术栈、周报要按什么格式、上次那份数据清洗规则是哪几条。上周五明明已经交代过一遍，可对话一换，它又什么都不记得。你像是在跟一个能力不错、但每天都失忆的实习生共事。 更磨人的是那些固定动作。每天早上汇总一下几个网站的更新，每周五把这周的提交记录整理成周报，每晚检查一遍服务器磁盘。这些事 AI 完全做得来，但前提是你",
     "github-trending-2026-12-10.md: 公司里总有那么一个人，名义上是运营、行政或者 IT，实际上的工作是「人肉问答机」。报销单走哪个流程、VPN 连不上怎么办、新人入职账号找谁开，同样的问题一周在企业微信里被问十几遍，每次都要翻出那份没人看的文档，截图、粘贴、再补一句「文档在群公告」。做社群的人更熟悉这个画面：QQ 群、微信群里新进来的人，开口就是置顶帖里写过三遍的内容。 很多人这时候会想到「接个 AI 就好了」。真动手才发现，难的不",
     "github-trending-2026-12-09.md: 下载过开源大模型的人，多半都经历过这一刻：在 Hugging Face 上看中一个口碑很好的模型，点开文件列表，几十 GB 起步；再看看自己电脑，显卡 8G 显存，内存 32G，当场劝退。退而求其次换个小一号的版本，能跑了，可回答质量和网上演示的根本不是一回事。 另一条路是老老实实买 API。写代码、改文档、跑自动化脚本，token 一天天烧下去，月底看账单才发现，最常调用的其实就是那几件小事。更",
     "github-trending-2026-12-07.md: 做外贸、跨境电商或者海外独立站的小团队，很多都有这样一部「公司手机」：上面登着唯一的 WhatsApp 商业号，白天运营拿着回咨询，晚上换值班的人接手，谁跟哪个买家聊到哪一步，全靠翻聊天记录和群里一句「这个我在跟」。人一多，漏回、重复回、两个人同时给同一个人报不同说法的情况就开始出现。 想正经一点，就去看 Kommo、Trengo、respond.io、WATI 这类托管的 WhatsApp CR",
-    "github-trending-2026-07-12.md: 开完会要补一段纪要，脑子里话是成句的，手在键盘上却只有每分钟六七十字。macOS 自带的听写试过，标点靠喊、专有名词全靠猜，写两句就得回头修三处；市面上体验好的听写 App 倒是有，但基本都是订阅制，一个月十来美元，而且大多要把录音送到云端处理——为了省点打字时间，把自己说过的每句话都交出去，这笔账很多人算不过来。 于是「说话快过打字」这件事，在 Mac 上长期卡在一个尴尬位置：免费的不好用，好用",
-    "github-trending-2026-07-11.md: 想找两年前跟客户聊的一个报价，微信搜索框里换了四五个关键词，翻出来的全是无关的群消息；想把和家人的聊天记录存一份出来，发现除了截图没有像样的办法。微信用了十年，聊天记录早就成了很多人最重要的个人档案，但它被锁在一个既搜不动、也导不出的黑盒里。 换手机、重装系统的时候这种感觉最强烈：迁移聊天记录要么靠官方那个慢得离谱的一键迁移，要么认命丢掉。你的数据在你手机里，但它不属于你。"
+    "github-trending-2026-07-12.md: 开完会要补一段纪要，脑子里话是成句的，手在键盘上却只有每分钟六七十字。macOS 自带的听写试过，标点靠喊、专有名词全靠猜，写两句就得回头修三处；市面上体验好的听写 App 倒是有，但基本都是订阅制，一个月十来美元，而且大多要把录音送到云端处理——为了省点打字时间，把自己说过的每句话都交出去，这笔账很多人算不过来。 于是「说话快过打字」这件事，在 Mac 上长期卡在一个尴尬位置：免费的不好用，好用"
   ]
 }
