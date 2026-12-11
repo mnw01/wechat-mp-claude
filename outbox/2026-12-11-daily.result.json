@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-11-daily",
+  "type": "daily",
+  "date": "2026-12-11",
+  "repo": "NousResearch/hermes-agent",
+  "attempts": 1,
+  "host": "PHQC",
+  "status": "pushed",
+  "title": "AI 助手最烦的不是笨，是健忘：Hermes Agent 用记忆、技能和定时任务省掉重复交代",
+  "digest": "AI 助手总记不住你？Hermes Agent 能沉淀技能、跨会话记忆、定时干活并推到聊天软件，附上手路径和避坑。",
+  "media_id": "jqOYw9yOal6xfUxrJP0yy0FAFo0Y4iA8L8Z8oU9uiJteeFYv0HmGkcfuZ807qN5R",
+  "verifyOk": true,
+  "verifyIssues": [
+    {
+      "name": "link_count",
+      "note": "提交 2 链接 / 拉回 0 链接",
+      "known": true
+    }
+  ],
+  "finishedAt": "2026-12-11T00:40:44.443Z",
+  "localDate": "2026-12-11"
+}

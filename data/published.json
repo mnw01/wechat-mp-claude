@@ -54,5 +54,19 @@
     "repo": "langbot-app/LangBot",
     "media_id": "jqOYw9yOal6xfUxrJP0yy4oiwfs7ypNJk38DzXw5QjCthrMB1p7tOVSLS_uvpNxd",
     "markdown": "articles\\github-trending-2026-12-10.md"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "夜里一面暖光墙，背影和影子同框的 4 种站法",
+    "repo": "",
+    "media_id": "jqOYw9yOal6xfUxrJP0yy3WGNsYtcW2mLAswRTu6MDnt7PgAX5rF29Gp50f7Yj64",
+    "markdown": "articles\\photo-card-2026-12-11-x.md"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "AI 助手最烦的不是笨，是健忘：Hermes Agent 用记忆、技能和定时任务省掉重复交代",
+    "repo": "NousResearch/hermes-agent",
+    "media_id": "jqOYw9yOal6xfUxrJP0yy0FAFo0Y4iA8L8Z8oU9uiJteeFYv0HmGkcfuZ807qN5R",
+    "markdown": "articles\\github-trending-2026-12-11.md"
   }
 ]
