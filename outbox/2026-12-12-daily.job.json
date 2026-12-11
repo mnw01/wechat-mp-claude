@@ -5,7 +5,7 @@
   "markdown": "2026-12-12-daily.md",
   "target": "github-trending-2026-12-12.md",
   "title": "只有 Windows 或 Linux 电脑，想把自己写的小 App 装上 iPhone？xtool 先把 Mac 这道门槛拆了",
-  "digest": "没有 Mac 也能给 iPhone 装自己写的 App：xtool 在 Linux/Windows 上编译、签名、安装，附上手路径和避坑。",
+  "digest": "没有 Mac 也能把自写 App 装上 iPhone：xtool 在 Linux/Windows 上编译签名安装，附上手与避坑。",
   "repo": "xtool-org/xtool",
   "cover": "",
   "author": "",
