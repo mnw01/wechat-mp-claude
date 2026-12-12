@@ -5,7 +5,7 @@
   "markdown": "2026-12-13-weekly.md",
   "target": "weekly-2026-12-13.md",
   "title": "AI Agent 周刊：别让 Agent 自己给自己打分",
-  "digest": "四篇实战文章：工具调用守卫模型实测、coding agent 一年复盘、让 Agent 审计 Agent、AI 界面自查清单。",
+  "digest": "四篇实战：工具调用守卫模型实测、coding agent 一年复盘、Agent 审计 Agent、AI 界面自查清单。",
   "repo": "",
   "cover": "https://latent.space/og/card/post/decision-models-security/1bf85d05df8f3eea1894aa2aaf07fd80d2dcfe7fdbd27ea01c3564541999763c.png",
   "author": "",
