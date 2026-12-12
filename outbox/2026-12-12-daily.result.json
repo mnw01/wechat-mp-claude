@@ -3,10 +3,20 @@
   "type": "daily",
   "date": "2026-12-12",
   "repo": "xtool-org/xtool",
-  "attempts": 2,
+  "attempts": 3,
   "host": "PHQC",
-  "status": "failed",
-  "error": "微信接口错误 40164: invalid ip 36.76.251.210 ipv6 ::ffff:36.76.251.210, not in whitelist rid: 6b1ca2c5-7ba4f709-407b3eff（当前出口 IP: 36.76.251.210，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
-  "finishedAt": "2026-12-12T01:26:30.887Z",
+  "status": "pushed",
+  "title": "只有 Windows 或 Linux 电脑，想把自己写的小 App 装上 iPhone？xtool 先把 Mac 这道门槛拆了",
+  "digest": "没有 Mac 也能把自写 App 装上 iPhone：xtool 在 Linux/Windows 上编译签名安装，附避坑。",
+  "media_id": "jqOYw9yOal6xfUxrJP0yy--_EnSOC_SWrltYmejpg9LQxnXRIZs3gfRSH4GwQQ5F",
+  "verifyOk": true,
+  "verifyIssues": [
+    {
+      "name": "link_count",
+      "note": "提交 2 链接 / 拉回 0 链接",
+      "known": true
+    }
+  ],
+  "finishedAt": "2026-12-12T01:34:10.111Z",
   "localDate": "2026-12-12"
 }

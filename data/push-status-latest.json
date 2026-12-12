@@ -1,6 +1,6 @@
 {
-  "ok": false,
-  "runAt": "2026-12-12T01:26:30.888Z",
+  "ok": true,
+  "runAt": "2026-12-12T01:34:10.113Z",
   "localDate": "2026-12-12",
   "dryRun": false,
   "results": [
@@ -9,11 +9,16 @@
       "type": "card",
       "date": "2026-12-12",
       "repo": "",
-      "attempts": 2,
+      "attempts": 3,
       "host": "PHQC",
-      "status": "failed",
-      "error": "图片上传失败: 微信接口错误 40164: invalid ip 36.76.251.210 ipv6 ::ffff:36.76.251.210, not in whitelist rid: 6b1ca2c1-487ffc84-59f1e229（当前出口 IP: 36.76.251.210，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
-      "finishedAt": "2026-12-12T01:26:27.645Z",
+      "status": "pushed",
+      "title": "手机挡脸也能拍好全身镜：短上衣配宽裤的 5 种站法",
+      "digest": "素墙、木门、浴室瓷砖、白腰带、贴纸镜框，五个全身镜自拍示范，教你不露脸也能拍出腰线和比例。",
+      "media_id": "jqOYw9yOal6xfUxrJP0yy1PsZ-5SYpY3UaJPFUMIjLmIolILXgzME-b22O4-qRWn",
+      "imageCount": 5,
+      "verifyOk": true,
+      "verifyIssues": [],
+      "finishedAt": "2026-12-12T01:33:54.832Z",
       "localDate": "2026-12-12"
     },
     {
@@ -21,11 +26,21 @@
       "type": "daily",
       "date": "2026-12-12",
       "repo": "xtool-org/xtool",
-      "attempts": 2,
+      "attempts": 3,
       "host": "PHQC",
-      "status": "failed",
-      "error": "微信接口错误 40164: invalid ip 36.76.251.210 ipv6 ::ffff:36.76.251.210, not in whitelist rid: 6b1ca2c5-7ba4f709-407b3eff（当前出口 IP: 36.76.251.210，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
-      "finishedAt": "2026-12-12T01:26:30.887Z",
+      "status": "pushed",
+      "title": "只有 Windows 或 Linux 电脑，想把自己写的小 App 装上 iPhone？xtool 先把 Mac 这道门槛拆了",
+      "digest": "没有 Mac 也能把自写 App 装上 iPhone：xtool 在 Linux/Windows 上编译签名安装，附避坑。",
+      "media_id": "jqOYw9yOal6xfUxrJP0yy--_EnSOC_SWrltYmejpg9LQxnXRIZs3gfRSH4GwQQ5F",
+      "verifyOk": true,
+      "verifyIssues": [
+        {
+          "name": "link_count",
+          "note": "提交 2 链接 / 拉回 0 链接",
+          "known": true
+        }
+      ],
+      "finishedAt": "2026-12-12T01:34:10.111Z",
       "localDate": "2026-12-12"
     }
   ]
