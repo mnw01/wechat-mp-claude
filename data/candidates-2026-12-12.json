@@ -4,48 +4,74 @@
   "source": "github-trending",
   "since": "daily",
   "theme": {
-    "name": "个人效率 / 小团队基础设施",
+    "name": "混合精选",
     "keywords": [
-      "knowledge",
-      "search",
+      "automation",
+      "workflow",
       "productivity",
-      "notes",
-      "calendar",
-      "task",
-      "collaboration",
-      "dashboard",
-      "workspace"
+      "content",
+      "tool",
+      "platform",
+      "search",
+      "data",
+      "media"
     ],
-    "description": "优先挑个人效率、知识管理、协作和轻量基础设施相关项目。"
+    "description": "不强卡单一主题，优先挑当天榜单里最值得发、最有实用性的项目，并主动避开近期连续出现的同类 AI 编码助手。"
   },
-  "excludedCount": 1,
+  "excludedCount": 2,
   "excludedRepos": [
-    "langbot-app/LangBot"
+    "langbot-app/LangBot",
+    "xtool-org/xtool"
   ],
   "recentRepos": [
     "arnasdon/wacrm",
     "magnitudedev/magnitude",
     "langbot-app/langbot",
-    "nousresearch/hermes-agent"
+    "nousresearch/hermes-agent",
+    "xtool-org/xtool"
   ],
   "candidates": [
     {
       "repo": "koala73/worldmonitor",
       "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "lang": "TypeScript",
-      "totalStars": 92899,
-      "starsToday": 673,
-      "themeScore": 6,
+      "totalStars": 93186,
+      "starsToday": 675,
+      "themeScore": 3,
       "homepage": "https://www.worldmonitor.app",
-      "pushedAt": "2026-12-11T20:41:57Z",
+      "pushedAt": "2026-12-12T11:01:31Z",
       "license": "AGPL-3.0",
       "readme": "# World Monitor\n\n[简体中文](README.zh-CN.md) | [日本語](README.ja-JP.md) | [Русский](README.ru.md)\n\n**Real-time global intelligence dashboard** — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface.\n\nThe World Monitor name and wordmark identify the official site at [www.worldmonitor.app](https://www.worldmonitor.app), so please don't present a fork as the official site.\n\n[![GitHub stars](https://img.shields.io/github/stars/koala73/worldmonitor?style=social)](https://github.com/koala73/worldmonitor/stargazers)\n[![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)\n[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)\n[![Last commit](https://img.shields.io/github/last-commit/koala73/worldmonitor)](https://github.com/koala73/worldmonitor/commits/main)\n[![Latest release](https://img.shields.io/github/v/release/koala73/worldmonitor?style=flat)](https://github.com/koala73/worldmonitor/releases/latest)\n[![npm: worldmonitor](https://img.shields.io/npm/v/worldmonitor?logo=npm&label=npm)](https://www.npmjs.com/package/worldmonitor)\n[![skills.sh](https://skills.sh/b/koala73/worldmonitor)](https://skills.sh/koala73/worldmonitor)\n\n<p align=\"center\">\n  <a href=\"https://www.worldmonitor.app\"><img src=\"https://img.shields.io/badge/Web_App-worldmonitor.app-blue?style=for-the-badg"
+    },
+    {
+      "repo": "forcedotcom/sf-skills",
+      "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "lang": "Python",
+      "totalStars": 1573,
+      "starsToday": 213,
+      "themeScore": 3,
+      "homepage": "",
+      "pushedAt": "2026-12-11T09:25:39Z",
+      "license": "Apache-2.0",
+      "readme": "# Salesforce Skills and Plugins Library\n\nThis repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web Components (LWC), UI bundles, objects and fields, permission sets, and related areas. The [builder plugins](plugins/builder/) package skills with additional capabilities such as agents, hooks, commands, and Model Context Protocol (MCP) servers. Each client loads the components supported by that plugin's manifest.\n\nThe skills are contributed by Salesforce and the broader community. The skills library is optimized for Agentforce Vibes and can be used with any AI tool that supports skills. For guided Salesforce development, start with the [Salesforce Development plugin README](plugins/builder/salesforce-development/README.md) and the [Salesforce Development plugin documentation](https://developer.salesforce.com/docs/platform/salesforce-skills-plugins/guide/salesforce-development-overview.html).\n\n## See the development workflow\n\nGo from a natural-language request to an app deployed in Salesforce. These short demos\nwere recorded with Salesforce Development 2.5.0 and show a terminal workflow followed by the finished app.\n\n![Claude Code building and deploying a Salesforce Lightning app](docs/media/development-demos/claude-salesforce-development-2.5.0.gif)\n\n| Demo | Length | Watch or download |\n|---|---:|---|\n| Claude Code: Lightning app | 35 seconds | [G"
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "lang": "JavaScript",
+      "totalStars": 37318,
+      "starsToday": 468,
+      "themeScore": 1,
+      "homepage": "https://contextmode.ai",
+      "pushedAt": "2026-12-12T03:31:22Z",
+      "license": "NOASSERTION",
+      "readme": "# Context Mode\n\n**A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever.**\n\n[![npm downloads](https://img.shields.io/npm/dt/context-mode?label=npm%20downloads)](https://www.npmjs.com/package/context-mode) [![GitHub stars](https://img.shields.io/github/stars/mksglu/context-mode?style=flat&color=yellow)](https://github.com/mksglu/context-mode) [![Discord](https://img.shields.io/discord/1478479412700909750?label=Discord&logo=discord&color=5865f2)](https://discord.gg/DCN9jUgN5v) [![License: ELv2](https://img.shields.io/badge/License-ELv2-blue.svg)](LICENSE)\n\n**37K GitHub stars · 1.1M npm downloads** (read 2026-12-12, [stats.json](stats.json)) · on the Hacker News front page and GitHub Trending: [charts and sources](#adoption-stars-and-npm-downloads)\n\n> The Context Mode plugin is free and local, with its source open on GitHub. **Context Mode Gateway** is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. [See how the Gateway works](https://contextmode.ai/docs/how-saving-works?utm_source=github&utm_medium=readme&utm_content=quote)\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/readme/hero-dark.png\">\n  <img src=\"docs/assets/readme/hero-ligh"
     },
     {
       "repo": "XiaomingX/ai-money-maker-handbook",
       "desc": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
       "lang": "CSS",
-      "totalStars": 12083,
+      "totalStars": 12438,
       "starsToday": 1312,
       "themeScore": 0,
       "homepage": "https://mp.jobleap4u.com/",
@@ -57,8 +83,8 @@
       "repo": "hindsightai/hindsight",
       "desc": "Hindsight: Agent Memory That Learns",
       "lang": "Python",
-      "totalStars": 70765,
-      "starsToday": 1288,
+      "totalStars": 71141,
+      "starsToday": 1279,
       "themeScore": 0,
       "homepage": "https://hindsight.ai/oss",
       "pushedAt": "2026-12-11T17:32:41Z",
@@ -69,37 +95,21 @@
       "repo": "DietrichGebert/ponytail",
       "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "lang": "JavaScript",
-      "totalStars": 209315,
-      "starsToday": 645,
+      "totalStars": 209866,
+      "starsToday": 643,
       "themeScore": 0,
       "homepage": "https://ponytail.dev",
-      "pushedAt": "2026-12-11T16:02:30Z",
+      "pushedAt": "2026-12-12T04:18:38Z",
       "license": "MIT",
       "readme": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/logo-dark.png\">\n    <img src=\"assets/logo.png\" width=\"220\" alt=\"Ponytail, the lazy senior dev\">\n  </picture>\n</p>\n\n<h1 align=\"center\">Ponytail</h1>\n\n<p align=\"center\">\n  <em>He says nothing. He writes one line. It works.</em>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/50668?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-50668\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/50668\" alt=\"DietrichGebert%2Fponytail | Trendshift\" width=\"250\" height=\"55\"/></a>\n</p>\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/github/stars/DietrichGebert/ponytail?style=flat-square&color=111111&label=stars\" alt=\"Stars\">\n  <img src=\"https://img.shields.io/github/v/release/DietrichGebert/ponytail?style=flat-square&color=111111&label=release\" alt=\"Release\">\n  <img src=\"https://img.shields.io/npm/v/@dietrichgebert/ponytail?style=flat-square&color=111111&label=npm\" alt=\"npm\">\n  <img src=\"https://img.shields.io/badge/works%20with-20%20agents-111111?style=flat-square\" alt=\"Works with 20 agents\">\n  <img src=\"https://img.shields.io/badge/license-MIT-111111?style=flat-square\" alt=\"MIT license\">\n</p>\n\n<p align=\"center\">\n  <a href=\"https://ponytail.dev/stories\"><img src=\"assets/stories-banner.png\" alt=\"Using Ponytail at work? Tell us your story\" width=\"760\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\""
-    },
-    {
-      "repo": "xtool-org/xtool",
-      "desc": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
-      "lang": "Swift",
-      "totalStars": 17437,
-      "starsToday": 531,
-      "themeScore": 0,
-      "homepage": "https://xtool.sh",
-      "pushedAt": "2026-12-08T13:45:15Z",
-      "license": "MIT",
-      "readme": "# xtool\n\nCross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, and macOS.\n\n> [!NOTE]\n>\n> xtool 2.0 is now in beta, with support for hot reloading, building Xcode projects, and compiling macOS apps! Feedback welcome. See [#449](https://github.com/xtool-org/xtool/pull/449) for details.\n\n## Overview\n\nxtool is a cross-platform (Linux/WSL/macOS) tool that replicates Xcode functionality with open standards.\n\n✅ Build a SwiftPM package into an iOS app\n\n✅ Sign and install iOS apps\n\n✅ Interact with Apple Developer Services programmatically\n\n## Getting Started\n\n1. Follow the guide to install `xtool`\n    - [Installation (Linux/Windows)](https://xtool.sh/documentation/xtooldocs/installation-linux)\n    - [Installation (macOS)](https://xtool.sh/documentation/xtooldocs/installation-macos)\n2. Create and run your first xtool-powered app by following the [tutorial](https://xtool.sh/tutorials/xtooldocs/first-app)!\n\n## Examples\n\n### Screenshot\n\n![A screenshot of xtool being invoked from VSCode](Documentation/xtool.docc/Resources/Cover.png)\n\n### Command line interface\n\n```bash\n$ xtool --help\nOVERVIEW: Cross-platform Xcode replacement\n\nUSAGE: xtool <subcommand>\n\nOPTIONS:\n  -h, --help              Show help information.\n\nCONFIGURATION SUBCOMMANDS:\n  setup                   Set up xtool for iOS development\n  auth                    Manage Apple Developer Services authentication\n  sdk                     Manage the Darwin Swift SDK\n\nDEVELOPMENT SUBCOMMANDS:\n  new "
     },
     {
       "repo": "cloudflare/security-audit-skill",
       "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "lang": "JavaScript",
-      "totalStars": 85112,
-      "starsToday": 453,
-      "themeScore": 0,
-      "homepage": "",
-      "pushedAt": "2026-12-09T20:51:48Z",
-      "license": "MIT",
-      "readme": "# security-audit\n\nA coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated agents that reproduces findings in a sandbox.\n\nThis is the skill that seeded Cloudflare's vulnerability discovery harness, described in [Build your own vulnerability harness](https://blog.cloudflare.com/build-your-own-vulnerability-harness). The harness grew into a multi-stage, fleet-wide system; this skill is the single-repo starting point it evolved from.\n\nThe first part is for the people who use the skill. The second part is for the agent that installs and runs it, and for anyone who wants the details.\n\n## For humans\n\nAsk your coding agent, in the repository you want to check:\n\n```\nsecurity audit this codebase\nsecurity review of this branch against main\nwrite a threat model file for this repository\n```\n\nThe agent picks the workflow, reads the repository, and tells you what it plans to run, how many agents, how long, and what it will cost. It asks before it starts agents, before it sends public package names to an advisory database, and before it fetches dependency source. Your code goes only to the model provider of your harness.\n\nWhat you get: a report of security defects, each with the attack path through the code, the impact, a fix, and the verdict of a second, independent check. Questions that only code outside the repository can answer are li"
+      "totalStars": 0,
+      "starsToday": 462,
+      "themeScore": 0
     },
     {
       "repo": "MiniMax-AI/minimax-code",
@@ -108,30 +118,22 @@
       "totalStars": 0,
       "starsToday": 413,
       "themeScore": 0
-    },
-    {
-      "repo": "forcedotcom/sf-skills",
-      "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-      "lang": "Python",
-      "totalStars": 0,
-      "starsToday": 213,
-      "themeScore": 0
     }
   ],
   "recentTitles": [
-    "一套驼色开衫走港岛：街口、护栏、灯墙、海边 4 个机位",
-    "健身房镜前别只会举手机：正面、斜站、背影、侧后 4 个拍法",
     "显卡只有 8G，也想在自己电脑上跑大模型？Magnitude 把模型拆进显存、内存和硬盘",
     "一面石墙拍满一组：正面、回头、侧身、自拍 4 个站法",
     "群里天天有人问同样的问题？LangBot 把一个 AI 助手同时接进微信、飞书、钉钉和 QQ",
     "夜里一面暖光墙，背影和影子同框的 4 种站法",
-    "AI 助手最烦的不是笨，是健忘：Hermes Agent 用记忆、技能和定时任务省掉重复交代"
+    "AI 助手最烦的不是笨，是健忘：Hermes Agent 用记忆、技能和定时任务省掉重复交代",
+    "手机挡脸也能拍好全身镜：短上衣配宽裤的 5 种站法",
+    "只有 Windows 或 Linux 电脑，想把自己写的小 App 装上 iPhone？xtool 先把 Mac 这道门槛拆了"
   ],
   "recentOpenings": [
+    "github-trending-2026-12-12.md: 想给自己的 iPhone 做个小工具，这个念头很多写代码的人都有过：一个只给自己用的记账页面，一个记录孩子喝奶时间的按钮，一个连家里服务器的快捷面板。安卓那边，装个 Android Studio 就能开干，写完插上数据线就装进手机。轮到 iPhone，第一步就卡住了：官方开发工具 Xcode 只能装在 Mac 上。 于是事情变成了一道算术题。为了一个周末项目去买台 Mac mini，不划算；租云端",
     "github-trending-2026-12-11.md: 周一早上，你打开聊天窗口，第一句话照例是一段「自我介绍」：我是做什么的、这个项目用什么技术栈、周报要按什么格式、上次那份数据清洗规则是哪几条。上周五明明已经交代过一遍，可对话一换，它又什么都不记得。你像是在跟一个能力不错、但每天都失忆的实习生共事。 更磨人的是那些固定动作。每天早上汇总一下几个网站的更新，每周五把这周的提交记录整理成周报，每晚检查一遍服务器磁盘。这些事 AI 完全做得来，但前提是你",
     "github-trending-2026-12-10.md: 公司里总有那么一个人，名义上是运营、行政或者 IT，实际上的工作是「人肉问答机」。报销单走哪个流程、VPN 连不上怎么办、新人入职账号找谁开，同样的问题一周在企业微信里被问十几遍，每次都要翻出那份没人看的文档，截图、粘贴、再补一句「文档在群公告」。做社群的人更熟悉这个画面：QQ 群、微信群里新进来的人，开口就是置顶帖里写过三遍的内容。 很多人这时候会想到「接个 AI 就好了」。真动手才发现，难的不",
     "github-trending-2026-12-09.md: 下载过开源大模型的人，多半都经历过这一刻：在 Hugging Face 上看中一个口碑很好的模型，点开文件列表，几十 GB 起步；再看看自己电脑，显卡 8G 显存，内存 32G，当场劝退。退而求其次换个小一号的版本，能跑了，可回答质量和网上演示的根本不是一回事。 另一条路是老老实实买 API。写代码、改文档、跑自动化脚本，token 一天天烧下去，月底看账单才发现，最常调用的其实就是那几件小事。更",
-    "github-trending-2026-12-07.md: 做外贸、跨境电商或者海外独立站的小团队，很多都有这样一部「公司手机」：上面登着唯一的 WhatsApp 商业号，白天运营拿着回咨询，晚上换值班的人接手，谁跟哪个买家聊到哪一步，全靠翻聊天记录和群里一句「这个我在跟」。人一多，漏回、重复回、两个人同时给同一个人报不同说法的情况就开始出现。 想正经一点，就去看 Kommo、Trengo、respond.io、WATI 这类托管的 WhatsApp CR",
-    "github-trending-2026-07-12.md: 开完会要补一段纪要，脑子里话是成句的，手在键盘上却只有每分钟六七十字。macOS 自带的听写试过，标点靠喊、专有名词全靠猜，写两句就得回头修三处；市面上体验好的听写 App 倒是有，但基本都是订阅制，一个月十来美元，而且大多要把录音送到云端处理——为了省点打字时间，把自己说过的每句话都交出去，这笔账很多人算不过来。 于是「说话快过打字」这件事，在 Mac 上长期卡在一个尴尬位置：免费的不好用，好用"
+    "github-trending-2026-12-07.md: 做外贸、跨境电商或者海外独立站的小团队，很多都有这样一部「公司手机」：上面登着唯一的 WhatsApp 商业号，白天运营拿着回咨询，晚上换值班的人接手，谁跟哪个买家聊到哪一步，全靠翻聊天记录和群里一句「这个我在跟」。人一多，漏回、重复回、两个人同时给同一个人报不同说法的情况就开始出现。 想正经一点，就去看 Kommo、Trengo、respond.io、WATI 这类托管的 WhatsApp CR"
   ]
 }
