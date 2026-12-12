@@ -1,47 +1,32 @@
 {
-  "ok": true,
-  "runAt": "2026-12-11T00:40:44.446Z",
-  "localDate": "2026-12-11",
+  "ok": false,
+  "runAt": "2026-12-12T00:40:14.882Z",
+  "localDate": "2026-12-12",
   "dryRun": false,
   "results": [
     {
-      "id": "2026-12-11-card-x",
+      "id": "2026-12-12-card-x",
       "type": "card",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "repo": "",
       "attempts": 1,
       "host": "PHQC",
-      "status": "pushed",
-      "title": "夜里一面暖光墙，背影和影子同框的 4 种站法",
-      "digest": "壁灯斜照一面浅色墙，背对镜头站开：叉腰、拎包、抬手、边走边撩发，四个动作教你让影子和背影同框。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yy3WGNsYtcW2mLAswRTu6MDnt7PgAX5rF29Gp50f7Yj64",
-      "imageCount": 4,
-      "verifyOk": true,
-      "verifyIssues": [],
-      "finishedAt": "2026-12-11T00:40:28.921Z",
-      "localDate": "2026-12-11"
+      "status": "failed",
+      "error": "图片上传失败: 微信接口错误 40164: invalid ip 36.76.251.210 ipv6 ::ffff:36.76.251.210, not in whitelist rid: 6b1c97e8-5c8cb3ac-5bce9b6e（当前出口 IP: 36.76.251.210，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
+      "finishedAt": "2026-12-12T00:40:10.928Z",
+      "localDate": "2026-12-12"
     },
     {
-      "id": "2026-12-11-daily",
+      "id": "2026-12-12-daily",
       "type": "daily",
-      "date": "2026-12-11",
-      "repo": "NousResearch/hermes-agent",
+      "date": "2026-12-12",
+      "repo": "xtool-org/xtool",
       "attempts": 1,
       "host": "PHQC",
-      "status": "pushed",
-      "title": "AI 助手最烦的不是笨，是健忘：Hermes Agent 用记忆、技能和定时任务省掉重复交代",
-      "digest": "AI 助手总记不住你？Hermes Agent 能沉淀技能、跨会话记忆、定时干活并推到聊天软件，附上手路径和避坑。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yy0FAFo0Y4iA8L8Z8oU9uiJteeFYv0HmGkcfuZ807qN5R",
-      "verifyOk": true,
-      "verifyIssues": [
-        {
-          "name": "link_count",
-          "note": "提交 2 链接 / 拉回 0 链接",
-          "known": true
-        }
-      ],
-      "finishedAt": "2026-12-11T00:40:44.443Z",
-      "localDate": "2026-12-11"
+      "status": "failed",
+      "error": "微信接口错误 40164: invalid ip 36.76.251.210 ipv6 ::ffff:36.76.251.210, not in whitelist rid: 6b1c97ec-1e19d8e4-7654655f（当前出口 IP: 36.76.251.210，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
+      "finishedAt": "2026-12-12T00:40:14.878Z",
+      "localDate": "2026-12-12"
     }
   ]
 }
