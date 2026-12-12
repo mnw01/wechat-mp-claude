@@ -1,6 +1,6 @@
 {
   "ok": false,
-  "runAt": "2026-12-12T00:40:14.882Z",
+  "runAt": "2026-12-12T01:26:30.888Z",
   "localDate": "2026-12-12",
   "dryRun": false,
   "results": [
@@ -9,11 +9,11 @@
       "type": "card",
       "date": "2026-12-12",
       "repo": "",
-      "attempts": 1,
+      "attempts": 2,
       "host": "PHQC",
       "status": "failed",
-      "error": "图片上传失败: 微信接口错误 40164: invalid ip 36.76.251.210 ipv6 ::ffff:36.76.251.210, not in whitelist rid: 6b1c97e8-5c8cb3ac-5bce9b6e（当前出口 IP: 36.76.251.210，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
-      "finishedAt": "2026-12-12T00:40:10.928Z",
+      "error": "图片上传失败: 微信接口错误 40164: invalid ip 36.76.251.210 ipv6 ::ffff:36.76.251.210, not in whitelist rid: 6b1ca2c1-487ffc84-59f1e229（当前出口 IP: 36.76.251.210，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
+      "finishedAt": "2026-12-12T01:26:27.645Z",
       "localDate": "2026-12-12"
     },
     {
@@ -21,11 +21,11 @@
       "type": "daily",
       "date": "2026-12-12",
       "repo": "xtool-org/xtool",
-      "attempts": 1,
+      "attempts": 2,
       "host": "PHQC",
       "status": "failed",
-      "error": "微信接口错误 40164: invalid ip 36.76.251.210 ipv6 ::ffff:36.76.251.210, not in whitelist rid: 6b1c97ec-1e19d8e4-7654655f（当前出口 IP: 36.76.251.210，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
-      "finishedAt": "2026-12-12T00:40:14.878Z",
+      "error": "微信接口错误 40164: invalid ip 36.76.251.210 ipv6 ::ffff:36.76.251.210, not in whitelist rid: 6b1ca2c5-7ba4f709-407b3eff（当前出口 IP: 36.76.251.210，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
+      "finishedAt": "2026-12-12T01:26:30.887Z",
       "localDate": "2026-12-12"
     }
   ]
