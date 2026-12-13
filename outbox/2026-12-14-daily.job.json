@@ -5,7 +5,7 @@
   "markdown": "2026-12-14-daily.md",
   "target": "github-trending-2026-12-14.md",
   "title": "三五个人回复海外客户，消息散在邮箱和 WhatsApp 里：LibreDesk 想用一个自托管收件箱收拢",
-  "digest": "邮件、WhatsApp、官网聊天分头回客户太乱？开源自托管的 LibreDesk 收进一个收件箱，看它适合谁、怎么试、有哪些坑。",
+  "digest": "客户消息散在邮件、WhatsApp、官网聊天里？LibreDesk 自托管收进一个收件箱，讲清适合谁、怎么试、坑在哪。",
   "repo": "abhinavxd/libredesk",
   "cover": "",
   "author": "",
