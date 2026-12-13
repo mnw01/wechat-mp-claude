@@ -1431,5 +1431,45 @@
     "status": "used",
     "job": "2026-12-13-card-x",
     "at": "2026-12-13"
+  },
+  "2026-12-13/2115433977251307760-1.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-13"
+  },
+  "2026-12-13/2115433977251307760-2.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-13"
+  },
+  "2026-12-13/2131374693013930271-1.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-13"
+  },
+  "2026-12-13/2131374693013930271-2.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-13"
+  },
+  "2026-12-13/2131374693013930271-3.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-13"
+  },
+  "2026-12-13/2131374693013930271-4.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-13"
+  },
+  "2026-12-13/2131374693013930271-5.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-13"
+  },
+  "2026-12-13/2131402320810279152-1.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-13"
   }
 }
