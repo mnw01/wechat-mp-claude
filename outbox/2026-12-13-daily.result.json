@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-13-daily",
+  "type": "daily",
+  "date": "2026-12-13",
+  "repo": "koala73/worldmonitor",
+  "attempts": 1,
+  "host": "PHQC",
+  "status": "pushed",
+  "title": "做外贸、盯大宗的人每天开十几个网页看局势？World Monitor 把新闻、航运和行情拼进一张地图",
+  "digest": "不想每天开十几个网页拼局势？World Monitor 把新闻、航运、行情放上一张地图，附上手与避坑。",
+  "media_id": "jqOYw9yOal6xfUxrJP0yyzAAUKJCJ1wL9ATyPf-kCPrnhuOss4LAy57ndCJjvbh4",
+  "verifyOk": true,
+  "verifyIssues": [
+    {
+      "name": "link_count",
+      "note": "提交 2 链接 / 拉回 0 链接",
+      "known": true
+    }
+  ],
+  "finishedAt": "2026-12-13T00:40:32.653Z",
+  "localDate": "2026-12-13"
+}
