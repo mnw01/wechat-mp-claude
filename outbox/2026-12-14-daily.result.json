@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-14-daily",
+  "type": "daily",
+  "date": "2026-12-14",
+  "repo": "abhinavxd/libredesk",
+  "attempts": 1,
+  "host": "PHQC",
+  "status": "pushed",
+  "title": "三五个人回复海外客户，消息散在邮箱和 WhatsApp 里：LibreDesk 想用一个自托管收件箱收拢",
+  "digest": "客户消息散在邮件、WhatsApp、官网聊天里？LibreDesk 自托管收进一个收件箱，讲清适合谁、怎么试、坑在哪。",
+  "media_id": "jqOYw9yOal6xfUxrJP0yyyzoUA-1BypPbpSBducKbsEJJmIxxxlbiL6AF9HrFSAn",
+  "verifyOk": true,
+  "verifyIssues": [
+    {
+      "name": "link_count",
+      "note": "提交 3 链接 / 拉回 0 链接",
+      "known": true
+    }
+  ],
+  "finishedAt": "2026-12-14T00:40:34.148Z",
+  "localDate": "2026-12-14"
+}

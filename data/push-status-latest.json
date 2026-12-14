@@ -1,69 +1,47 @@
 {
   "ok": true,
-  "runAt": "2026-12-13T00:40:42.675Z",
-  "localDate": "2026-12-13",
+  "runAt": "2026-12-14T00:40:34.152Z",
+  "localDate": "2026-12-14",
   "dryRun": false,
   "results": [
     {
-      "id": "2026-12-13-card-x",
+      "id": "2026-12-14-card-x",
       "type": "card",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "repo": "",
       "attempts": 1,
       "host": "PHQC",
       "status": "pushed",
-      "title": "贴身打底衫怎么拍才有型：对镜、俯拍、借光的 5 种做法",
-      "digest": "洗手间镜子、全黑叠穿、坐姿俯拍、健身房斜角、窗边光斑，五个示范教你把一件贴身打底拍出层次。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yywv-La7esSOD-rB0C-tnMudys0K5rPwEj1SpHGVeFdw5",
-      "imageCount": 5,
+      "title": "短上衣配低腰下装怎么拍比例好：4 张示范看腰线停在哪",
+      "digest": "短上衣配低腰下装，4 张对镜示范：双手持机、交叉腿、抬手抓发、裁到下巴以下，教你把腰线摆进画面中间。",
+      "media_id": "jqOYw9yOal6xfUxrJP0yy6AF8f_2YOI52qHGGONc8vwcq_QBFxFwxK0tabx2u71f",
+      "imageCount": 4,
       "verifyOk": true,
       "verifyIssues": [],
-      "finishedAt": "2026-12-13T00:40:25.450Z",
-      "localDate": "2026-12-13"
+      "finishedAt": "2026-12-14T00:40:24.636Z",
+      "localDate": "2026-12-14"
     },
     {
-      "id": "2026-12-13-daily",
+      "id": "2026-12-14-daily",
       "type": "daily",
-      "date": "2026-12-13",
-      "repo": "koala73/worldmonitor",
+      "date": "2026-12-14",
+      "repo": "abhinavxd/libredesk",
       "attempts": 1,
       "host": "PHQC",
       "status": "pushed",
-      "title": "做外贸、盯大宗的人每天开十几个网页看局势？World Monitor 把新闻、航运和行情拼进一张地图",
-      "digest": "不想每天开十几个网页拼局势？World Monitor 把新闻、航运、行情放上一张地图，附上手与避坑。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yyzAAUKJCJ1wL9ATyPf-kCPrnhuOss4LAy57ndCJjvbh4",
+      "title": "三五个人回复海外客户，消息散在邮箱和 WhatsApp 里：LibreDesk 想用一个自托管收件箱收拢",
+      "digest": "客户消息散在邮件、WhatsApp、官网聊天里？LibreDesk 自托管收进一个收件箱，讲清适合谁、怎么试、坑在哪。",
+      "media_id": "jqOYw9yOal6xfUxrJP0yyyzoUA-1BypPbpSBducKbsEJJmIxxxlbiL6AF9HrFSAn",
       "verifyOk": true,
       "verifyIssues": [
         {
           "name": "link_count",
-          "note": "提交 2 链接 / 拉回 0 链接",
+          "note": "提交 3 链接 / 拉回 0 链接",
           "known": true
         }
       ],
-      "finishedAt": "2026-12-13T00:40:32.653Z",
-      "localDate": "2026-12-13"
-    },
-    {
-      "id": "2026-12-13-weekly",
-      "type": "weekly",
-      "date": "2026-12-13",
-      "repo": "",
-      "attempts": 1,
-      "host": "PHQC",
-      "status": "pushed",
-      "title": "AI Agent 周刊：别让 Agent 自己给自己打分",
-      "digest": "四篇实战：工具调用守卫模型实测、coding agent 一年复盘、Agent 审计 Agent、AI 界面自查清单。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yyzyuDQdD-TQt2XtlfnzEVbe1XkVpdQK8BaoP0-5bIosz",
-      "verifyOk": true,
-      "verifyIssues": [
-        {
-          "name": "link_count",
-          "note": "提交 5 链接 / 拉回 0 链接",
-          "known": true
-        }
-      ],
-      "finishedAt": "2026-12-13T00:40:42.670Z",
-      "localDate": "2026-12-13"
+      "finishedAt": "2026-12-14T00:40:34.148Z",
+      "localDate": "2026-12-14"
     }
   ]
 }
