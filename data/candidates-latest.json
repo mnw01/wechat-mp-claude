@@ -4,24 +4,26 @@
   "source": "github-trending",
   "since": "daily",
   "theme": {
-    "name": "混合精选",
+    "name": "个人提效 / 自动化工具",
     "keywords": [
+      "seo",
+      "marketing",
       "automation",
-      "workflow",
-      "productivity",
       "content",
-      "tool",
-      "platform",
-      "search",
-      "data",
-      "media"
+      "workflow",
+      "scraper",
+      "email",
+      "analytics",
+      "newsletter",
+      "crm"
     ],
-    "description": "不强卡单一主题，优先挑当天榜单里最值得发、最有实用性的项目，并主动避开近期连续出现的同类 AI 编码助手。"
+    "description": "优先挑普通人自己能上手、能省时间、能改善内容产出或日常工作的项目。"
   },
-  "excludedCount": 2,
+  "excludedCount": 3,
   "excludedRepos": [
     "koala73/worldmonitor",
-    "NousResearch/hermes-agent"
+    "NousResearch/hermes-agent",
+    "abhinavxd/libredesk"
   ],
   "recentRepos": [
     "arnasdon/wacrm",
@@ -29,18 +31,19 @@
     "langbot-app/langbot",
     "nousresearch/hermes-agent",
     "xtool-org/xtool",
-    "koala73/worldmonitor"
+    "koala73/worldmonitor",
+    "abhinavxd/libredesk"
   ],
   "candidates": [
     {
       "repo": "twobirdsfly/Hentai-Park",
       "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "lang": "TypeScript",
-      "totalStars": 11530,
-      "starsToday": 1651,
-      "themeScore": 12,
+      "totalStars": 13561,
+      "starsToday": 1646,
+      "themeScore": 6,
       "homepage": "",
-      "pushedAt": "2026-12-13T13:30:23Z",
+      "pushedAt": "2026-12-14T09:24:49Z",
       "license": "AGPL-3.0",
       "readme": "[简体中文](README.md) · [繁體中文](docs/i18n/zh-Hant/README.md) · [日本語](docs/i18n/ja/README.md) · [한국어](docs/i18n/ko/README.md) · [English](docs/i18n/en/README.md) · [Español](docs/i18n/es/README.md) · [Русский](docs/i18n/ru/README.md) · [العربية](docs/i18n/ar/README.md)\n\n<p align=\"center\"><img src=\"docs/images/banner.svg\" alt=\"HentaiPark · 18+\" width=\"100%\"></p>\n\n<p align=\"center\"><strong>成人内容聚合客户端。发现、阅读、观看与收藏，一站完成。</strong></p>\n\n<p align=\"center\">汇聚本子、里番、JAV、写真、视频、小说与游戏，跨站检索与内容管理贯穿阅读、观看和收藏。</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/twobirdsfly/Hentai-Park/releases/latest\"><img src=\"https://img.shields.io/github/v/release/twobirdsfly/Hentai-Park?label=Download&amp;color=C96442\" alt=\"Download\"></a>\n  <img src=\"https://img.shields.io/badge/18%2B-Adult_content-C96442\" alt=\"18+\">\n  <img src=\"https://img.shields.io/badge/Android_7.0%2B-333333\" alt=\"Android 7.0+\">\n</p>\n\n<p align=\"center\"><a href=\"https://github.com/twobirdsfly/Hentai-Park/releases/latest\">下载</a> · <a href=\"#screenshots\">产品演示</a> · <a href=\"#features\">功能</a> · <a href=\"#faq\">常见问题</a> · <a href=\"https://github.com/twobirdsfly/Hentai-Park/issues\">反馈</a></p>\n\n> **18+** 仅限成年人在当地法律允许的范围内使用。内容来自第三方站点；HentaiPark 不托管原站内容。\n\n## 下载与平台\n\n**[下载](https://github.com/twobirdsfly/Hentai-Park/releases/latest)**\n\nHentaiPark 最初只为 Android 手机开发。**目前唯一推荐日常使用的是 Android 手机版。** 只有手机版的界面布局和操作体验经过真机实测与反复微调。Android 平板和其他各端都还处于原型验证阶段。\n\n- **Android 手机、Android 平板**：均可安装 Android 7.0+ APK，多数设备选 `arm64-v8a`。平板的大屏布局与交互仍在验证中。\n- **iPhone、iPad**：iOS "
     },
@@ -48,35 +51,23 @@
       "repo": "antoniaci/blackbird",
       "desc": "An OSINT tool to search for accounts by username and email in social networks.",
       "lang": "Python",
-      "totalStars": 10813,
-      "starsToday": 61,
-      "themeScore": 9,
+      "totalStars": 11120,
+      "starsToday": 67,
+      "themeScore": 6,
       "homepage": "https://p1ngul1n0.gitbook.io/blackbird/",
       "pushedAt": "2026-11-03T19:14:38Z",
       "license": "",
       "readme": "# Blackbird\n\n<figure><img src=\"./docs/.gitbook/assets/ai-demo.png\" alt=\"\"><figcaption></figcaption></figure>\n\n> Blackbird is a powerful OSINT tool that combines fast username and email searches across more than 600 platforms with free AI-powered profiling. By leveraging community-driven projects like WhatsMyName, it ensures low false positive rates and high-quality results. Features include smart filters, polished PDF/CSV exports, and fully automated analysis — all from a single CLI.\n<br>\n\n[![SherlockEyeCover](./docs/.gitbook/assets/sherlockeye_cover.jpg)](https://cutt.ly/frtVNzQQ)\n\n### Setup\n\n**Clone the repository**\n\n```bash\ngit clone https://github.com/p1ngul1n0/blackbird\ncd blackbird\n```\n\n**Install requirements**\n\n```bash\npip install -r requirements.txt\n```\n\n### OTinstaller (Linux)\n\nYou can also install Blackbird with [OTinstaller](https://github.com/OSINTVerseHQ/OTinstaller), a third-party installer. Report install problems on [its issue tracker](https://github.com/OSINTVerseHQ/OTinstaller/issues).\n\n```\npipx install otinstaller\notinstaller init\notinstaller install blackbird\notinstaller run blackbird -- --username johndoe\n```\n\nWith OTinstaller, use `otinstaller run blackbird -- <options>` in place of `python blackbird.py <options>` in the examples below.\n\n### Usage\n\n**Search by username**\n\n```bash\npython blackbird.py --username johndoe\n```\n\n**Search by email**\n\n```bash\npython blackbird.py --email johndoe@example.com \n```\n\n**Export results to PDF**\n\n```bash\npython blackbir"
     },
     {
-      "repo": "mksglu/context-mode",
-      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "lang": "JavaScript",
-      "totalStars": 38965,
-      "starsToday": 1067,
-      "themeScore": 1,
-      "homepage": "https://contextmode.ai",
-      "pushedAt": "2026-12-13T21:39:25Z",
-      "license": "NOASSERTION",
-      "readme": "# Context Mode\n\n**A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever.**\n\n[![npm downloads](https://img.shields.io/npm/dt/context-mode?label=npm%20downloads)](https://www.npmjs.com/package/context-mode) [![GitHub stars](https://img.shields.io/github/stars/mksglu/context-mode?style=flat&color=yellow)](https://github.com/mksglu/context-mode) [![Discord](https://img.shields.io/discord/1478479412700909750?label=Discord&logo=discord&color=5865f2)](https://discord.gg/DCN9jUgN5v) [![License: ELv2](https://img.shields.io/badge/License-ELv2-blue.svg)](LICENSE)\n\n**38K GitHub stars · 1.1M npm downloads** (read 2026-12-13, [stats.json](stats.json)) · on the Hacker News front page and GitHub Trending: [charts and sources](#adoption-stars-and-npm-downloads)\n\n> The Context Mode plugin is free and local, with its source open on GitHub. **Context Mode Gateway** is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. [See how the Gateway works](https://contextmode.ai/docs/how-saving-works?utm_source=github&utm_medium=readme&utm_content=quote)\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/readme/hero-dark.png\">\n  <img src=\"docs/assets/readme/hero-ligh"
-    },
-    {
       "repo": "DietrichGebert/ponytail",
       "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "lang": "JavaScript",
-      "totalStars": 211850,
-      "starsToday": 1323,
+      "totalStars": 212685,
+      "starsToday": 1316,
       "themeScore": 0,
       "homepage": "https://ponytail.dev",
-      "pushedAt": "2026-12-13T04:58:39Z",
+      "pushedAt": "2026-12-14T09:28:34Z",
       "license": "MIT",
       "readme": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/logo-dark.png\">\n    <img src=\"assets/logo.png\" width=\"220\" alt=\"Ponytail, the lazy senior dev\">\n  </picture>\n</p>\n\n<h1 align=\"center\">Ponytail</h1>\n\n<p align=\"center\">\n  <em>He says nothing. He writes one line. It works.</em>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/50668?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-50668\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/50668\" alt=\"DietrichGebert%2Fponytail | Trendshift\" width=\"250\" height=\"55\"/></a>\n</p>\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/github/stars/DietrichGebert/ponytail?style=flat-square&color=111111&label=stars\" alt=\"Stars\">\n  <img src=\"https://img.shields.io/github/v/release/DietrichGebert/ponytail?style=flat-square&color=111111&label=release\" alt=\"Release\">\n  <img src=\"https://img.shields.io/npm/v/@dietrichgebert/ponytail?style=flat-square&color=111111&label=npm\" alt=\"npm\">\n  <img src=\"https://img.shields.io/badge/works%20with-20%20agents-111111?style=flat-square\" alt=\"Works with 20 agents\">\n  <img src=\"https://img.shields.io/badge/license-MIT-111111?style=flat-square\" alt=\"MIT license\">\n</p>\n\n<p align=\"center\">\n  <a href=\"https://ponytail.dev/stories\"><img src=\"assets/stories-banner.png\" alt=\"Using Ponytail at work? Tell us your story\" width=\"760\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\""
     },
@@ -84,8 +75,8 @@
       "repo": "cloudflare/security-audit-skill",
       "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "lang": "JavaScript",
-      "totalStars": 86977,
-      "starsToday": 835,
+      "totalStars": 87354,
+      "starsToday": 820,
       "themeScore": 0,
       "homepage": "",
       "pushedAt": "2026-12-09T20:51:48Z",
@@ -93,48 +84,60 @@
       "readme": "# security-audit\n\nA coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated agents that reproduces findings in a sandbox.\n\nThis is the skill that seeded Cloudflare's vulnerability discovery harness, described in [Build your own vulnerability harness](https://blog.cloudflare.com/build-your-own-vulnerability-harness). The harness grew into a multi-stage, fleet-wide system; this skill is the single-repo starting point it evolved from.\n\nThe first part is for the people who use the skill. The second part is for the agent that installs and runs it, and for anyone who wants the details.\n\n## For humans\n\nAsk your coding agent, in the repository you want to check:\n\n```\nsecurity audit this codebase\nsecurity review of this branch against main\nwrite a threat model file for this repository\n```\n\nThe agent picks the workflow, reads the repository, and tells you what it plans to run, how many agents, how long, and what it will cost. It asks before it starts agents, before it sends public package names to an advisory database, and before it fetches dependency source. Your code goes only to the model provider of your harness.\n\nWhat you get: a report of security defects, each with the attack path through the code, the impact, a fix, and the verdict of a second, independent check. Questions that only code outside the repository can answer are li"
     },
     {
-      "repo": "abhinavxd/libredesk",
-      "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-      "lang": "Go",
-      "totalStars": 4140,
-      "starsToday": 247,
-      "themeScore": 0,
-      "homepage": "https://libredesk.io",
-      "pushedAt": "2026-12-13T20:08:57Z",
-      "license": "AGPL-3.0",
-      "readme": "<a href=\"https://zerodha.tech\"><img src=\"https://zerodha.tech/static/images/github-badge.svg\" align=\"right\" alt=\"Zerodha Tech Badge\" /></a>\n\n<br>\n<picture>\n  <source\n    media=\"(prefers-color-scheme: dark)\"\n    srcset=\"https://s3.ap-south-1.amazonaws.com/libredesk.io/libredesk_white.png?v=2\">\n  <source\n    media=\"(prefers-color-scheme: light)\"\n    srcset=\"https://s3.ap-south-1.amazonaws.com/libredesk.io/libredesk_black.png?v=3\">\n  <img\n    alt=\"LibreDesk\"\n    src=\"https://s3.ap-south-1.amazonaws.com/libredesk.io/libredesk_white.png?v=4\"\n    width=\"250\">\n</picture>\n\n<br> Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary.\n\n![image](https://libredesk.io/hero-dark.png?v=1)\n\n\nVisit [libredesk.io](https://libredesk.io) for more info. Check out the [**live demo**](https://demo.libredesk.io/).\n\n## Features\n\n### Inbox and channels\n\n- **Shared inbox:** Handle email, live chat, and WhatsApp conversations in one place.\n- **Live chat:** Add a real-time chat widget to your website.\n- **WhatsApp:** Connect a number through the Meta Cloud API.\n- **Inbox organization:** Use teams, tags, custom statuses, custom attributes, snoozing, and search.\n\n### Help center and AI\n\n- **Help center:** Publish a searchable, multilingual knowledge base.\n- **AI assistant:** Answer live chat questions using your knowledge base and hand conversations to an agent when needed.\n- **Agent copilot:** Draft replies, summarize conversations, and find a"
-    },
-    {
       "repo": "AlexsJones/llmfit",
       "desc": "Hundreds of models &amp; providers. One command to find what runs on your hardware.",
       "lang": "Rust",
-      "totalStars": 0,
-      "starsToday": 193,
-      "themeScore": 0
+      "totalStars": 40464,
+      "starsToday": 202,
+      "themeScore": 0,
+      "homepage": "",
+      "pushedAt": "2026-12-14T07:23:16Z",
+      "license": "MIT",
+      "readme": "# llmfit\n\n<p align=\"center\">\n  <img src=\"assets/icon.svg\" alt=\"llmfit icon\" width=\"128\" height=\"128\">\n</p>\n\n<p align=\"center\">\n  <b>English</b> ·\n  <a href=\"README.zh.md\">中文</a> ·\n  <a href=\"README.ja.md\">日本語</a> ·\n  <a href=\"README.de.md\">Deutsch</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/AlexsJones/llmfit/actions/workflows/ci.yml\"><img src=\"https://github.com/AlexsJones/llmfit/actions/workflows/ci.yml/badge.svg\" alt=\"CI\"></a>\n  <a href=\"https://crates.io/crates/llmfit\"><img src=\"https://img.shields.io/crates/v/llmfit.svg\" alt=\"Crates.io\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-blue.svg\" alt=\"License\"></a>\n  <a href=\"https://about.signpath.io\"><img src=\"https://img.shields.io/badge/SignPath-signed-brightgreen?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0id2hpdGUiIHZpZXdCb3g9IjAgMCAxNiAxNiI+PHBhdGggZD0iTTEwLjA2NyA0LjU2N2wtNC43MzQgNC43MzMtMS40LTEuNGExIDEgMCAwIDAtMS40MTQgMS40MTRsMi4xIDIuMWExIDEgMCAwIDAgMS40MTQgMGw1LjQ0LTUuNDRhMSAxIDAgMCAwLTEuNDE0LTEuNDE0eiIvPjwvc3ZnPg==\" alt=\"Signed with SignPath\"></a>\n</p>\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/21325?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-21325\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/21325\" alt=\"AlexsJones%2Fllmfit | Trendshift\" width=\"250\" height=\"55\"/></a>\n</p>\n\nFind out w"
     },
     {
       "repo": "KeygraphHQ/shannon",
       "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "lang": "TypeScript",
+      "totalStars": 53723,
+      "starsToday": 83,
+      "themeScore": 0,
+      "homepage": "https://keygraph.io/",
+      "pushedAt": "2026-12-02T09:11:25Z",
+      "license": "AGPL-3.0",
+      "readme": "> [!NOTE]\n> **[Git worktrees, run limits and OpenAI cyber access checks](https://github.com/KeygraphHQ/shannon/discussions/541):** scan a worktree directly, tune scans for slow model endpoints, and catch missing OpenAI access before a scan starts.\n\n<div align=\"center\">\n\n<picture>\n<source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/github-banner-dark.png\">\n<source media=\"(prefers-color-scheme: light)\" srcset=\"./assets/github-banner-light.png\">\n<img src=\"./assets/github-banner-light.png\" alt=\"Shannon, AI Pentester for Web Apps and APIs, by Keygraph\" width=\"100%\">\n</picture>\n\n<a href=\"https://trendshift.io/repositories/15604\" target=\"_blank\"><img src=\"https://trendshift.io/api/badge/repositories/15604\" alt=\"KeygraphHQ%2Fshannon | Trendshift\" style=\"width: 250px; height: 55px;\" width=\"250\" height=\"55\"/></a>\n\n### Shannon is an autonomous, AI pentester for web applications and APIs.\n\nIt analyzes your source code, identifies attack paths, and executes real exploits to prove vulnerabilities before they reach production. **No exploit, no report.**\n\n**This repository is Shannon: the full open-source agent, run locally from your command line.**\n\n<p><strong>Launch Shannon</strong></p>\n\n```bash\nnpx @keygraph/shannon@latest\n```\n\n<sub>The interactive launcher will guide you through setup and your first pentest.</sub>\n\n---\n\n<a href=\"https://discord.gg/9ZqQPuhJB7\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/discord_button_dark.png\"><source media=\"(prefers-"
+    },
+    {
+      "repo": "shiyu-coder/Kronos",
+      "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "lang": "Python",
       "totalStars": 0,
-      "starsToday": 78,
+      "starsToday": 67,
       "themeScore": 0
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "lang": "JavaScript",
+      "totalStars": 0,
+      "starsToday": 1059,
+      "themeScore": -5
     }
   ],
   "recentTitles": [
-    "夜里一面暖光墙，背影和影子同框的 4 种站法",
-    "AI 助手最烦的不是笨，是健忘：Hermes Agent 用记忆、技能和定时任务省掉重复交代",
     "手机挡脸也能拍好全身镜：短上衣配宽裤的 5 种站法",
     "只有 Windows 或 Linux 电脑，想把自己写的小 App 装上 iPhone？xtool 先把 Mac 这道门槛拆了",
     "贴身打底衫怎么拍才有型：对镜、俯拍、借光的 5 种做法",
     "做外贸、盯大宗的人每天开十几个网页看局势？World Monitor 把新闻、航运和行情拼进一张地图",
-    "AI Agent 周刊：别让 Agent 自己给自己打分"
+    "AI Agent 周刊：别让 Agent 自己给自己打分",
+    "短上衣配低腰下装怎么拍比例好：4 张示范看腰线停在哪",
+    "三五个人回复海外客户，消息散在邮箱和 WhatsApp 里：LibreDesk 想用一个自托管收件箱收拢"
   ],
   "recentOpenings": [
     "weekly-2026-12-13.md: 这一期挑的四篇文章，主题各不相同：一篇测评给工具调用把关的小模型，一篇是做了一年 coding agent 的复盘，一篇是 GitHub 让 Agent 每天审计其他 Agent 的运行记录，还有一份专挑 AI 生成界面毛病的清单。但放在一起读，结论出奇一致：**Agent 干活的那一环越来越强，真正拉开差距的是「谁来检查它」那一环。** 而且检查这件事本身也有门道。守卫模型会漏、会误杀、会给出自",
+    "github-trending-2026-12-14.md: 晚上十点，做独立站的小林还在切窗口。Gmail 里有一封「包裹到哪了」的邮件，三天前同事回过一半就没下文；WhatsApp 上一个老客户在问批发价，手机在负责销售的同事那，他看不到；官网右下角的聊天插件又弹出一条新消息，问的恰好是邮件里那个人的同一笔订单。三个入口，三套记录，谁回过、回了什么、客户等了多久，全靠群里互相喊一句「这个谁在跟？」 团队到三五个人、每天几十条咨询的时候，这种乱法最难受。量",
     "github-trending-2026-12-13.md: 早上八点半，跑跨境物流的老周照例打开浏览器：先刷两家外媒的国际版，再看一眼油价和运价指数，接着去航运资讯站查几条关键航线有没有新的绕行通知，最后翻翻汇率。十几个标签页排成一排，每个页面的排版、语言、更新时间都不一样。等他把这些信息在脑子里拼成一句「今天哪条线可能要涨价」，半小时已经过去了。 做外贸、做大宗商品、管供应链，甚至只是自己炒点美股和黄金的人，多少都有这种「人肉聚合」的早晨。难的不是找不到",
     "github-trending-2026-12-12.md: 想给自己的 iPhone 做个小工具，这个念头很多写代码的人都有过：一个只给自己用的记账页面，一个记录孩子喝奶时间的按钮，一个连家里服务器的快捷面板。安卓那边，装个 Android Studio 就能开干，写完插上数据线就装进手机。轮到 iPhone，第一步就卡住了：官方开发工具 Xcode 只能装在 Mac 上。 于是事情变成了一道算术题。为了一个周末项目去买台 Mac mini，不划算；租云端",
-    "github-trending-2026-12-11.md: 周一早上，你打开聊天窗口，第一句话照例是一段「自我介绍」：我是做什么的、这个项目用什么技术栈、周报要按什么格式、上次那份数据清洗规则是哪几条。上周五明明已经交代过一遍，可对话一换，它又什么都不记得。你像是在跟一个能力不错、但每天都失忆的实习生共事。 更磨人的是那些固定动作。每天早上汇总一下几个网站的更新，每周五把这周的提交记录整理成周报，每晚检查一遍服务器磁盘。这些事 AI 完全做得来，但前提是你",
-    "github-trending-2026-12-10.md: 公司里总有那么一个人，名义上是运营、行政或者 IT，实际上的工作是「人肉问答机」。报销单走哪个流程、VPN 连不上怎么办、新人入职账号找谁开，同样的问题一周在企业微信里被问十几遍，每次都要翻出那份没人看的文档，截图、粘贴、再补一句「文档在群公告」。做社群的人更熟悉这个画面：QQ 群、微信群里新进来的人，开口就是置顶帖里写过三遍的内容。 很多人这时候会想到「接个 AI 就好了」。真动手才发现，难的不"
+    "github-trending-2026-12-11.md: 周一早上，你打开聊天窗口，第一句话照例是一段「自我介绍」：我是做什么的、这个项目用什么技术栈、周报要按什么格式、上次那份数据清洗规则是哪几条。上周五明明已经交代过一遍，可对话一换，它又什么都不记得。你像是在跟一个能力不错、但每天都失忆的实习生共事。 更磨人的是那些固定动作。每天早上汇总一下几个网站的更新，每周五把这周的提交记录整理成周报，每晚检查一遍服务器磁盘。这些事 AI 完全做得来，但前提是你"
   ]
 }
