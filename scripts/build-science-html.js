@@ -39,6 +39,9 @@ const BOLD = {
   // 半透明砖红：浅色模式下是浅粉荧光笔，深色模式下透出深底变成暗红，微信不改 box-shadow 颜色也能看
   shadowAlpha: `color:${T.ink};font-weight:bold;box-shadow:inset 0 -0.42em 0 rgba(194,85,58,0.28);`,
   shadowAlpha2: `color:${T.ink};font-weight:bold;box-shadow:inset 0 -0.42em 0 rgba(194,85,58,0.38);`,
+  // 不写字色，跟随正文（深色模式下微信会把正文一起反白；单独给加粗写深色会被压成暗灰）
+  shadowInherit: `font-weight:bold;box-shadow:inset 0 -0.42em 0 rgba(194,85,58,0.38);`,
+  shadowBody: `color:${T.body};font-weight:bold;box-shadow:inset 0 -0.42em 0 rgba(194,85,58,0.38);`,
   shadowAlpha3: `color:${T.ink};font-weight:bold;box-shadow:inset 0 -0.32em 0 rgba(194,85,58,0.5);`,
 };
 const boldStyle = name => BOLD[name] || BOLD[CONFIG.boldStyle] || BOLD.highlight;
