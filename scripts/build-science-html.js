@@ -36,6 +36,10 @@ const BOLD = {
   highlightImage: `color:${T.ink};font-weight:bold;background-image:linear-gradient(transparent 62%,${T.accentSoft} 62%);background-color:transparent;`,
   underline: `color:${T.ink};font-weight:bold;border-bottom:3px solid ${T.accentSoft};padding-bottom:1px;`,
   shadow: `color:${T.ink};font-weight:bold;box-shadow:inset 0 -0.42em 0 ${T.accentSoft};`,
+  // 半透明砖红：浅色模式下是浅粉荧光笔，深色模式下透出深底变成暗红，微信不改 box-shadow 颜色也能看
+  shadowAlpha: `color:${T.ink};font-weight:bold;box-shadow:inset 0 -0.42em 0 rgba(194,85,58,0.28);`,
+  shadowAlpha2: `color:${T.ink};font-weight:bold;box-shadow:inset 0 -0.42em 0 rgba(194,85,58,0.38);`,
+  shadowAlpha3: `color:${T.ink};font-weight:bold;box-shadow:inset 0 -0.32em 0 rgba(194,85,58,0.5);`,
 };
 const boldStyle = name => BOLD[name] || BOLD[CONFIG.boldStyle] || BOLD.highlight;
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
