@@ -1,0 +1,124 @@
+{
+ "outDir": "outbox/2026-12-16-science",
+ "figures": [
+  {
+   "name": "fig1-tokens",
+   "type": "html",
+   "title": "同一个单词，人和模型看到的不一样",
+   "subtitle": "strawberry 在 GPT-4o 分词器下被切成 3 块",
+   "foot": "切分结果引自 Fu et al., 2024 · 本号作图",
+   "html": "<svg width=\"640\" height=\"400\" style=\"font-family:'Noto Sans CJK SC','PingFang SC',sans-serif\"><text x=\"0\" y=\"30\" font-size=\"20\" fill=\"#8C877F\">你看到的：10 个字母</text><rect x=\"8\" y=\"48\" width=\"58\" height=\"64\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><text x=\"37.0\" y=\"92\" font-size=\"30\" font-weight=\"bold\" fill=\"#1F2328\" text-anchor=\"middle\">s</text><rect x=\"70\" y=\"48\" width=\"58\" height=\"64\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><text x=\"99.0\" y=\"92\" font-size=\"30\" font-weight=\"bold\" fill=\"#1F2328\" text-anchor=\"middle\">t</text><rect x=\"132\" y=\"48\" width=\"58\" height=\"64\" rx=\"8\" fill=\"#F3D5CB\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><text x=\"161.0\" y=\"92\" font-size=\"30\" font-weight=\"bold\" fill=\"#C2553A\" text-anchor=\"middle\">r</text><rect x=\"194\" y=\"48\" width=\"58\" height=\"64\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><text x=\"223.0\" y=\"92\" font-size=\"30\" font-weight=\"bold\" fill=\"#1F2328\" text-anchor=\"middle\">a</text><rect x=\"256\" y=\"48\" width=\"58\" height=\"64\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><text x=\"285.0\" y=\"92\" font-size=\"30\" font-weight=\"bold\" fill=\"#1F2328\" text-anchor=\"middle\">w</text><rect x=\"318\" y=\"48\" width=\"58\" height=\"64\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><text x=\"347.0\" y=\"92\" font-size=\"30\" font-weight=\"bold\" fill=\"#1F2328\" text-anchor=\"middle\">b</text><rect x=\"380\" y=\"48\" width=\"58\" height=\"64\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><text x=\"409.0\" y=\"92\" font-size=\"30\" font-weight=\"bold\" fill=\"#1F2328\" text-anchor=\"middle\">e</text><rect x=\"442\" y=\"48\" width=\"58\" height=\"64\" rx=\"8\" fill=\"#F3D5CB\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><text x=\"471.0\" y=\"92\" font-size=\"30\" font-weight=\"bold\" fill=\"#C2553A\" text-anchor=\"middle\">r</text><rect x=\"504\" y=\"48\" width=\"58\" height=\"64\" rx=\"8\" fill=\"#F3D5CB\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><text x=\"533.0\" y=\"92\" font-size=\"30\" font-weight=\"bold\" fill=\"#C2553A\" text-anchor=\"middle\">r</text><rect x=\"566\" y=\"48\" width=\"58\" height=\"64\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><text x=\"595.0\" y=\"92\" font-size=\"30\" font-weight=\"bold\" fill=\"#1F2328\" text-anchor=\"middle\">y</text><text x=\"320\" y=\"160\" font-size=\"34\" fill=\"#8C877F\" text-anchor=\"middle\">↓</text><text x=\"0\" y=\"205\" font-size=\"20\" fill=\"#8C877F\">模型读到的：3 个词块（GPT-4o 的分词）</text><rect x=\"8\" y=\"222\" width=\"120\" height=\"72\" rx=\"10\" fill=\"#2E4A5C\"/><text x=\"68.0\" y=\"268\" font-size=\"30\" font-weight=\"bold\" fill=\"#FFFFFF\" text-anchor=\"middle\">st</text><rect x=\"132\" y=\"222\" width=\"182\" height=\"72\" rx=\"10\" fill=\"#2E4A5C\"/><text x=\"223.0\" y=\"268\" font-size=\"30\" font-weight=\"bold\" fill=\"#FFFFFF\" text-anchor=\"middle\">raw</text><rect x=\"318\" y=\"222\" width=\"306\" height=\"72\" rx=\"10\" fill=\"#2E4A5C\"/><text x=\"471.0\" y=\"268\" font-size=\"30\" font-weight=\"bold\" fill=\"#FFFFFF\" text-anchor=\"middle\">berry</text><text x=\"0\" y=\"340\" font-size=\"19\" fill=\"#1F2328\">每个词块进模型时只是一个编号，</text><text x=\"0\" y=\"372\" font-size=\"19\" fill=\"#1F2328\">「berry 里有两个 r」得靠训练时<tspan fill=\"#C2553A\" font-weight=\"bold\">间接学会</tspan>，不是直接看见。</text></svg>"
+  },
+  {
+   "name": "fig2-bpe",
+   "type": "html",
+   "title": "数对子、合并最常见的，词块就长出来了",
+   "subtitle": "用 BPE 原论文的四个示例词跑一遍：low×5、lower×2、newest×6、widest×3",
+   "foot": "「·」是词尾标记；符号数按出现次数加权 · 本号按 Sennrich et al. 2016 算法自行运行",
+   "html": "<svg width=\"640\" height=\"600\" style=\"font-family:'Noto Sans CJK SC','PingFang SC',sans-serif\"><text x=\"0\" y=\"24\" font-size=\"19\" font-weight=\"bold\" fill=\"#C2553A\">第 0 步</text><text x=\"78\" y=\"24\" font-size=\"18\" fill=\"#1F2328\">开始：全是单个字母</text><text x=\"640\" y=\"24\" font-size=\"17\" fill=\"#8C877F\" text-anchor=\"end\">共 95 个符号</text><rect x=\"0\" y=\"38\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"13.5\" y=\"65\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">l</text><rect x=\"30\" y=\"38\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"43.5\" y=\"65\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">o</text><rect x=\"60\" y=\"38\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"73.5\" y=\"65\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">w</text><rect x=\"90\" y=\"38\" width=\"18\" height=\"40\" rx=\"6\" fill=\"#E3DDD2\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"99.0\" y=\"65\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">·</text><rect x=\"127\" y=\"38\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"140.5\" y=\"65\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">l</text><rect x=\"157\" y=\"38\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"170.5\" y=\"65\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">o</text><rect x=\"187\" y=\"38\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"200.5\" y=\"65\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">w</text><rect x=\"217\" y=\"38\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"230.5\" y=\"65\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">e</text><rect x=\"247\" y=\"38\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"260.5\" y=\"65\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">r</text><rect x=\"277\" y=\"38\" width=\"18\" height=\"40\" rx=\"6\" fill=\"#E3DDD2\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"286.0\" y=\"65\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">·</text><rect x=\"0\" y=\"86\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"13.5\" y=\"113\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">n</text><rect x=\"30\" y=\"86\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"43.5\" y=\"113\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">e</text><rect x=\"60\" y=\"86\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"73.5\" y=\"113\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">w</text><rect x=\"90\" y=\"86\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"103.5\" y=\"113\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">e</text><rect x=\"120\" y=\"86\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"133.5\" y=\"113\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">s</text><rect x=\"150\" y=\"86\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"163.5\" y=\"113\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">t</text><rect x=\"180\" y=\"86\" width=\"18\" height=\"40\" rx=\"6\" fill=\"#E3DDD2\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"189.0\" y=\"113\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">·</text><rect x=\"217\" y=\"86\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"230.5\" y=\"113\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">w</text><rect x=\"247\" y=\"86\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"260.5\" y=\"113\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">i</text><rect x=\"277\" y=\"86\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"290.5\" y=\"113\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">d</text><rect x=\"307\" y=\"86\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"320.5\" y=\"113\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">e</text><rect x=\"337\" y=\"86\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"350.5\" y=\"113\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">s</text><rect x=\"367\" y=\"86\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"380.5\" y=\"113\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">t</text><rect x=\"397\" y=\"86\" width=\"18\" height=\"40\" rx=\"6\" fill=\"#E3DDD2\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"406.0\" y=\"113\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">·</text><text x=\"0\" y=\"174\" font-size=\"19\" font-weight=\"bold\" fill=\"#C2553A\">第 3 步</text><text x=\"78\" y=\"174\" font-size=\"18\" fill=\"#1F2328\">合并 e+s → es+t → est+·</text><text x=\"640\" y=\"174\" font-size=\"17\" fill=\"#8C877F\" text-anchor=\"end\">共 68 个符号</text><rect x=\"0\" y=\"188\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"13.5\" y=\"215\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">l</text><rect x=\"30\" y=\"188\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"43.5\" y=\"215\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">o</text><rect x=\"60\" y=\"188\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"73.5\" y=\"215\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">w</text><rect x=\"90\" y=\"188\" width=\"18\" height=\"40\" rx=\"6\" fill=\"#E3DDD2\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"99.0\" y=\"215\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">·</text><rect x=\"127\" y=\"188\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"140.5\" y=\"215\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">l</text><rect x=\"157\" y=\"188\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"170.5\" y=\"215\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">o</text><rect x=\"187\" y=\"188\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"200.5\" y=\"215\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">w</text><rect x=\"217\" y=\"188\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"230.5\" y=\"215\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">e</text><rect x=\"247\" y=\"188\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"260.5\" y=\"215\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">r</text><rect x=\"277\" y=\"188\" width=\"18\" height=\"40\" rx=\"6\" fill=\"#E3DDD2\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"286.0\" y=\"215\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">·</text><rect x=\"0\" y=\"236\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"13.5\" y=\"263\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">n</text><rect x=\"30\" y=\"236\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"43.5\" y=\"263\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">e</text><rect x=\"60\" y=\"236\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"73.5\" y=\"263\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">w</text><rect x=\"90\" y=\"236\" width=\"66\" height=\"40\" rx=\"6\" fill=\"#2E4A5C\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"123.0\" y=\"263\" font-size=\"18\" fill=\"#FFFFFF\" text-anchor=\"middle\">est·</text><rect x=\"175\" y=\"236\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"188.5\" y=\"263\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">w</text><rect x=\"205\" y=\"236\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"218.5\" y=\"263\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">i</text><rect x=\"235\" y=\"236\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"248.5\" y=\"263\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">d</text><rect x=\"265\" y=\"236\" width=\"66\" height=\"40\" rx=\"6\" fill=\"#2E4A5C\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"298.0\" y=\"263\" font-size=\"18\" fill=\"#FFFFFF\" text-anchor=\"middle\">est·</text><text x=\"0\" y=\"324\" font-size=\"19\" font-weight=\"bold\" fill=\"#C2553A\">第 5 步</text><text x=\"78\" y=\"324\" font-size=\"18\" fill=\"#1F2328\">合并 l+o → lo+w</text><text x=\"640\" y=\"324\" font-size=\"17\" fill=\"#8C877F\" text-anchor=\"end\">共 54 个符号</text><rect x=\"0\" y=\"338\" width=\"53\" height=\"40\" rx=\"6\" fill=\"#2E4A5C\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"26.5\" y=\"365\" font-size=\"18\" fill=\"#FFFFFF\" text-anchor=\"middle\">low</text><rect x=\"56\" y=\"338\" width=\"18\" height=\"40\" rx=\"6\" fill=\"#E3DDD2\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"65.0\" y=\"365\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">·</text><rect x=\"93\" y=\"338\" width=\"53\" height=\"40\" rx=\"6\" fill=\"#2E4A5C\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"119.5\" y=\"365\" font-size=\"18\" fill=\"#FFFFFF\" text-anchor=\"middle\">low</text><rect x=\"149\" y=\"338\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"162.5\" y=\"365\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">e</text><rect x=\"179\" y=\"338\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"192.5\" y=\"365\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">r</text><rect x=\"209\" y=\"338\" width=\"18\" height=\"40\" rx=\"6\" fill=\"#E3DDD2\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"218.0\" y=\"365\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">·</text><rect x=\"0\" y=\"386\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"13.5\" y=\"413\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">n</text><rect x=\"30\" y=\"386\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"43.5\" y=\"413\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">e</text><rect x=\"60\" y=\"386\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"73.5\" y=\"413\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">w</text><rect x=\"90\" y=\"386\" width=\"66\" height=\"40\" rx=\"6\" fill=\"#2E4A5C\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"123.0\" y=\"413\" font-size=\"18\" fill=\"#FFFFFF\" text-anchor=\"middle\">est·</text><rect x=\"175\" y=\"386\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"188.5\" y=\"413\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">w</text><rect x=\"205\" y=\"386\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"218.5\" y=\"413\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">i</text><rect x=\"235\" y=\"386\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"248.5\" y=\"413\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">d</text><rect x=\"265\" y=\"386\" width=\"66\" height=\"40\" rx=\"6\" fill=\"#2E4A5C\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"298.0\" y=\"413\" font-size=\"18\" fill=\"#FFFFFF\" text-anchor=\"middle\">est·</text><text x=\"0\" y=\"474\" font-size=\"19\" font-weight=\"bold\" fill=\"#C2553A\">第 8 步</text><text x=\"78\" y=\"474\" font-size=\"18\" fill=\"#1F2328\">合并 n+e → ne+w → new+est·</text><text x=\"640\" y=\"474\" font-size=\"17\" fill=\"#8C877F\" text-anchor=\"end\">共 36 个符号</text><rect x=\"0\" y=\"488\" width=\"53\" height=\"40\" rx=\"6\" fill=\"#2E4A5C\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"26.5\" y=\"515\" font-size=\"18\" fill=\"#FFFFFF\" text-anchor=\"middle\">low</text><rect x=\"56\" y=\"488\" width=\"18\" height=\"40\" rx=\"6\" fill=\"#E3DDD2\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"65.0\" y=\"515\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">·</text><rect x=\"93\" y=\"488\" width=\"53\" height=\"40\" rx=\"6\" fill=\"#2E4A5C\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"119.5\" y=\"515\" font-size=\"18\" fill=\"#FFFFFF\" text-anchor=\"middle\">low</text><rect x=\"149\" y=\"488\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"162.5\" y=\"515\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">e</text><rect x=\"179\" y=\"488\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"192.5\" y=\"515\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">r</text><rect x=\"209\" y=\"488\" width=\"18\" height=\"40\" rx=\"6\" fill=\"#E3DDD2\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"218.0\" y=\"515\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">·</text><rect x=\"0\" y=\"536\" width=\"105\" height=\"40\" rx=\"6\" fill=\"#2E4A5C\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"52.5\" y=\"563\" font-size=\"18\" fill=\"#FFFFFF\" text-anchor=\"middle\">newest·</text><rect x=\"124\" y=\"536\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"137.5\" y=\"563\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">w</text><rect x=\"154\" y=\"536\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"167.5\" y=\"563\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">i</text><rect x=\"184\" y=\"536\" width=\"27\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"197.5\" y=\"563\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">d</text><rect x=\"214\" y=\"536\" width=\"66\" height=\"40\" rx=\"6\" fill=\"#2E4A5C\" stroke=\"#E3DDD2\" stroke-width=\"1.5\"/><text x=\"247.0\" y=\"563\" font-size=\"18\" fill=\"#FFFFFF\" text-anchor=\"middle\">est·</text></svg>"
+  },
+  {
+   "name": "fig3-format",
+   "type": "bars",
+   "title": "把字母拆开写，模型数得准多了",
+   "subtitle": "GPT-4o mini 数 10–20 个字母长的串里有几个 a，准确率（%）",
+   "foot": "每格 1000 道题平均 · 数据 Zhang, Cao & You, 2024 · 本号作图",
+   "data": {
+    "series": [
+     "直接回答",
+     "一步步数"
+    ],
+    "groups": [
+     {
+      "label": "连着写",
+      "values": [
+       30.1,
+       45.7
+      ]
+     },
+     {
+      "label": "空格隔开",
+      "values": [
+       46.2,
+       58.4
+      ]
+     },
+     {
+      "label": "逗号隔开",
+      "values": [
+       56.0,
+       55.4
+      ]
+     },
+     {
+      "label": "引号加逗号",
+      "values": [
+       50.7,
+       96.8
+      ]
+     }
+    ],
+    "max": 100
+   }
+  },
+  {
+   "name": "fig4-premium",
+   "type": "bars",
+   "title": "同一句话，中文要多花近一倍词块",
+   "subtitle": "同一批句子翻译成不同语言后的词块数，以英语 = 1 计",
+   "foot": "FLORES-200 的 2000 句平行语料；掸语分别为 18.76 和 15.05，未画出 · 数据 Petrov et al., 2023 · 本号作图",
+   "data": {
+    "series": [
+     "GPT-2 分词器",
+     "GPT-4 分词器"
+    ],
+    "groups": [
+     {
+      "label": "英语",
+      "values": [
+       1.0,
+       1.0
+      ]
+     },
+     {
+      "label": "意大利语",
+      "values": [
+       2.01,
+       1.64
+      ]
+     },
+     {
+      "label": "日语",
+      "values": [
+       3.0,
+       2.3
+      ]
+     },
+     {
+      "label": "简体中文",
+      "values": [
+       3.21,
+       1.91
+      ]
+     }
+    ],
+    "max": 3.6
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "AI · 大模型原理 · No.002",
+  "title": [
+   "AI 不识字",
+   "只认词块"
+  ],
+  "subtitle": [
+   "数不清 strawberry 里的 r",
+   "怪「分词」只说对了一半"
+  ],
+  "motif": {
+   "type": "html",
+   "html": "<svg viewBox=\"0 0 380 290\" width=\"100%\" height=\"100%\" preserveAspectRatio=\"xMidYMid meet\"><rect x=\"10\" y=\"40\" width=\"32\" height=\"56\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><rect x=\"46\" y=\"40\" width=\"32\" height=\"56\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><rect x=\"82\" y=\"40\" width=\"32\" height=\"56\" rx=\"6\" fill=\"#F3D5CB\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><rect x=\"118\" y=\"40\" width=\"32\" height=\"56\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><rect x=\"154\" y=\"40\" width=\"32\" height=\"56\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><rect x=\"190\" y=\"40\" width=\"32\" height=\"56\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><rect x=\"226\" y=\"40\" width=\"32\" height=\"56\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><rect x=\"262\" y=\"40\" width=\"32\" height=\"56\" rx=\"6\" fill=\"#F3D5CB\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><rect x=\"298\" y=\"40\" width=\"32\" height=\"56\" rx=\"6\" fill=\"#F3D5CB\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><rect x=\"334\" y=\"40\" width=\"32\" height=\"56\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><path d=\"M190 112 L190 160\" stroke=\"#8C877F\" stroke-width=\"3\"/><path d=\"M180 150 L190 164 L200 150\" fill=\"none\" stroke=\"#8C877F\" stroke-width=\"3\"/><rect x=\"10\" y=\"180\" width=\"68\" height=\"64\" rx=\"10\" fill=\"#2E4A5C\"/><rect x=\"82\" y=\"180\" width=\"104\" height=\"64\" rx=\"10\" fill=\"#2E4A5C\"/><rect x=\"190\" y=\"180\" width=\"176\" height=\"64\" rx=\"10\" fill=\"#2E4A5C\"/></svg>"
+  }
+ }
+}
