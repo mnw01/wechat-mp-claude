@@ -1,47 +1,42 @@
 {
   "ok": true,
-  "runAt": "2026-12-15T00:40:45.207Z",
-  "localDate": "2026-12-15",
+  "runAt": "2026-12-15T23:30:58.350Z",
+  "localDate": "2026-12-16",
   "dryRun": false,
   "results": [
     {
-      "id": "2026-12-15-card-x",
+      "id": "2026-12-16-card-x",
       "type": "card",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "repo": "",
       "attempts": 1,
       "host": "PHQC",
       "status": "pushed",
-      "title": "不露脸也能拍好穿搭：4 张示范看领口和腰线怎么收",
-      "digest": "缎面长裙、车内俯拍、白衬衫、豹纹半裙，4 张不露脸穿搭示范，看领口开到哪、腰在哪收、手搭在哪。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yy4eO-NTqnNFxe151hoMQ1-RW7cPDwj61YRMuTR8UfAAT",
+      "title": "一件贴身上衣配黑色下装：4 张自拍看上半身怎么选、镜头怎么摆",
+      "digest": "酒红圆领、白色修身、灰色短款、藏青短袖，都配黑色下装，看领口、衣长和拍摄角度怎么拉开差距。",
+      "media_id": "jqOYw9yOal6xfUxrJP0yy14vLwjUZ_rlyVm9uW8sp3KpYEMuQ8L2T4WRWYr3FvU0",
       "imageCount": 4,
       "verifyOk": true,
       "verifyIssues": [],
-      "finishedAt": "2026-12-15T00:40:27.294Z",
-      "localDate": "2026-12-15"
+      "finishedAt": "2026-12-15T23:30:37.187Z",
+      "localDate": "2026-12-16"
     },
     {
-      "id": "2026-12-15-daily",
-      "type": "daily",
-      "date": "2026-12-15",
-      "repo": "AlexsJones/llmfit",
+      "id": "2026-12-16-science",
+      "type": "science",
+      "date": "2026-12-16",
+      "repo": "",
       "attempts": 1,
       "host": "PHQC",
       "status": "pushed",
-      "title": "想在自己电脑上跑开源大模型，下了二十多 G 才发现跑不动？llmfit 先按你的显存挑型号",
-      "digest": "想跑本地大模型却不知道该下哪个尺寸？llmfit 按你的内存和显存列出能跑的模型，讲清谁该试、怎么试、坑在哪。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yy6e_dKQ1S13BFqQZnZrl7U93rE8tpw8R6C9_PY6LWGPp",
+      "title": "AI 数不清 strawberry 里有几个 r？怪「分词」只说对了一半",
+      "digest": "AI 读的不是字母而是词块。拆开分词原理 BPE，看数字母为何出错、怎么问才准，以及中文为何更费 token。",
+      "media_id": "jqOYw9yOal6xfUxrJP0yy4pb9nryU2BN-2NY1ANb3nfFGPr129SMpK3JsROm_BS_",
+      "imageCount": 4,
       "verifyOk": true,
-      "verifyIssues": [
-        {
-          "name": "link_count",
-          "note": "提交 2 链接 / 拉回 0 链接",
-          "known": true
-        }
-      ],
-      "finishedAt": "2026-12-15T00:40:45.202Z",
-      "localDate": "2026-12-15"
+      "verifyIssues": [],
+      "finishedAt": "2026-12-15T23:30:58.347Z",
+      "localDate": "2026-12-16"
     }
   ]
 }
