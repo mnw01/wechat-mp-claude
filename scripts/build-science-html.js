@@ -5,7 +5,7 @@
  *
  * Markdown 约定：
  *   <!-- category: 心理学 | no: 001 | minutes: 8 -->  可选元信息（column 不写就用 config/science.json）
- *   # 标题
+ *   # 标题                 → 只做公众号标题，正文不重复显示
  *   开头段落（第一个 ## 之前）= 导语
  *   ## 30 秒读懂          → 要点卡片（里面用 - 列表）
  *   ## 一、小标题          → 大号序号 01 + 小标题
@@ -32,7 +32,7 @@ const T = {
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 function inline(s) {
   return esc(s)
-    .replace(/\*\*([^*]+)\*\*/g, `<strong style="color:${T.ink};font-weight:bold;background:linear-gradient(transparent 62%,${T.accentSoft} 62%);">$1</strong>`)
+    .replace(/\*\*([^*]+)\*\*/g, `<strong style="color:${T.accent};font-weight:bold;">$1</strong>`)
     .replace(/\*([^*]+)\*/g, '<em>$1</em>');
 }
 const P = (txt, extra = '') => `<p style="margin:0 0 20px;font-size:15.5px;line-height:1.95;letter-spacing:0.5px;color:${T.body};text-align:justify;${extra}">${txt}</p>`;
@@ -74,8 +74,8 @@ function render(md, opts = {}) {
   const out = [];
   // 头部
   out.push(`<section style="margin:8px 0 28px;">`);
-  out.push(`<p style="margin:0 0 14px;font-size:12px;letter-spacing:3px;color:${T.accent};font-weight:bold;">${esc(column)}${meta.category ? ` <span style="color:${T.line};">|</span> <span style="color:${T.mute};font-weight:normal;">${esc(meta.category)}</span>` : ''}</p>`);
-  out.push(`<p style="margin:0 0 16px;font-size:24px;line-height:1.45;font-weight:bold;color:${T.ink};letter-spacing:0.5px;">${inline(title)}</p>`);
+  out.push(`<p style="margin:0 0 12px;font-size:12px;letter-spacing:3px;color:${T.accent};font-weight:bold;">${esc(column)}${meta.category ? ` <span style="color:${T.line};">|</span> <span style="color:${T.mute};font-weight:normal;">${esc(meta.category)}</span>` : ''}</p>`);
+  // 不在正文里重复标题：公众号文章页顶部已经显示标题
   const sub = [meta.no ? `No.${esc(meta.no)}` : '', meta.minutes ? `阅读约 ${esc(meta.minutes)} 分钟` : ''].filter(Boolean).join('　·　');
   out.push(`<section style="width:36px;height:3px;background:${T.accent};margin:0 0 ${sub ? 10 : 0}px;"></section>`);
   if (sub) out.push(`<p style="margin:0;font-size:12px;color:${T.mute};letter-spacing:1px;">${sub}</p>`);
