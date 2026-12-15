@@ -9,8 +9,8 @@
 | 时间 | 在哪 | 做什么 |
 |---|---|---|
 | 每天 05:17 北京（定时触发不可靠，新仓库常漏跑） | GitHub Actions `fetch-trending` | 抓 Trending → 提交 `data/candidates-YYYY-MM-DD.json`；失败则提交 `data/fetch-failed-YYYY-MM-DD.txt` |
-| 每天 06:37 | 云端「公众号日更·写稿」 | 读候选 → 按 wechat-daily 写稿 → 提交到 `outbox/` |
-| 每周日 06:13 | 云端「公众号周刊·写稿」 | 按 wechat-weekly 搜集+写稿 → 提交到 `outbox/` |
+| 每天 06:37 | 云端「科普·拆开世界的螺丝刀」 | 按 wechat-science 选题、写稿、画图和封面 → 提交到 `outbox/` |
+| ~~每天 06:37 / 周日 06:13~~ | ~~日更 / 周刊写稿~~ | 2026-12-15 起停用（定时任务已关，流程文件保留） |
 | 每天 06:52 | 云端「公众号图文卡片·写稿」 | 从 X 点赞图池挑图写卡片（见下文「图文卡片：X 点赞图」）；池里合格图不足 3 张就不写 |
 | 每天 07:40 UTC+7（= 北京 08:40） | 本机计划任务 `wechat-daily` | `scripts\run-push.cmd`：git pull → `push-outbox.js` 推草稿 → `fetch-x-likes.js` 用本机浏览器抓 X 点赞新图进 `inbox/x-likes/<日期>/`（失败写 `data/x-likes-failed-<日期>.txt`）→ 提交并 git push |
 | 每天 08:07 UTC+7（= 北京 09:07） | 云端「公众号·推送结果核对」 | git pull，读当天 result，汇报推没推、推的什么 |
@@ -28,7 +28,7 @@
 1. `<id>.md`：完整 Markdown 稿件
 2. `<id>.job.json`：推送参数
 
-`id` 规则（日期 = 北京时间当天）：`YYYY-MM-DD-daily`、`YYYY-MM-DD-weekly`、`YYYY-MM-DD-card-<批次名>`。
+`id` 规则（日期 = 北京时间当天）：`YYYY-MM-DD-science`、`YYYY-MM-DD-daily`、`YYYY-MM-DD-weekly`、`YYYY-MM-DD-card-<批次名>`。
 
 ```json
 {
@@ -46,6 +46,7 @@
 }
 ```
 
+- science：见 `.claude/skills/wechat-science/SKILL.md`「交付」。图片和封面放 `outbox/<id>/`（`assetsDir`），正文占位符 `![图注](science:文件名.png)`；本机推送时上传成永久素材、替换 URL，`cover` 做封面，用 science 模板排版
 - daily：`target` = `github-trending-YYYY-MM-DD.md`，`repo` 必填
 - weekly：`target` = `weekly-YYYY-MM-DD.md`，`cover` 可填 og:image 的 jpg/png URL
 - card（X 点赞图）：见下文「图文卡片：X 点赞图」

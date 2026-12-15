@@ -16,7 +16,7 @@
  *   node scripts/push-outbox.js --id=2026-12-08-daily  只处理指定 job
  *
  * job.json 字段：
- *   id, type(daily|weekly|card), markdown(outbox 内的文件名), target(articles/ 下的目标文件名),
+ *   id, type(daily|weekly|card|science), markdown(outbox 内的文件名), target(articles/ 下的目标文件名),
  *   digest, repo, cover, author, photosDir(card 用), photosBase(card 用：repo=相对仓库根，默认相对 PHOTO_ROOT)
  *
  * 只推草稿，绝不群发。成败一律看子脚本输出的 JSON，不看退出码
@@ -110,6 +110,24 @@ function resolveCardMarkdown(md, job) {
   return { md: resolved, thumbMediaId: first.mediaId, imageCount: i };
 }
 
+// 科普栏目：![](science:文件名.png) 指向 outbox/<id>/ 里云端画好的图，上传后替换成微信图片 URL；
+// 封面 = 同目录 cover.png（job.cover 可另指定，相对仓库根）
+function resolveScienceMarkdown(md, job) {
+  const dir = path.resolve(PROJECT_ROOT, job.assetsDir || path.join('outbox', job.id));
+  const names = [...new Set([...md.matchAll(/!\[[^\]]*\]\(science:([^)]+)\)/g)].map(m => m[1].trim()))];
+  const cover = path.resolve(PROJECT_ROOT, job.cover || path.join(path.relative(PROJECT_ROOT, dir), 'cover.png'));
+  const files = names.map(n => path.join(dir, n));
+  const missing = [...files, cover].filter(f => !fs.existsSync(f));
+  if (missing.length) throw new Error(`科普稿图片不存在: ${missing.map(f => path.relative(PROJECT_ROOT, f)).join(', ')}`);
+  const up = runNode('upload-image.js', [...files, cover].map(f => `--image=${f}`));
+  if (!up.json || !up.json.ok) {
+    throw new Error(`图片上传失败: ${(up.json && up.json.error) || up.stderr.slice(-500) || up.spawnError || '无输出'}`);
+  }
+  const bySource = new Map(up.json.images.map(img => [path.resolve(img.source), img]));
+  const resolved = md.replace(/!\[([^\]]*)\]\(science:([^)]+)\)/g, (_, alt, name) => `![${alt}](${bySource.get(path.join(dir, name.trim())).url})`);
+  return { md: resolved, thumbMediaId: bySource.get(cover).mediaId, imageCount: names.length };
+}
+
 function processJob(jobFile) {
   const job = readJson(jobFile, null);
   if (!job || !job.id || !job.type || !job.markdown) {
@@ -143,6 +161,16 @@ function processJob(jobFile) {
         pushArgs.push(`--thumb-media-id=${card.thumbMediaId}`);
       }
       pushArgs.push('--template=card');
+    } else if (job.type === 'science') {
+      if (DRY_RUN) {
+        md = md.replace(/\(science:[^)]+\)/g, '(https://mmbiz.qpic.cn/placeholder.png)');
+      } else {
+        const sci = resolveScienceMarkdown(md, job);
+        md = sci.md;
+        imageCount = sci.imageCount;
+        pushArgs.push(`--thumb-media-id=${sci.thumbMediaId}`);
+      }
+      pushArgs.push('--template=science');
     } else if (job.cover) {
       pushArgs.push(`--cover=${job.cover}`);
     }

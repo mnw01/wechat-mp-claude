@@ -1,0 +1,27 @@
+{
+  "column": "拆开世界的螺丝刀",
+  "tagline": "每天拧开一个原理",
+  "author": "",
+  "weekdays": {
+    "1": "AI / 科技",
+    "2": "心理学",
+    "3": "AI / 科技",
+    "4": "经济 / 博弈",
+    "5": "AI / 科技",
+    "6": "数学统计（单周）/ AI 科技（双周）",
+    "0": "物理 / 生物 / 社会 轮换"
+  },
+  "aiSubTracks": ["大模型原理", "计算机基础", "日常科技"],
+  "palette": {
+    "ink": "#1F2328",
+    "body": "#3B3B3B",
+    "mute": "#8C877F",
+    "accent": "#C2553A",
+    "accentSoft": "#F3D5CB",
+    "numeral": "#E6B8A9",
+    "secondary": "#2E4A5C",
+    "paper": "#F7F4EE",
+    "grid": "#E3DDD2",
+    "line": "#E8E3DA"
+  }
+}

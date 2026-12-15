@@ -7,7 +7,7 @@
  * 用法：
  *   node scripts/push-draft.js --markdown=articles/xxx.md \
  *     [--title="标题"] [--digest="摘要"] [--cover=path_or_url] \
- *     [--template=weekly|card] [--thumb-media-id=已上传素材ID] \
+ *     [--template=weekly|card|science] [--thumb-media-id=已上传素材ID] \
  *     [--repo=owner/repo] [--author=""] [--force] [--dry-run]
  *
  * 行为：
@@ -29,6 +29,7 @@ const wechat = require('../lib/wechat');
 const { notifyFailure } = require('../lib/notify');
 const { mdToHtml } = require('./build-weekly-html');
 const { mdToHtml: cardMdToHtml } = require('./build-card-html');
+const { render: scienceRender } = require('./build-science-html');
 
 const PUBLISHED_FILE = path.join(DATA_DIR, 'published.json');
 const DEFAULT_COVER = path.join(PROJECT_ROOT, 'assets', 'default-cover.jpg');
@@ -70,7 +71,7 @@ async function main() {
   }
 
   const template = arg('template', 'weekly');
-  if (!['weekly', 'card'].includes(template)) throw new Error(`未知模板: ${template}（支持 weekly / card）`);
+  if (!['weekly', 'card', 'science'].includes(template)) throw new Error(`未知模板: ${template}（支持 weekly / card / science）`);
 
   const md = fs.readFileSync(markdownPath, 'utf8');
   // 图文卡片天然短（每图 80-150 字），下限放宽；长文链路维持 500
@@ -89,7 +90,11 @@ async function main() {
   const thumbMediaId = arg('thumb-media-id', '');
   const dryRun = flag('dry-run');
 
-  const renderHtml = coverUrl => (template === 'card' ? cardMdToHtml(md) : mdToHtml(md, coverUrl));
+  const renderHtml = coverUrl => {
+    if (template === 'card') return cardMdToHtml(md);
+    if (template === 'science') return scienceRender(md).html; // 科普栏目：封面只做缩略图，正文不插首图
+    return mdToHtml(md, coverUrl);
+  };
 
   if (dryRun) {
     const html = renderHtml('https://mmbiz.qpic.cn/placeholder-cover.jpg');

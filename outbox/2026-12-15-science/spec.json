@@ -1,0 +1,13 @@
+{
+  "outDir": "outbox/2026-12-15-science",
+  "figures": [
+    {"name":"fig1-original","type":"bars","title":"1999 年原实验：考得最差的那 25% 人","subtitle":"实际成绩排名 vs. 他们自己估的排名（百分位，越高越好）","foot":"幽默感一项为自评能力排名，另两项为自评成绩排名 · 数据 Kruger & Dunning, 1999",
+     "data":{"series":["实际排名","自己估的"],"groups":[{"label":"幽默感测试","values":[12,58]},{"label":"逻辑推理测试","values":[12,62]},{"label":"语法测试","values":[10,61]}],"max":100}},
+    {"name":"fig2-random","type":"lines","title":"不用真人，用随机数也能“复现”","subtitle":"1000 个虚拟人：自评分数随机生成，和真实水平毫无关系","foot":"真实排名 0–100 均匀随机；自评 = 平均 60、标准差 20 的随机数，两者互不相关 · 本号模拟",
+     "data":{"labels":["最差 25%","第二组","第三组","最好 25%"],"series":[{"name":"真实排名","values":[13.3,36.9,62.0,87.2]},{"name":"自己估的","values":[60.1,60.5,58.5,58.8]}],"max":100}},
+    {"name":"fig3-training","type":"bars","title":"训练之后，自评降下来了","subtitle":"逻辑测试最差那组人，做了一段逻辑训练前后，自估的考试排名","foot":"这组人实际排名约第 13 百分位；未训练组原文报告前后均为第 55 · 数据 Kruger & Dunning, 1999",
+     "data":{"series":["训练前","训练后"],"groups":[{"label":"做了逻辑训练（19 人）","values":[51,32]},{"label":"没训练（18 人）","values":[55,55]}],"max":100}}
+  ],
+  "cover": {"kicker":"心理学 · No.001","title":["越无知","越自信？"],"subtitle":["被转烂的「达克效应」","可能有一半是统计错觉"],
+    "motif":{"type":"lines","data":{"series":[{"name":"真实","values":[13,37,62,87]},{"name":"自评","values":[60,61,59,59]}],"min":0,"max":100}}}
+}
