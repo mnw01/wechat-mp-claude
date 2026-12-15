@@ -5,7 +5,7 @@
  *
  * Markdown 约定：
  *   <!-- category: 心理学 | no: 001 | minutes: 8 -->  可选元信息（column 不写就用 config/science.json）
- *   # 标题
+ *   # 标题                 → 只做公众号标题，正文不重复显示
  *   开头段落（第一个 ## 之前）= 导语
  *   ## 30 秒读懂          → 要点卡片（里面用 - 列表）
  *   ## 一、小标题          → 大号序号 01 + 小标题
@@ -29,10 +29,27 @@ const T = {
   font: "-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif",
   serif: "Georgia,'Times New Roman','Songti SC','STSong',serif",
 };
+// 加粗样式：config/science.json 的 boldStyle 选一种
+const BOLD = {
+  color: `color:${T.accent};font-weight:bold;`,
+  highlight: `color:${T.ink};font-weight:bold;background:linear-gradient(transparent 62%,${T.accentSoft} 62%);`,
+  highlightImage: `color:${T.ink};font-weight:bold;background-image:linear-gradient(transparent 62%,${T.accentSoft} 62%);background-color:transparent;`,
+  underline: `color:${T.ink};font-weight:bold;border-bottom:3px solid ${T.accentSoft};padding-bottom:1px;`,
+  shadow: `color:${T.ink};font-weight:bold;box-shadow:inset 0 -0.42em 0 ${T.accentSoft};`,
+  // 半透明砖红：浅色模式下是浅粉荧光笔，深色模式下透出深底变成暗红，微信不改 box-shadow 颜色也能看
+  shadowAlpha: `color:${T.ink};font-weight:bold;box-shadow:inset 0 -0.42em 0 rgba(194,85,58,0.28);`,
+  shadowAlpha2: `color:${T.ink};font-weight:bold;box-shadow:inset 0 -0.42em 0 rgba(194,85,58,0.38);`,
+  // 不写字色，跟随正文（深色模式下微信会把正文一起反白；单独给加粗写深色会被压成暗灰）
+  shadowInherit: `font-weight:bold;box-shadow:inset 0 -0.42em 0 rgba(194,85,58,0.38);`,
+  shadowBody: `color:${T.body};font-weight:bold;box-shadow:inset 0 -0.42em 0 rgba(194,85,58,0.38);`,
+  shadowAlpha3: `color:${T.ink};font-weight:bold;box-shadow:inset 0 -0.32em 0 rgba(194,85,58,0.5);`,
+};
+const boldStyle = name => BOLD[name] || BOLD[CONFIG.boldStyle] || BOLD.highlight;
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 function inline(s) {
   return esc(s)
-    .replace(/\*\*([^*]+)\*\*/g, `<strong style="color:${T.ink};font-weight:bold;background:linear-gradient(transparent 62%,${T.accentSoft} 62%);">$1</strong>`)
+    .replace(/\{\{bold:(\w+)\}\}(.+?)\{\{\/bold\}\}/g, (_, n, t) => `<strong style="${boldStyle(n)}">${t}</strong>`)
+    .replace(/\*\*([^*]+)\*\*/g, `<strong style="${boldStyle()}">$1</strong>`)
     .replace(/\*([^*]+)\*/g, '<em>$1</em>');
 }
 const P = (txt, extra = '') => `<p style="margin:0 0 20px;font-size:15.5px;line-height:1.95;letter-spacing:0.5px;color:${T.body};text-align:justify;${extra}">${txt}</p>`;
@@ -72,13 +89,15 @@ function render(md, opts = {}) {
   const column = meta.column || CONFIG.column || '科普';
   const tagline = CONFIG.tagline || '';
   const out = [];
-  // 头部
-  out.push(`<section style="margin:8px 0 28px;">`);
-  out.push(`<p style="margin:0 0 14px;font-size:12px;letter-spacing:3px;color:${T.accent};font-weight:bold;">${esc(column)}${meta.category ? ` <span style="color:${T.line};">|</span> <span style="color:${T.mute};font-weight:normal;">${esc(meta.category)}</span>` : ''}</p>`);
-  out.push(`<p style="margin:0 0 16px;font-size:24px;line-height:1.45;font-weight:bold;color:${T.ink};letter-spacing:0.5px;">${inline(title)}</p>`);
-  const sub = [meta.no ? `No.${esc(meta.no)}` : '', meta.minutes ? `阅读约 ${esc(meta.minutes)} 分钟` : ''].filter(Boolean).join('　·　');
-  out.push(`<section style="width:36px;height:3px;background:${T.accent};margin:0 0 ${sub ? 10 : 0}px;"></section>`);
-  if (sub) out.push(`<p style="margin:0;font-size:12px;color:${T.mute};letter-spacing:1px;">${sub}</p>`);
+  // 头部：一行「No.001｜心理学　·　阅读约 8 分钟」+ 短色条（栏目名和标题都不在正文重复）
+  const head = [
+    meta.no ? `<span style="color:${T.accent};font-weight:bold;letter-spacing:1px;">No.${esc(meta.no)}</span>` : '',
+    meta.category ? `${meta.no ? `<span style="color:${T.line};">｜</span>` : ''}${esc(meta.category)}` : '',
+    meta.minutes ? `　·　阅读约 ${esc(meta.minutes)} 分钟` : '',
+  ].join('');
+  out.push(`<section style="margin:8px 0 30px;">`);
+  if (head) out.push(`<p style="margin:0 0 12px;font-size:13px;color:${T.mute};letter-spacing:1px;">${head}</p>`);
+  out.push(`<section style="width:36px;height:3px;background-color:${T.accent};"></section>`);
   out.push(`</section>`);
 
   let section = 'lead', figNo = 0, sectionNo = 0, refNo = 0, li = [];

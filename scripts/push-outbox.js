@@ -14,6 +14,7 @@
  *   node scripts/push-outbox.js            处理所有还没成功的 job
  *   node scripts/push-outbox.js --dry-run  只渲染不推送（不写 result）
  *   node scripts/push-outbox.js --id=2026-12-08-daily  只处理指定 job
+ *   node scripts/push-outbox.js --id=... --force       已推过也重推（改版后用）
  *
  * job.json 字段：
  *   id, type(daily|weekly|card|science), markdown(outbox 内的文件名), target(articles/ 下的目标文件名),
@@ -42,6 +43,8 @@ function arg(name, fallback) {
   return hit ? hit.slice(name.length + 3) : fallback;
 }
 const DRY_RUN = process.argv.includes('--dry-run');
+// --force：忽略已有 result 和同标题草稿，重新推一份（改版后重推用，需配合 --id）
+const FORCE = process.argv.includes('--force');
 
 function log(line) {
   const text = `[${new Date().toISOString()}] ${line}`;
@@ -111,11 +114,11 @@ function resolveCardMarkdown(md, job) {
 }
 
 // 科普栏目：![](science:文件名.png) 指向 outbox/<id>/ 里云端画好的图，上传后替换成微信图片 URL；
-// 封面 = 同目录 cover.png（job.cover 可另指定，相对仓库根）
+// 封面 = 同目录 cover-square.png（1:1 小图，用户 2026-12-15 定；job.cover 可另指定，相对仓库根）
 function resolveScienceMarkdown(md, job) {
   const dir = path.resolve(PROJECT_ROOT, job.assetsDir || path.join('outbox', job.id));
   const names = [...new Set([...md.matchAll(/!\[[^\]]*\]\(science:([^)]+)\)/g)].map(m => m[1].trim()))];
-  const cover = path.resolve(PROJECT_ROOT, job.cover || path.join(path.relative(PROJECT_ROOT, dir), 'cover.png'));
+  const cover = path.resolve(PROJECT_ROOT, job.cover || path.join(path.relative(PROJECT_ROOT, dir), 'cover-square.png'));
   const files = names.map(n => path.join(dir, n));
   const missing = [...files, cover].filter(f => !fs.existsSync(f));
   if (missing.length) throw new Error(`科普稿图片不存在: ${missing.map(f => path.relative(PROJECT_ROOT, f)).join(', ')}`);
@@ -135,7 +138,7 @@ function processJob(jobFile) {
   }
   const resultFile = path.join(OUTBOX, `${job.id}.result.json`);
   const prev = readJson(resultFile, null);
-  if (prev && DONE_STATUSES.has(prev.status)) return null; // 已处理过
+  if (!FORCE && prev && DONE_STATUSES.has(prev.status)) return null; // 已处理过
   const attempts = (prev && prev.attempts) || 0;
   if (attempts >= MAX_ATTEMPTS) return null; // 连续失败到上限，等人处理（删掉 result 文件即可重试）
 
@@ -184,6 +187,7 @@ function processJob(jobFile) {
     if (job.repo) pushArgs.push(`--repo=${job.repo}`);
     if (job.author) pushArgs.push(`--author=${job.author}`);
     if (DRY_RUN) pushArgs.push('--dry-run');
+    if (FORCE) pushArgs.push('--force');
 
     log(`推送 ${job.id}（${target}）...`);
     const r = runNode('push-draft.js', [`--markdown=${path.relative(PROJECT_ROOT, articlePath)}`, ...pushArgs]);

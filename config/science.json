@@ -2,6 +2,7 @@
   "column": "拆开世界的螺丝刀",
   "tagline": "每天拧开一个原理",
   "author": "",
+  "boldStyle": "shadowAlpha2",
   "weekdays": {
     "1": "AI / 科技",
     "2": "心理学",
