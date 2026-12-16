@@ -1,0 +1,163 @@
+{
+ "outDir": "outbox/2026-12-17-science",
+ "figures": [
+  {
+   "name": "fig1-alaska",
+   "type": "bars",
+   "title": "赢家的出价，常常比第二名高出一大截",
+   "subtitle": "1969 年阿拉斯加北坡油田租约拍卖，各地块出价合计（亿美元）",
+   "foot": "数据 Capen, Clapp & Campbell 1971，转引自 Thaler 1988 · 本号作图",
+   "data": {
+    "series": [
+     "合计"
+    ],
+    "groups": [
+     {
+      "label": "所有中标价",
+      "values": [
+       9
+      ]
+     },
+     {
+      "label": "所有第二高出价",
+      "values": [
+       3.7
+      ]
+     }
+    ],
+    "max": 12
+   }
+  },
+  {
+   "name": "fig2-jar",
+   "type": "bars",
+   "title": "罐子值 8 美元，赢家平均付了 10 美元",
+   "subtitle": "波士顿大学 MBA 课堂上拍卖一罐硬币，48 场的平均数（美元）",
+   "foot": "数据 Bazerman & Samuelson 1983，转引自 Thaler 1988 · 本号作图",
+   "data": {
+    "series": [
+     "金额"
+    ],
+    "groups": [
+     {
+      "label": "罐子真实价值",
+      "values": [
+       8
+      ]
+     },
+     {
+      "label": "大家的平均估值",
+      "values": [
+       5.13
+      ]
+     },
+     {
+      "label": "平均中标价",
+      "values": [
+       10.01
+      ]
+     }
+    ],
+    "max": 12
+   }
+  },
+  {
+   "name": "fig3-sim",
+   "type": "lines",
+   "title": "人越多，赢家多付得越多",
+   "subtitle": "模拟：东西真值 100，每人估值都没偏差，只是各有误差，人人按估值出价",
+   "foot": "估值 = 100 + 正态误差（标准差 15），每档 2 万场，随机种子 20261217 · 本号模拟",
+   "data": {
+    "series": [
+     {
+      "name": "赢家的出价",
+      "values": [
+       99.8,
+       108.4,
+       112.7,
+       117.4,
+       121.4,
+       124.5,
+       128
+      ]
+     },
+     {
+      "name": "所有人估值的平均",
+      "values": [
+       99.8,
+       100,
+       100,
+       99.9,
+       100,
+       100,
+       100
+      ]
+     }
+    ],
+    "labels": [
+     "1人",
+     "2人",
+     "3人",
+     "5人",
+     "8人",
+     "12人",
+     "20人"
+    ],
+    "min": 90,
+    "max": 130
+   }
+  },
+  {
+   "name": "fig4-firm",
+   "type": "html",
+   "title": "「买公司」实验：出任何正价都要亏",
+   "subtitle": "你比原老板能多经营出五成价值，但只有他知道公司底细",
+   "foot": "实验设计 Samuelson & Bazerman 1985，转引自 Thaler 1988 · 以出价 60 为例，本号图解",
+   "html": "<svg width=\"640\" height=\"490\" style=\"font-family:'Noto Sans CJK SC','PingFang SC',sans-serif\"><text x=\"0\" y=\"28\" font-size=\"20\" fill=\"#8C877F\">目标公司在原老板手里值多少：0–100 之间，等可能</text><rect x=\"40\" y=\"76\" width=\"560\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><rect x=\"40\" y=\"76\" width=\"336\" height=\"40\" rx=\"6\" fill=\"#F3D5CB\"/><text x=\"40\" y=\"142\" font-size=\"18\" fill=\"#8C877F\" text-anchor=\"middle\">0</text><text x=\"208\" y=\"142\" font-size=\"18\" fill=\"#8C877F\" text-anchor=\"middle\">30</text><text x=\"376\" y=\"142\" font-size=\"18\" fill=\"#8C877F\" text-anchor=\"middle\">60</text><text x=\"600\" y=\"142\" font-size=\"18\" fill=\"#8C877F\" text-anchor=\"middle\">100</text><line x1=\"376\" x2=\"376\" y1=\"64\" y2=\"126\" stroke=\"#C2553A\" stroke-width=\"4\"/><text x=\"386\" y=\"60\" font-size=\"19\" font-weight=\"bold\" fill=\"#C2553A\">你出价 60</text><text x=\"208\" y=\"103\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">对方肯卖的情形</text><text x=\"488\" y=\"103\" font-size=\"18\" fill=\"#8C877F\" text-anchor=\"middle\">对方拒绝</text><rect x=\"0\" y=\"180\" width=\"196\" height=\"92\" rx=\"12\" fill=\"#FFFFFF\"/><text x=\"98\" y=\"218\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">成交时公司平均值</text><text x=\"98\" y=\"252\" font-size=\"26\" font-weight=\"bold\" fill=\"#1F2328\" text-anchor=\"middle\">30</text><text x=\"211\" y=\"235\" font-size=\"26\" fill=\"#8C877F\" text-anchor=\"middle\">→</text><rect x=\"226\" y=\"180\" width=\"196\" height=\"92\" rx=\"12\" fill=\"#FFFFFF\"/><text x=\"324\" y=\"218\" font-size=\"18\" fill=\"#1F2328\" text-anchor=\"middle\">到你手里多值五成</text><text x=\"324\" y=\"252\" font-size=\"26\" font-weight=\"bold\" fill=\"#1F2328\" text-anchor=\"middle\">45</text><text x=\"437\" y=\"235\" font-size=\"26\" fill=\"#8C877F\" text-anchor=\"middle\">→</text><rect x=\"452\" y=\"180\" width=\"188\" height=\"92\" rx=\"12\" fill=\"#C2553A\"/><text x=\"546\" y=\"218\" font-size=\"18\" fill=\"#FFFFFF\" text-anchor=\"middle\">可你付了 60</text><text x=\"546\" y=\"252\" font-size=\"26\" font-weight=\"bold\" fill=\"#FFFFFF\" text-anchor=\"middle\">亏 15</text><rect x=\"0\" y=\"180\" width=\"196\" height=\"92\" rx=\"12\" fill=\"none\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><rect x=\"226\" y=\"180\" width=\"196\" height=\"92\" rx=\"12\" fill=\"none\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><text x=\"0\" y=\"324\" font-size=\"19\" fill=\"#1F2328\">换成任何出价 B 都一样：肯卖时公司平均只值 B/2，</text><text x=\"0\" y=\"356\" font-size=\"19\" fill=\"#1F2328\">到你手里值 0.75B，<tspan fill=\"#C2553A\" font-weight=\"bold\">每次成交平均亏 0.25B</tspan>。</text><text x=\"0\" y=\"400\" font-size=\"19\" fill=\"#1F2328\">最优出价是 0，也就是不买。</text><text x=\"0\" y=\"444\" font-size=\"19\" fill=\"#1F2328\">实验里却有<tspan fill=\"#C2553A\" font-weight=\"bold\">九成以上</tspan>的人出了正价，</text><text x=\"0\" y=\"476\" font-size=\"19\" fill=\"#1F2328\">多数出在 50 到 75 之间。</text></svg>"
+  }
+ ],
+ "cover": {
+  "kicker": "经济 · 博弈 · No.003",
+  "title": [
+   "拍下了",
+   "却亏了"
+  ],
+  "subtitle": [
+   "「赢家诅咒」：",
+   "越多人抢，越该少出价"
+  ],
+  "motif": {
+   "type": "lines",
+   "data": {
+    "series": [
+     {
+      "name": "a",
+      "values": [
+       99.8,
+       108.4,
+       112.7,
+       117.4,
+       121.4,
+       124.5,
+       128
+      ]
+     },
+     {
+      "name": "b",
+      "values": [
+       99.8,
+       100,
+       100,
+       99.9,
+       100,
+       100,
+       100
+      ]
+     }
+    ],
+    "min": 90,
+    "max": 132
+   }
+  }
+ }
+}
