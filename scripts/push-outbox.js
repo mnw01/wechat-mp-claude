@@ -114,11 +114,14 @@ function resolveCardMarkdown(md, job) {
 }
 
 // 科普栏目：![](science:文件名.png) 指向 outbox/<id>/ 里云端画好的图，上传后替换成微信图片 URL；
-// 封面 = 同目录 cover-square.png（1:1 小图，用户 2026-12-15 定；job.cover 可另指定，相对仓库根）
+// 封面 = 同目录 cover.png（900×383 大图，用户 2026-12-16 定，替代 12-15 的 1:1 小图；job.cover 可另指定，相对仓库根）
 function resolveScienceMarkdown(md, job) {
   const dir = path.resolve(PROJECT_ROOT, job.assetsDir || path.join('outbox', job.id));
   const names = [...new Set([...md.matchAll(/!\[[^\]]*\]\(science:([^)]+)\)/g)].map(m => m[1].trim()))];
-  const cover = path.resolve(PROJECT_ROOT, job.cover || path.join(path.relative(PROJECT_ROOT, dir), 'cover-square.png'));
+  let cover = path.resolve(PROJECT_ROOT, job.cover || path.join(path.relative(PROJECT_ROOT, dir), 'cover.png'));
+  // 定时写稿任务的提示词里还写着「用 cover-square.png」，job.cover 指向方图时一律换成同目录大图
+  const big = path.join(path.dirname(cover), 'cover.png');
+  if (path.basename(cover) === 'cover-square.png' && fs.existsSync(big)) cover = big;
   const files = names.map(n => path.join(dir, n));
   const missing = [...files, cover].filter(f => !fs.existsSync(f));
   if (missing.length) throw new Error(`科普稿图片不存在: ${missing.map(f => path.relative(PROJECT_ROOT, f)).join(', ')}`);
