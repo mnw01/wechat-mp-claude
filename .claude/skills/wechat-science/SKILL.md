@@ -84,7 +84,7 @@ node scripts/science-figure.js --spec=/tmp/spec.json
 - 图要能独立看懂：`title` 一句结论，`subtitle` 说明画的是什么，`foot` 写数据来源和「本号作图 / 本号模拟」
 - 数据图里的每个数字都必须来自读到的来源；**自己做的模拟要写清楚怎么模拟的**（参数、随机种子），并在正文里说明是模拟
 - 至少 1 张图是「原创增量」：自己的模拟、计算、对比或原理图解，而不只是把论文表格重画
-- 封面 `cover`：**公众号封面用 1:1 的 cover-square.png**（用户 2026-12-15 定），它只显示栏目名、`title` 和 `motif`，所以 `title` 两行要能单独抓人；2.35:1 的 cover.png 也照样生成留作备用。`kicker` = `领域 · No.xxx`；`title` 2 行、每行 ≤ 5 个字（全文标题的钩子部分）；`subtitle` 2 行；`motif` 用本期核心图的抽象版（`lines`/`bars` 会自动去掉坐标轴数字，或 `html` 画一个 380×290 的 SVG 示意）
+- 封面 `cover`：**公众号封面用 2.35:1 的大图 cover.png（900×383）**（用户 2026-12-16 定，推翻 12-15 的 1:1 小图）；1:1 的 cover-square.png 也照样生成留作备用（大图里 `title` 两行仍要能单独抓人）。`kicker` = `领域 · No.xxx`；`title` 2 行、每行 ≤ 5 个字（全文标题的钩子部分）；`subtitle` 2 行；`motif` 用本期核心图的抽象版（`lines`/`bars` 会自动去掉坐标轴数字，或 `html` 画一个 380×290 的 SVG 示意）
 - 画完用 Read 逐张看 PNG：文字不能重叠、不能出界，看不清就改 spec 重画
 
 正文里图片写 `![图注](science:fig1-xxx.png)`，文件名与 spec 的 `name` 对应（加 `.png`）。
@@ -93,7 +93,7 @@ node scripts/science-figure.js --spec=/tmp/spec.json
 
 - [ ] 第一行是元信息注释，标题 ≤ 48 字，有「30 秒读懂」和「参考资料」
 - [ ] 正文每个数字、实验细节都能在读到的来源里找到
-- [ ] 图片占位符和 `outbox/<今天>-science/` 里的 PNG 一一对应，cover-square.png 存在
+- [ ] 图片占位符和 `outbox/<今天>-science/` 里的 PNG 一一对应，cover.png 存在
 - [ ] 没有医疗建议、没有照搬某一篇的结构
 - [ ] 预览一遍：`node scripts/build-science-html.js --markdown=outbox/<今天>-science.md --embed-dir=outbox/<今天>-science --output=/tmp/preview.html`，用 Playwright 截手机宽度（390px）的图看排版
 
@@ -115,7 +115,7 @@ node scripts/science-figure.js --spec=/tmp/spec.json
   "title": "（冗余记录，推送以 md 一级标题为准）",
   "digest": "≤ 60 字摘要，写读者能得到什么（写完数一下字数）",
   "assetsDir": "outbox/2026-12-16-science",
-  "cover": "outbox/2026-12-16-science/cover-square.png",
+  "cover": "outbox/2026-12-16-science/cover.png",
   "author": ""
 }
 ```

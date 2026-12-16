@@ -7,6 +7,6 @@
   "title": "AI 数不清 strawberry 里有几个 r？怪「分词」只说对了一半",
   "digest": "AI 读的不是字母而是词块。拆开分词原理 BPE，看数字母为何出错、怎么问才准，以及中文为何更费 token。",
   "assetsDir": "outbox/2026-12-16-science",
-  "cover": "outbox/2026-12-16-science/cover-square.png",
+  "cover": "outbox/2026-12-16-science/cover.png",
   "author": ""
 }
