@@ -1,42 +1,42 @@
 {
   "ok": true,
-  "runAt": "2026-12-15T23:30:58.350Z",
-  "localDate": "2026-12-16",
+  "runAt": "2026-12-16T23:30:34.759Z",
+  "localDate": "2026-12-17",
   "dryRun": false,
   "results": [
     {
-      "id": "2026-12-16-card-x",
+      "id": "2026-12-17-card-x",
       "type": "card",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "repo": "",
       "attempts": 1,
       "host": "PHQC",
       "status": "pushed",
-      "title": "一件贴身上衣配黑色下装：4 张自拍看上半身怎么选、镜头怎么摆",
-      "digest": "酒红圆领、白色修身、灰色短款、藏青短袖，都配黑色下装，看领口、衣长和拍摄角度怎么拉开差距。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yy14vLwjUZ_rlyVm9uW8sp3KpYEMuQ8L2T4WRWYr3FvU0",
-      "imageCount": 4,
+      "title": "露一截腰怎么穿才不刻意：5 张自拍看下摆停在哪、外套怎么搭",
+      "digest": "拎下摆、短款、抬手、外套半遮、下摆卡裤腰，五种露腰方式拆给你看，关键是那条边停在哪。",
+      "media_id": "jqOYw9yOal6xfUxrJP0yy8ItYekO6e4Ae2y36GdR9BwwAeXYufEovxXnNrD7Qm0t",
+      "imageCount": 5,
       "verifyOk": true,
       "verifyIssues": [],
-      "finishedAt": "2026-12-15T23:30:37.187Z",
-      "localDate": "2026-12-16"
+      "finishedAt": "2026-12-16T23:30:20.793Z",
+      "localDate": "2026-12-17"
     },
     {
-      "id": "2026-12-16-science",
+      "id": "2026-12-17-science",
       "type": "science",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "repo": "",
       "attempts": 1,
       "host": "PHQC",
       "status": "pushed",
-      "title": "AI 数不清 strawberry 里有几个 r？怪「分词」只说对了一半",
-      "digest": "AI 读的不是字母而是词块。拆开分词原理 BPE，看数字母为何出错、怎么问才准，以及中文为何更费 token。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yy4pb9nryU2BN-2NY1ANb3nfFGPr129SMpK3JsROm_BS_",
+      "title": "竞拍赢了反而亏？「赢家诅咒」：越多人抢，越该少出价",
+      "digest": "在线竞价、抢房、并购里，赢家为何常常买贵？拆开「赢家诅咒」：竞争者越多，越该把出价往回收。",
+      "media_id": "jqOYw9yOal6xfUxrJP0yy-tdAhtGOS4SMQ7aexVThdc1xvhTkdg31hR98C28_oNm",
       "imageCount": 4,
       "verifyOk": true,
       "verifyIssues": [],
-      "finishedAt": "2026-12-15T23:30:58.347Z",
-      "localDate": "2026-12-16"
+      "finishedAt": "2026-12-16T23:30:34.754Z",
+      "localDate": "2026-12-17"
     }
   ]
 }
