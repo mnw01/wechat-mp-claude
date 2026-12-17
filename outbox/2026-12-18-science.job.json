@@ -1,0 +1,12 @@
+{
+  "id": "2026-12-18-science",
+  "type": "science",
+  "date": "2026-12-18",
+  "markdown": "2026-12-18-science.md",
+  "target": "science-2026-12-18.md",
+  "title": "0.1+0.2 不等于 0.3？不是电脑算错了，是它根本存不下 0.1",
+  "digest": "为什么电脑算 0.1+0.2 不等于 0.3？拆开浮点数：误差从哪来、何时会酿成大祸、写代码算钱该怎么防。",
+  "assetsDir": "outbox/2026-12-18-science",
+  "cover": "outbox/2026-12-18-science/cover.png",
+  "author": ""
+}
