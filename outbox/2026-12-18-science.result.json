@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-18-science",
+  "type": "science",
+  "date": "2026-12-18",
+  "repo": "",
+  "attempts": 1,
+  "host": "PHQC",
+  "status": "pushed",
+  "title": "0.1+0.2 不等于 0.3？不是电脑算错了，是它根本存不下 0.1",
+  "digest": "为什么电脑算 0.1+0.2 不等于 0.3？拆开浮点数：误差从哪来、何时会酿成大祸、写代码算钱该怎么防。",
+  "media_id": "jqOYw9yOal6xfUxrJP0yy2CnMGbh4L4BhCGwJDyUqkRUsb9lLgb_fLBpCEzeL-PB",
+  "imageCount": 4,
+  "verifyOk": true,
+  "verifyIssues": [],
+  "finishedAt": "2026-12-17T23:31:30.933Z",
+  "localDate": "2026-12-18"
+}
