@@ -1,42 +1,32 @@
 {
-  "ok": true,
-  "runAt": "2026-12-17T23:31:30.935Z",
-  "localDate": "2026-12-18",
+  "ok": false,
+  "runAt": "2026-12-18T23:30:07.421Z",
+  "localDate": "2026-12-19",
   "dryRun": false,
   "results": [
     {
-      "id": "2026-12-18-card-x",
+      "id": "2026-12-19-card-x",
       "type": "card",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "repo": "",
       "attempts": 1,
       "host": "PHQC",
-      "status": "pushed",
-      "title": "短袖配短裤怎么拍出线条：3 张自拍看坐、站、张开手臂",
-      "digest": "坐着让手捻头发，站着靠上短下长撑比例，张开手臂露出腰线，三种拍法把最基础的短袖短裤拍出线条。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yy_pHaJB9MXpvG1YTN-FzDtv2A0GNBvg8ZpJ0iab5Y2hB",
-      "imageCount": 3,
-      "verifyOk": true,
-      "verifyIssues": [],
-      "finishedAt": "2026-12-17T23:31:05.474Z",
-      "localDate": "2026-12-18"
+      "status": "failed",
+      "error": "图片上传失败: 微信接口错误 40164: invalid ip 36.76.248.19 ipv6 ::ffff:36.76.248.19, not in whitelist rid: 6b25c1fc-13f79c31-7601a9b9（当前出口 IP: 36.76.248.19，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
+      "finishedAt": "2026-12-18T23:30:05.238Z",
+      "localDate": "2026-12-19"
     },
     {
-      "id": "2026-12-18-science",
+      "id": "2026-12-19-science",
       "type": "science",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "repo": "",
       "attempts": 1,
       "host": "PHQC",
-      "status": "pushed",
-      "title": "0.1+0.2 不等于 0.3？不是电脑算错了，是它根本存不下 0.1",
-      "digest": "为什么电脑算 0.1+0.2 不等于 0.3？拆开浮点数：误差从哪来、何时会酿成大祸、写代码算钱该怎么防。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yy2CnMGbh4L4BhCGwJDyUqkRUsb9lLgb_fLBpCEzeL-PB",
-      "imageCount": 4,
-      "verifyOk": true,
-      "verifyIssues": [],
-      "finishedAt": "2026-12-17T23:31:30.933Z",
-      "localDate": "2026-12-18"
+      "status": "failed",
+      "error": "图片上传失败: 微信接口错误 40164: invalid ip 36.76.248.19 ipv6 ::ffff:36.76.248.19, not in whitelist rid: 6b25c1fd-696fd09f-56d8aa40（当前出口 IP: 36.76.248.19，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
+      "finishedAt": "2026-12-18T23:30:07.417Z",
+      "localDate": "2026-12-19"
     }
   ]
 }
