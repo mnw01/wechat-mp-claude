@@ -1,0 +1,12 @@
+{
+  "id": "2026-12-19-science",
+  "type": "science",
+  "date": "2026-12-19",
+  "markdown": "2026-12-19-science.md",
+  "target": "science-2026-12-19.md",
+  "title": "1 开头的数字占了三成？「本福德定律」能揪出假账，但它不是测谎仪",
+  "digest": "为什么三成数字以 1 开头？拆开本福德定律：它为何成立、会计师怎么用它抓假账、哪些数据根本不能套。",
+  "assetsDir": "outbox/2026-12-19-science",
+  "cover": "outbox/2026-12-19-science/cover.png",
+  "author": ""
+}
