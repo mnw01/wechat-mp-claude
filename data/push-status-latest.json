@@ -1,25 +1,42 @@
 {
   "ok": true,
-  "runAt": "2026-12-19T01:30:21.838Z",
-  "localDate": "2026-12-19",
+  "runAt": "2026-12-19T23:30:26.437Z",
+  "localDate": "2026-12-20",
   "dryRun": false,
   "results": [
     {
-      "id": "2026-12-19-card-x",
+      "id": "2026-12-20-card-x",
       "type": "card",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "repo": "",
-      "attempts": 2,
+      "attempts": 1,
       "host": "PHQC",
       "status": "pushed",
-      "title": "试衣间对镜连拍 4 张：一套衣服，只换空出来的那只手",
-      "digest": "站位和镜子不动，空着的手从脸颊走到发顶再到后脑，表情从冷到甜再收回，一套衣服拍出一整组对镜自拍。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yyyIf9-GDDWXh1cvSpLRP_b6kliyIsMeHBXpInNLal2_9",
+      "title": "短上衣露一截腰怎么拍：4 张图拆手机、手和机位",
+      "digest": "挡脸、露脸、趴床、裁脸四种拍法，手机和空着的那只手怎么放，决定露腰穿搭拍出什么氛围。",
+      "media_id": "jqOYw9yOal6xfUxrJP0yy2eAMGE17U9slfF-xJ2awrtgsgqm7Ck2VoBSUAApVQs4",
       "imageCount": 4,
       "verifyOk": true,
       "verifyIssues": [],
-      "finishedAt": "2026-12-19T01:30:21.808Z",
-      "localDate": "2026-12-19"
+      "finishedAt": "2026-12-19T23:30:15.503Z",
+      "localDate": "2026-12-20"
+    },
+    {
+      "id": "2026-12-20-science",
+      "type": "science",
+      "date": "2026-12-20",
+      "repo": "",
+      "attempts": 1,
+      "host": "PHQC",
+      "status": "pushed",
+      "title": "Meta 新模型能做 30 秒了：为什么 AI 视频越长越容易「崩」",
+      "digest": "AI 视频为什么只有几十秒、越长越崩？从 Meta 新模型说起，拆开时长背后的算力账，再给 4 个少出废片的做法。",
+      "media_id": "jqOYw9yOal6xfUxrJP0yy5mQvN9Qj8c8SvyalXHZvjrsQvrMzwOXfmzcPU8Pzgay",
+      "imageCount": 3,
+      "verifyOk": true,
+      "verifyIssues": [],
+      "finishedAt": "2026-12-19T23:30:26.432Z",
+      "localDate": "2026-12-20"
     }
   ]
 }
