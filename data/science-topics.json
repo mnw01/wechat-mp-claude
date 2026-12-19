@@ -43,5 +43,15 @@
     "topic": "本福德定律（Benford's law / 首位数字定律）",
     "title": "1 开头的数字占了三成？「本福德定律」能揪出假账，但它不是测谎仪",
     "id": "2026-12-19-science"
+  },
+  {
+    "no": 6,
+    "date": "2026-12-20",
+    "category": "AI · AI 生成与创作工具",
+    "track": "AI · AI 生成与创作工具",
+    "topic": "视频扩散模型的时空 token 与自注意力平方成本（AI 视频时长上限与长视频漂移）",
+    "title": "Meta 新模型能做 30 秒了：为什么 AI 视频越长越容易「崩」",
+    "id": "2026-12-20-science",
+    "hook": "Meta 12-16 发布 Muse Video 2（单段 4-30 秒）https://petapixel.com/2026/12/17/meta-adds-two-new-image-generation-models-to-its-many-apps/"
   }
 ]
