@@ -1671,5 +1671,110 @@
     "status": "used",
     "job": "2026-12-19-card-x",
     "at": "2026-12-19"
+  },
+  "2026-12-19/2132269588423315853-1.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-19"
+  },
+  "2026-12-19/2132269588423315853-10.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-19"
+  },
+  "2026-12-19/2132269588423315853-11.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-19"
+  },
+  "2026-12-19/2132269588423315853-12.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-19"
+  },
+  "2026-12-19/2132269588423315853-2.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-19"
+  },
+  "2026-12-19/2132269588423315853-3.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-19"
+  },
+  "2026-12-19/2132269588423315853-4.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-19"
+  },
+  "2026-12-19/2132269588423315853-5.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-19"
+  },
+  "2026-12-19/2132269588423315853-6.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-19"
+  },
+  "2026-12-19/2132269588423315853-7.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-19"
+  },
+  "2026-12-19/2132269588423315853-8.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-19"
+  },
+  "2026-12-19/2132269588423315853-9.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-19"
+  },
+  "2026-12-19/2133805710861291976-1.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-19"
+  },
+  "2026-12-19/2133805710861291976-10.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-19"
+  },
+  "2026-12-19/2133805710861291976-2.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-19"
+  },
+  "2026-12-19/2133805710861291976-3.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-19"
+  },
+  "2026-12-19/2133805710861291976-4.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-19"
+  },
+  "2026-12-19/2133805710861291976-5.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-19"
+  },
+  "2026-12-19/2133805710861291976-6.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-19"
+  },
+  "2026-12-19/2133805710861291976-7.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-19"
+  },
+  "2026-12-19/2133805710861291976-8.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-19"
   }
 }
