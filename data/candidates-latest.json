@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "source": "github-trending",
   "since": "daily",
   "theme": {
@@ -32,71 +32,71 @@
   ],
   "candidates": [
     {
-      "repo": "unitycatalog/unitycatalog",
-      "desc": "Open, Multi-modal Catalog for Data &amp; AI",
-      "lang": "Java",
-      "totalStars": 4012,
-      "starsToday": 68,
+      "repo": "0x4m4/hexstrike-ai",
+      "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "lang": "Python",
+      "totalStars": 15721,
+      "starsToday": 334,
+      "themeScore": 12,
+      "homepage": "https://www.hexstrike.com/",
+      "pushedAt": "2026-08-03T14:33:09Z",
+      "license": "MIT",
+      "readme": "<div align=\"center\">\n\n<img src=\"assets/hexstrike-logo.png\" alt=\"HexStrike AI Logo\" width=\"220\" style=\"margin-bottom: 20px;\"/>\n\n# HexStrike AI MCP Agents v6.0\n### AI-Powered MCP Cybersecurity Automation Platform\n\n[![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)\n[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)\n[![Security](https://img.shields.io/badge/Security-Penetration%20Testing-red.svg)](https://github.com/0x4m4/hexstrike-ai)\n[![MCP](https://img.shields.io/badge/MCP-Compatible-purple.svg)](https://github.com/0x4m4/hexstrike-ai)\n[![Version](https://img.shields.io/badge/Version-6.0.0-orange.svg)](https://github.com/0x4m4/hexstrike-ai/releases)\n[![Tools](https://img.shields.io/badge/Security%20Tools-150%2B-brightgreen.svg)](https://github.com/0x4m4/hexstrike-ai)\n[![Agents](https://img.shields.io/badge/AI%20Agents-12%2B-purple.svg)](https://github.com/0x4m4/hexstrike-ai)\n[![Stars](https://img.shields.io/github/stars/0x4m4/hexstrike-ai?style=social)](https://github.com/0x4m4/hexstrike-ai)\n\n**Advanced AI-powered penetration testing MCP framework with 150+ security tools and 12+ autonomous AI agents**\n\n**Owned & developed by [OTT Cybersecurity LLC](https://overthetop.ae/)**\n\n[📋 What's New](#whats-new-in-v60) • [🏗️ Architecture](#architecture-overview) • [🚀 Installation](#installation) • [🛠️ Features](#features) • [🤖 AI Agents](#ai-agents) • [📡 API Reference](#api-reference)\n\n</div>\n\n---\n\n<div align=\"center\">\n\n"
+    },
+    {
+      "repo": "immich-app/immich",
+      "desc": "High performance self-hosted photo and video management solution.",
+      "lang": "TypeScript",
+      "totalStars": 122298,
+      "starsToday": 197,
       "themeScore": 3,
-      "homepage": "https://unitycatalog.io/",
-      "pushedAt": "2026-12-18T23:11:34Z",
-      "license": "Apache-2.0",
-      "readme": "<img src=\"./docs/assets/images/uc-logo.png\" width=\"600px\" />\n\n# Unity Catalog: Open, Multimodal Catalog for Data, AI & Context\n\nUnity Catalog is the industry’s only universal governance and ontology platform for data, AI, and agents.\n\n- **Unified catalog** for data and AI - Govern, audit and secure tabular data, unstructured assets, agents, MCPs and AI assets with a single interface.\n- **Unity Ontology ([prototype](https://github.com/unitycatalog/unitycatalog/blob/ontology/docs/usage/ontology.md), coming in 1.0)** - An open, governed context layer for AI agents and people—combining curated business definitions (Pages), synced external knowledge (Snippets), Domains, RDF/OWL interchange, and a built-in MCP endpoint.\n- **Open source API and implementation** - OpenAPI spec and OSS implementation (Apache 2.0 license). It is also compatible with Apache Hive's metastore API and Apache Iceberg's REST catalog API. Unity Catalog is currently a sandbox project with LF AI and Data Foundation (part of the Linux Foundation).\n- **Multimodal interface supports any format, engine, and asset**\n  - Multi-format support: It is extensible and supports Delta Lake, Apache Iceberg and Apache Hudi via UniForm, Apache Parquet, JSON, CSV, and many others.\n  - Multi-engine support: With its open APIs, data cataloged in Unity can be read by many leading compute engines.\n  - Multimodal: It supports all your data and AI assets, including tables, files, functions, AI models.\n\nThe current roadmap is availabl"
+      "homepage": "https://immich.app",
+      "pushedAt": "2026-12-19T23:35:57Z",
+      "license": "AGPL-3.0",
+      "readme": "<p align=\"center\"> \n  <br/>\n  <a href=\"https://opensource.org/license/agpl-v3\"><img src=\"https://img.shields.io/badge/License-AGPL_v3-blue.svg?color=3F51B5&style=for-the-badge&label=License&logoColor=000000&labelColor=ececec\" alt=\"License: AGPLv3\"></a>\n  <a href=\"https://discord.immich.app\">\n    <img src=\"https://img.shields.io/discord/979116623879368755.svg?label=Discord&logo=Discord&style=for-the-badge&logoColor=000000&labelColor=ececec\" alt=\"Discord\"/>\n  </a>\n  <br/>\n  <br/>\n</p>\n\n<p align=\"center\">\n  <picture>\n    <img\n      src=\"design/immich-logo-stacked-light.svg\"\n      alt=\"Immich Logo\"\n      width=\"300\"\n    />\n  </picture>\n</p>\n<h3 align=\"center\">High performance self-hosted photo and video management solution</h3>\n<br/>\n<a href=\"https://immich.app\">\n<img src=\"design/immich-screenshots.png\" title=\"Main Screenshot\">\n</a>\n<br/>\n\n<p align=\"center\">\n  <a href=\"readme_i18n/README_ca_ES.md\">Català</a>\n  <a href=\"readme_i18n/README_es_ES.md\">Español</a>\n  <a href=\"readme_i18n/README_fr_FR.md\">Français</a>\n  <a href=\"readme_i18n/README_it_IT.md\">Italiano</a>\n  <a href=\"readme_i18n/README_ja_JP.md\">日本語</a>\n  <a href=\"readme_i18n/README_ko_KR.md\">한국어</a>\n  <a href=\"readme_i18n/README_de_DE.md\">Deutsch</a>\n  <a href=\"readme_i18n/README_nl_NL.md\">Nederlands</a>\n  <a href=\"readme_i18n/README_tr_TR.md\">Türkçe</a>\n  <a href=\"readme_i18n/README_zh_CN.md\">简体中文</a>\n  <a href=\"readme_i18n/README_zh_TW.md\">正體中文</a>\n  <a href=\"readme_i18n/README_uk_UA.md\">Українська</a>\n  <a href=\"readme"
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "lang": "TypeScript",
+      "totalStars": 5277,
+      "starsToday": 1319,
+      "themeScore": 0,
+      "homepage": "",
+      "pushedAt": "2026-12-19T21:40:49Z",
+      "license": "MIT",
+      "readme": "<h1 align=\"center\">\n  <a href=\"https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.mp4\">\n    <img src=\"https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif\" alt=\"Cinetic v3 · Motion design for coding agents. A wall of moving pictures folds into the Cinetic mark.\" width=\"752\">\n  </a>\n</h1>\n\n<p align=\"center\">\n  <a href=\"https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.mp4\"><b>Watch with sound</b></a> · 60 seconds · 1080p60 ·\n  <a href=\"https://github.com/Leonxlnx/cinetic/blob/media/cinetic-v3-launch.en.vtt\">Captions</a> ·\n  <a href=\"https://github.com/Leonxlnx/cinetic/blob/media/cinetic-v3-launch.credits.md\">Credits</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/sponsors/Leonxlnx\"><img src=\".github/sponsor.svg\" alt=\"Sponsor Leon Lin on GitHub\"></a>\n</p>\n\n**Cinetic v3** is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film **and the code to change it**.\n\nThis one-minute showcase was made with Studio. The clips are examples of films you can make.\n\n<p align=\"center\">\n  <a href=\"#install-studio\">Install Studio</a> ·\n  <a href=\"examples/jump\">Try the edit</a> ·\n  <a href=\"examples/launch\">Study the cut</a> ·\n  <a href=\"docs/studio.md\">Field guide</a>\n</p>\n\n## Install Studio\n\nChoose one installation method. "
     },
     {
       "repo": "mattpocock/skills",
       "desc": "Skills for Real Engineers. Straight from my .agents directory.",
       "lang": "Shell",
-      "totalStars": 352045,
-      "starsToday": 1243,
+      "totalStars": 353044,
+      "starsToday": 1170,
       "themeScore": 0,
       "homepage": "https://aihero.dev/skills",
-      "pushedAt": "2026-12-18T14:01:40Z",
+      "pushedAt": "2026-12-19T13:36:11Z",
       "license": "MIT",
       "readme": "<p>\n  <a href=\"https://www.aihero.dev/s/skills-newsletter\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skills-repo-dark_2x.png\">\n      <source media=\"(prefers-color-scheme: light)\" srcset=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png\">\n      <img alt=\"Skills\" src=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png\" width=\"369\">\n    </picture>\n  </a>\n</p>\n\n# Skills For Real Engineers\n\n[![skills.sh](https://skills.sh/b/mattpocock/skills)](https://skills.sh/mattpocock/skills)\n\nMy agent skills that I use every day to do real engineering - not vibe coding.\n\nDeveloping real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve.\n\nThese skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy.\n\nIf you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter:\n\n[Sign Up To The Newsletter](https://www.aihero.dev/s/skills-newsletter)\n\n## Installation (30-second setup)\n\nA plugin updates itself. [skills.sh](https://skills.sh/mattpocock/skills) copies editable files into your "
     },
     {
-      "repo": "shanraisshan/claude-code-best-practice",
-      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "lang": "HTML",
-      "totalStars": 73570,
-      "starsToday": 1184,
+      "repo": "fastrepl/anarlog",
+      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "lang": "Rust",
+      "totalStars": 11077,
+      "starsToday": 598,
       "themeScore": 0,
-      "homepage": "https://linkedin.com/in/shanraisshan",
-      "pushedAt": "2026-12-18T06:33:30Z",
+      "homepage": "https://anarlog.so",
+      "pushedAt": "2026-12-19T23:37:35Z",
       "license": "MIT",
-      "readme": "# claude-code-best-practice\nfrom vibe coding to agentic engineering - practice makes claude perfect\n\n![updated with Claude Code](https://img.shields.io/badge/updated_with_Claude_Code-Dec%2018%2C%202026%209%3A39%20AM%20PKT-white?style=flat&labelColor=555) <a href=\"https://github.com/shanraisshan/claude-code-best-practice/stargazers\"><img src=\"https://img.shields.io/github/stars/shanraisshan/claude-code-best-practice?style=flat&label=%E2%98%85&labelColor=555&color=white\" alt=\"GitHub Stars\"></a><br>\n\n[![Best Practice](!/tags/best-practice.svg)](best-practice/) [![Implemented](!/tags/implemented.svg)](implementation/) [![Orchestration Workflow](!/tags/orchestration-workflow.svg)](orchestration-workflow/orchestration-workflow.md) [![Claude](!/tags/claude.svg)](https://code.claude.com/docs) [![Boris](!/tags/boris-cherny.svg)](#-tips-and-tricks) [![Community](!/tags/community.svg)](#-subscribe) ![Click on these badges below to see the actual sources](!/tags/click-badges.svg)<br>\n<img src=\"!/tags/a.svg\" height=\"14\"> = Agents · <img src=\"!/tags/c.svg\" height=\"14\"> = Commands · <img src=\"!/tags/s.svg\" height=\"14\"> = Skills\n\n<p align=\"center\">\n  <img src=\"!/claude-jumping.svg\" alt=\"Claude Code mascot jumping\" width=\"120\" height=\"100\"><br>\n  <a href=\"https://github.com/trending\"><img src=\"!/root/github-trending-day.svg\" alt=\"GitHub Trending #1 Repository Of The Day\"></a>\n</p>\n\n<p align=\"center\">\n  <img src=\"!/root/supported-label.svg\" alt=\"Supported by:\" height=\"34\">&nbsp;&nbsp;<a href=\""
-    },
-    {
-      "repo": "openai/plugins",
-      "desc": "OpenAI Plugins",
-      "lang": "JavaScript",
-      "totalStars": 12002,
-      "starsToday": 1136,
-      "themeScore": 0,
-      "homepage": "",
-      "pushedAt": "2026-12-18T00:03:26Z",
-      "license": "",
-      "readme": "# Plugins\n\nThis repository contains a curated collection of Codex plugin examples.\n\nEach plugin lives under `plugins/<name>/` with a required\n`.codex-plugin/plugin.json` manifest and optional companion surfaces such as\n`skills/`, `.app.json`, `.mcp.json`, plugin-level `agents/`, `commands/`,\n`hooks.json`, `assets/`, and other supporting files.\n\nThe default marketplace lives at `.agents/plugins/marketplace.json` and points\nat the standard `plugins/` directory. API key login users have a separate\nmarketplace at `.agents/plugins/api_marketplace.json`.\n\nHighlighted richer examples in this repo include:\n\n- `plugins/figma` for `use_figma`, Code to Canvas, Code Connect, and design system rules\n- `plugins/notion` for planning, research, meetings, and knowledge capture\n- `plugins/build-ios-apps` for SwiftUI implementation, refactors, performance, and debugging\n- `plugins/build-macos-apps` for macOS SwiftUI/AppKit workflows, build/run/debug loops, and packaging guidance\n- `plugins/build-web-apps` for deployment, UI, payments, and database workflows\n- `plugins/expo` for Expo and React Native apps, SDK upgrades, EAS workflows, and Codex Run actions\n- `plugins/netlify`, `plugins/remotion`, and `plugins/google-slides` for additional public skill- and MCP-backed plugin bundles\n"
-    },
-    {
-      "repo": "commaai/openpilot",
-      "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "lang": "Python",
-      "totalStars": 65839,
-      "starsToday": 719,
-      "themeScore": 0,
-      "homepage": "https://comma.ai/openpilot",
-      "pushedAt": "2026-12-18T19:55:10Z",
-      "license": "MIT",
-      "readme": "<div align=\"center\" style=\"text-align: center;\">\n\n<h1>openpilot</h1>\n\n<p>\n  <b>openpilot is an operating system for robotics.</b>\n  <br>\n  Currently, it upgrades the driver assistance system in 325+ supported cars.\n</p>\n\n<h3>\n  <a href=\"https://docs.comma.ai\">Docs</a>\n  <span> · </span>\n  <a href=\"https://docs.comma.ai/contributing/roadmap/\">Roadmap</a>\n  <span> · </span>\n  <a href=\"https://github.com/commaai/openpilot/blob/master/docs/CONTRIBUTING.md\">Contribute</a>\n  <span> · </span>\n  <a href=\"https://discord.comma.ai\">Community</a>\n  <span> · </span>\n  <a href=\"https://comma.ai/shop\">Try it on a comma four</a>\n</h3>\n\nQuick start: `bash <(curl -fsSL openpilot.comma.ai)`\n\n[![openpilot tests](https://github.com/commaai/openpilot/actions/workflows/tests.yaml/badge.svg)](https://github.com/commaai/openpilot/actions/workflows/tests.yaml)\n[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)\n[![X Follow](https://img.shields.io/twitter/follow/comma_ai)](https://x.com/comma_ai)\n[![Discord](https://img.shields.io/discord/469524606043160576)](https://discord.comma.ai)\n\n</div>\n\n<table>\n  <tr>\n    <td><a href=\"https://youtu.be/NmBfgOanCyk\" title=\"Video By Greer Viau\"><img src=\"https://github.com/commaai/openpilot/assets/8762862/2f7112ae-f748-4f39-b617-fabd689c3772\"></a></td>\n    <td><a href=\"https://youtu.be/VHKyqZ7t8Gw\" title=\"Video By Logan LeGrand\"><img src=\"https://github.com/commaai/openpilot/assets/8762862/92351544-2833-40d7-9e0b-7ef7ae37ec4c\"></a></td>"
+      "readme": "<div align=\"center\">\n\n<img width=\"110\" src=\"apps/desktop/packaging/icons/stable/128x128@2x.png\" alt=\"anarlog icon\" />\n\n<h1>anarlog</h1>\n\n<p><b>The local-first, open-source AI notepad for meetings.</b></p>\n\n<p>\n    <a href=\"https://anarlog.so\">Website</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://anarlog.so/download\">Download</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://docs.anarlog.so\">Docs</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://anarlog.so/eu\">EU &amp; GDPR</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://anarlog.so/security\">Security</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://anarlog.so/discord\">Discord</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://www.reddit.com/r/anarlog/\">r/anarlog</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://x.com/anarlogapp\">@anarlogapp</a>\n  </p>\n\n<p>\n    <a href=\"https://github.com/fastrepl/anarlog\"><img src=\"https://img.shields.io/github/stars/fastrepl/anarlog?style=flat&color=ffe09d\" alt=\"GitHub stars\" /></a>\n    <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-black\" alt=\"MIT license\" /></a>\n    <a href=\"https://anarlog.so/discord\"><img src=\"https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white\" alt=\"Discord\" /></a>\n    <a href=\"https://deepwiki.com/fastrepl/anarlog\"><img src=\"https://deepwiki.com/badge.svg\" alt=\"Ask DeepWiki\" /></a>\n  </p>\n\n<img width=\"100%\" src=\"assets/readme/anarlog-2.0-demo.gif\" alt=\"Anarlog 2.0 demo with made-up data: Home with upcoming meetings, a live meeting transcript, a note's summary and t"
     },
     {
       "repo": "google-gemini/gemini-skills",
       "desc": "Skills for the Gemini API, SDK and model/agent interactions",
       "lang": "Python",
-      "totalStars": 6576,
-      "starsToday": 718,
+      "totalStars": 7078,
+      "starsToday": 464,
       "themeScore": 0,
       "homepage": "https://ai.google.dev/gemini-api/docs",
       "pushedAt": "2026-12-18T16:38:38Z",
@@ -104,36 +104,36 @@
       "readme": "# Gemini API skills\n\nA library of skills for the Gemini API, SDK and model interactions.\n\n## About\n\nLLMs have fixed knowledge, being trained at a specific point in time. Software\ndev is fast paced and changes often, where new libraries are launched every day\nand best practices evolve quickly.\n\nThis leaves a knowledge gap that language models can't solve on their own. For\nexample, models don't know about themselves when they're trained, and they\naren't necessarily aware of subtle changes in best practices (like [thought\ncirculation](https://aistudio.google.com/docs/thought-signatures.md)) or SDK\nchanges.\n\n[Skills](https://agentskills.io/) are a lightweight technique for adding\nrelevant context to your agents. This repo contains skills related to building\napps powered by the Gemini API.\n\n### Performance\n\nOur evaluations found that adding this skill improved an agent's ability to\ngenerate correct API code following best practices to 87% with Gemini 3 Flash\nand 96% with Gemini 3.1 Pro. For more details, see our blog post:\n[Closing the knowledge gap with agent skills](https://developers.googleblog.com/closing-the-knowledge-gap-with-agent-skills/).\n\n## Skills in this repo\n\n> [!IMPORTANT]\n> The `vertex-ai-api-dev` skill has moved to\n> [skills/cloud/gemini-api](https://github.com/google/skills/tree/main/skills/cloud/gemini-api).\n\n| Skill | Description |\n| :--- | :--- |\n| [`gemini-api-dev`](skills/gemini-api-dev) | Skill for building apps with the [Gemini API](https://aistudio.google."
     },
     {
-      "repo": "Leonxlnx/cinetic",
-      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "lang": "TypeScript",
+      "repo": "commaai/openpilot",
+      "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "lang": "Python",
       "totalStars": 0,
-      "starsToday": 677,
+      "starsToday": 383,
       "themeScore": 0
     },
     {
-      "repo": "aquasecurity/trivy",
-      "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "lang": "Go",
+      "repo": "google/GNM",
+      "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "lang": "Python",
       "totalStars": 0,
-      "starsToday": 323,
+      "starsToday": 329,
       "themeScore": 0
     }
   ],
   "recentTitles": [
-    "一件贴身上衣配黑色下装：4 张自拍看上半身怎么选、镜头怎么摆",
-    "AI 数不清 strawberry 里有几个 r？怪「分词」只说对了一半",
-    "AI 数不清 strawberry 里有几个 r？怪「分词」只说对了一半",
-    "露一截腰怎么穿才不刻意：5 张自拍看下摆停在哪、外套怎么搭",
     "竞拍赢了反而亏？「赢家诅咒」：越多人抢，越该少出价",
     "短袖配短裤怎么拍出线条：3 张自拍看坐、站、张开手臂",
-    "0.1+0.2 不等于 0.3？不是电脑算错了，是它根本存不下 0.1"
+    "0.1+0.2 不等于 0.3？不是电脑算错了，是它根本存不下 0.1",
+    "1 开头的数字占了三成？「本福德定律」能揪出假账，但它不是测谎仪",
+    "试衣间对镜连拍 4 张：一套衣服，只换空出来的那只手",
+    "短上衣露一截腰怎么拍：4 张图拆手机、手和机位",
+    "Meta 新模型能做 30 秒了：为什么 AI 视频越长越容易「崩」"
   ],
   "recentOpenings": [
     "weekly-2026-12-13.md: 这一期挑的四篇文章，主题各不相同：一篇测评给工具调用把关的小模型，一篇是做了一年 coding agent 的复盘，一篇是 GitHub 让 Agent 每天审计其他 Agent 的运行记录，还有一份专挑 AI 生成界面毛病的清单。但放在一起读，结论出奇一致：**Agent 干活的那一环越来越强，真正拉开差距的是「谁来检查它」那一环。** 而且检查这件事本身也有门道。守卫模型会漏、会误杀、会给出自",
+    "science-2026-12-20.md: <!-- category: AI · AI 生成与创作工具 | no: 006 | minutes: 9 --> 12 月 16 日，Meta 发布了视频模型 Muse Video 2 和图片模型 Muse Image 2，开始在 Muse 应用和 Meta 的 API 上线。视频这边最显眼的卖点是：一段最长 30 秒，自带和画面同步的声音。",
+    "science-2026-12-19.md: <!-- category: 数学统计 | no: 005 | minutes: 8 --> 随手拿一份数据：全国各县的人口、上市公司的市值、你家一年的电费单、河流的流域面积。只看每个数的**第一位数字**，1 到 9 各自出现多少次？",
     "science-2026-12-18.md: <!-- category: 科技 · 计算机基础 | no: 004 | minutes: 9 --> 在几乎任何一门编程语言里输入 0.1 + 0.2，得到的都不是 0.3，而是 0.30000000000000004。再问一句「0.1 + 0.2 等于 0.3 吗」，电脑会很干脆地回答：不等于。",
-    "science-2026-12-17.md: <!-- category: 经济 · 博弈 | no: 003 | minutes: 9 --> 抢房时加价加到最后一轮终于拿下，拍卖会上一路举牌把东西收入囊中，公司在竞标里打败所有对手签下大单。赢的那一刻很爽，过几个月一算账，常常发现：好像买贵了。",
-    "science-2026-12-16.md: <!-- category: AI · 大模型原理 | no: 002 | minutes: 9 --> 前两年网上流行过一个测试：问 AI「strawberry 这个单词里有几个字母 r」。正确答案是 3 个，可不少聊天机器人会一本正经地答 2 个，追问几轮还坚持。",
-    "science-2026-12-15.md: <!-- category: 心理学 | no: 001 | minutes: 8 --> 你大概见过这张图：一条曲线先冲上「愚昧之巅」，再跌进「绝望之谷」，最后慢慢爬上「开悟之坡」。配文通常是：越是半桶水，越觉得自己什么都懂。"
+    "science-2026-12-17.md: <!-- category: 经济 · 博弈 | no: 003 | minutes: 9 --> 抢房时加价加到最后一轮终于拿下，拍卖会上一路举牌把东西收入囊中，公司在竞标里打败所有对手签下大单。赢的那一刻很爽，过几个月一算账，常常发现：好像买贵了。"
   ]
 }
