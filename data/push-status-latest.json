@@ -1,42 +1,42 @@
 {
   "ok": true,
-  "runAt": "2026-12-19T23:30:26.437Z",
-  "localDate": "2026-12-20",
+  "runAt": "2026-12-20T23:30:26.700Z",
+  "localDate": "2026-12-21",
   "dryRun": false,
   "results": [
     {
-      "id": "2026-12-20-card-x",
+      "id": "2026-12-21-card-x",
       "type": "card",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "repo": "",
       "attempts": 1,
       "host": "PHQC",
       "status": "pushed",
-      "title": "短上衣露一截腰怎么拍：4 张图拆手机、手和机位",
-      "digest": "挡脸、露脸、趴床、裁脸四种拍法，手机和空着的那只手怎么放，决定露腰穿搭拍出什么氛围。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yy2eAMGE17U9slfF-xJ2awrtgsgqm7Ck2VoBSUAApVQs4",
+      "title": "不露脸也能拍出氛围：4 张图拆裁切和机位",
+      "digest": "对镜挡脸、低机位拉腿、近景看面料、躺拍斜构图，不露脸的自拍靠裁切和机位出氛围。",
+      "media_id": "jqOYw9yOal6xfUxrJP0yy9p5dBwOZ_sMfErPf4loUjm1BOxXmL0kcpFdaeIQh0bY",
       "imageCount": 4,
       "verifyOk": true,
       "verifyIssues": [],
-      "finishedAt": "2026-12-19T23:30:15.503Z",
-      "localDate": "2026-12-20"
+      "finishedAt": "2026-12-20T23:30:15.928Z",
+      "localDate": "2026-12-21"
     },
     {
-      "id": "2026-12-20-science",
+      "id": "2026-12-21-science",
       "type": "science",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "repo": "",
       "attempts": 1,
       "host": "PHQC",
       "status": "pushed",
-      "title": "Meta 新模型能做 30 秒了：为什么 AI 视频越长越容易「崩」",
-      "digest": "AI 视频为什么只有几十秒、越长越崩？从 Meta 新模型说起，拆开时长背后的算力账，再给 4 个少出废片的做法。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yy5mQvN9Qj8c8SvyalXHZvjrsQvrMzwOXfmzcPU8Pzgay",
+      "title": "Mistral 新模型 4220 亿参数只用 5.7%：AI 的「专家混合」是什么",
+      "digest": "大模型为什么分总参数和激活参数？从 Mistral 新模型拆开专家混合：省计算不省显存，附看参数、估内存的 4 个做法。",
+      "media_id": "jqOYw9yOal6xfUxrJP0yy95wgkza_WFpzVKf0UUPTPwOGsBdeR2P626sghNE37g1",
       "imageCount": 3,
       "verifyOk": true,
       "verifyIssues": [],
-      "finishedAt": "2026-12-19T23:30:26.432Z",
-      "localDate": "2026-12-20"
+      "finishedAt": "2026-12-20T23:30:26.697Z",
+      "localDate": "2026-12-21"
     }
   ]
 }
