@@ -1,0 +1,12 @@
+{
+  "id": "2026-12-21-science",
+  "type": "science",
+  "date": "2026-12-21",
+  "markdown": "2026-12-21-science.md",
+  "target": "science-2026-12-21.md",
+  "title": "Mistral 新模型 4220 亿参数只用 5.7%：AI 的「专家混合」是什么",
+  "digest": "大模型为什么分总参数和激活参数？从 Mistral 新模型拆开专家混合：省计算不省显存，附看参数、估内存的 4 个做法。",
+  "assetsDir": "outbox/2026-12-21-science",
+  "cover": "outbox/2026-12-21-science/cover.png",
+  "author": ""
+}

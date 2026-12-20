@@ -53,5 +53,15 @@
     "title": "Meta 新模型能做 30 秒了：为什么 AI 视频越长越容易「崩」",
     "id": "2026-12-20-science",
     "hook": "Meta 12-16 发布 Muse Video 2（单段 4-30 秒）https://petapixel.com/2026/12/17/meta-adds-two-new-image-generation-models-to-its-many-apps/"
+  },
+  {
+    "no": 7,
+    "date": "2026-12-21",
+    "category": "AI · 大模型原理",
+    "track": "AI · 大模型原理",
+    "topic": "专家混合模型（Mixture of Experts, MoE）：总参数与激活参数",
+    "title": "Mistral 新模型 4220 亿参数只用 5.7%：AI 的「专家混合」是什么",
+    "id": "2026-12-21-science",
+    "hook": "Mistral 12-17 发布 Mistral 5 Flash（422.1B 总参数 / 24.1B 激活）https://letsdatascience.com/news/mistral-releases-mistral-5-flash-preview-open-weight-model-w-5cd9bf77"
   }
 ]
