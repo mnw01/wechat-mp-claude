@@ -1,42 +1,42 @@
 {
   "ok": true,
-  "runAt": "2026-12-20T23:30:26.700Z",
-  "localDate": "2026-12-21",
+  "runAt": "2026-12-21T23:30:28.046Z",
+  "localDate": "2026-12-22",
   "dryRun": false,
   "results": [
     {
-      "id": "2026-12-21-card-x",
+      "id": "2026-12-22-card-x",
       "type": "card",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "repo": "",
       "attempts": 1,
       "host": "PHQC",
       "status": "pushed",
-      "title": "不露脸也能拍出氛围：4 张图拆裁切和机位",
-      "digest": "对镜挡脸、低机位拉腿、近景看面料、躺拍斜构图，不露脸的自拍靠裁切和机位出氛围。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yy9p5dBwOZ_sMfErPf4loUjm1BOxXmL0kcpFdaeIQh0bY",
+      "title": "对镜全身照别只会站直：5 张图看光、包和镜框怎么用",
+      "digest": "五张对镜全身照，拆解侧光、拎包、转身、压帽檐和敞开大衣怎么拍，学会给空着的手找事做。",
+      "media_id": "jqOYw9yOal6xfUxrJP0yy7hB_G8rBRpL0sFYl4mlnkBEwa4Fe8YuRu2p275_aMG-",
+      "imageCount": 5,
+      "verifyOk": true,
+      "verifyIssues": [],
+      "finishedAt": "2026-12-21T23:30:16.490Z",
+      "localDate": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-science",
+      "type": "science",
+      "date": "2026-12-22",
+      "repo": "",
+      "attempts": 1,
+      "host": "PHQC",
+      "status": "pushed",
+      "title": "手机怎么塞进 9000mAh 电池的？一加新机背后，是会「膨胀」的硅",
+      "digest": "手机电池为什么突然冲上 9000mAh？拆开硅碳负极：为何存得多、会不会更短命，附选机和养电池的 4 个做法。",
+      "media_id": "jqOYw9yOal6xfUxrJP0yyx3ickYx18isqwdC_cCRvpwIQpqDClJgL7LmUaws08nW",
       "imageCount": 4,
       "verifyOk": true,
       "verifyIssues": [],
-      "finishedAt": "2026-12-20T23:30:15.928Z",
-      "localDate": "2026-12-21"
-    },
-    {
-      "id": "2026-12-21-science",
-      "type": "science",
-      "date": "2026-12-21",
-      "repo": "",
-      "attempts": 1,
-      "host": "PHQC",
-      "status": "pushed",
-      "title": "Mistral 新模型 4220 亿参数只用 5.7%：AI 的「专家混合」是什么",
-      "digest": "大模型为什么分总参数和激活参数？从 Mistral 新模型拆开专家混合：省计算不省显存，附看参数、估内存的 4 个做法。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yy95wgkza_WFpzVKf0UUPTPwOGsBdeR2P626sghNE37g1",
-      "imageCount": 3,
-      "verifyOk": true,
-      "verifyIssues": [],
-      "finishedAt": "2026-12-20T23:30:26.697Z",
-      "localDate": "2026-12-21"
+      "finishedAt": "2026-12-21T23:30:28.042Z",
+      "localDate": "2026-12-22"
     }
   ]
 }
