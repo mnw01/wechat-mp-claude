@@ -73,5 +73,15 @@
     "title": "手机怎么塞进 9000mAh 电池的？一加新机背后，是会「膨胀」的硅",
     "id": "2026-12-22-science",
     "hook": "一加 12-17 发布 Turbo 7 系列（Pro 9000mAh / 标准版 10000mAh）https://www.ithome.com/1/043/720.htm"
+  },
+  {
+    "no": 9,
+    "date": "2026-12-23",
+    "category": "AI · 身边的 AI 应用",
+    "track": "AI · 身边的 AI 应用",
+    "topic": "全双工语音对话（full-duplex speech）：语音活动检测、判停与并行音频流",
+    "title": "AI 语音聊天为什么总抢你话？谷歌新模型背后的「全双工」",
+    "id": "2026-12-23-science",
+    "hook": "谷歌 12-16 发布 Gemini Live Duplex 1（其首个全双工语音模型）https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
   }
 ]

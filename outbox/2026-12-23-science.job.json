@@ -1,0 +1,12 @@
+{
+  "id": "2026-12-23-science",
+  "type": "science",
+  "date": "2026-12-23",
+  "markdown": "2026-12-23-science.md",
+  "target": "science-2026-12-23.md",
+  "title": "AI 语音聊天为什么总抢你话？谷歌新模型背后的「全双工」",
+  "digest": "AI 语音为什么一停顿就抢话、一声「嗯」就闭嘴？讲清全双工怎么边听边说，附 4 个少被打断的办法。",
+  "assetsDir": "outbox/2026-12-23-science",
+  "cover": "outbox/2026-12-23-science/cover.png",
+  "author": ""
+}
