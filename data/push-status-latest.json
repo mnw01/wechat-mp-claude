@@ -1,42 +1,42 @@
 {
   "ok": true,
-  "runAt": "2026-12-21T23:30:28.046Z",
-  "localDate": "2026-12-22",
+  "runAt": "2026-12-22T23:30:28.363Z",
+  "localDate": "2026-12-23",
   "dryRun": false,
   "results": [
     {
-      "id": "2026-12-22-card-x",
+      "id": "2026-12-23-card-x",
       "type": "card",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "repo": "",
       "attempts": 1,
       "host": "PHQC",
       "status": "pushed",
-      "title": "对镜全身照别只会站直：5 张图看光、包和镜框怎么用",
-      "digest": "五张对镜全身照，拆解侧光、拎包、转身、压帽檐和敞开大衣怎么拍，学会给空着的手找事做。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yy7hB_G8rBRpL0sFYl4mlnkBEwa4Fe8YuRu2p275_aMG-",
-      "imageCount": 5,
-      "verifyOk": true,
-      "verifyIssues": [],
-      "finishedAt": "2026-12-21T23:30:16.490Z",
-      "localDate": "2026-12-22"
-    },
-    {
-      "id": "2026-12-22-science",
-      "type": "science",
-      "date": "2026-12-22",
-      "repo": "",
-      "attempts": 1,
-      "host": "PHQC",
-      "status": "pushed",
-      "title": "手机怎么塞进 9000mAh 电池的？一加新机背后，是会「膨胀」的硅",
-      "digest": "手机电池为什么突然冲上 9000mAh？拆开硅碳负极：为何存得多、会不会更短命，附选机和养电池的 4 个做法。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yyx3ickYx18isqwdC_cCRvpwIQpqDClJgL7LmUaws08nW",
+      "title": "背景选对，姿势就省一半：4 个地方教你站哪、坐哪、手放哪",
+      "digest": "窗台、健身房、拱形边框、石材墙，四种背景拆给你看：人站哪、手放哪、衣服选什么颜色才不被背景抢走。",
+      "media_id": "jqOYw9yOal6xfUxrJP0yywBOfKnGJvDGqxjLuDk47X1kaA75EeBZw9M51NVcZrcd",
       "imageCount": 4,
       "verifyOk": true,
       "verifyIssues": [],
-      "finishedAt": "2026-12-21T23:30:28.042Z",
-      "localDate": "2026-12-22"
+      "finishedAt": "2026-12-22T23:30:17.631Z",
+      "localDate": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-science",
+      "type": "science",
+      "date": "2026-12-23",
+      "repo": "",
+      "attempts": 1,
+      "host": "PHQC",
+      "status": "pushed",
+      "title": "AI 语音聊天为什么总抢你话？谷歌新模型背后的「全双工」",
+      "digest": "AI 语音为什么一停顿就抢话、一声「嗯」就闭嘴？讲清全双工怎么边听边说，附 4 个少被打断的办法。",
+      "media_id": "jqOYw9yOal6xfUxrJP0yy7utP6mjmTIHDWBf6UPBACaI0TThYEyhk56TZ-4z4C0t",
+      "imageCount": 3,
+      "verifyOk": true,
+      "verifyIssues": [],
+      "finishedAt": "2026-12-22T23:30:28.360Z",
+      "localDate": "2026-12-23"
     }
   ]
 }
