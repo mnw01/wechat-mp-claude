@@ -1,23 +1,23 @@
 {
   "ok": true,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "source": "github-trending",
   "since": "daily",
   "theme": {
-    "name": "个人提效 / 自动化工具",
+    "name": "AI 应用 / 自动化工具",
     "keywords": [
-      "seo",
-      "marketing",
       "automation",
-      "content",
       "workflow",
-      "scraper",
-      "email",
-      "analytics",
-      "newsletter",
-      "crm"
+      "browser",
+      "memory",
+      "assistant",
+      "ocr",
+      "search",
+      "data",
+      "integration",
+      "llm"
     ],
-    "description": "优先挑普通人自己能上手、能省时间、能改善内容产出或日常工作的项目。"
+    "description": "优先挑普通人能直接用来自动化、整理资料、搜索、处理数据的 AI 应用工具；不默认偏向 Claude Code 生态。"
   },
   "excludedCount": 0,
   "excludedRepos": [],
@@ -33,108 +33,108 @@
   ],
   "candidates": [
     {
+      "repo": "ZhuLinsen/daily_stock_analysis",
+      "desc": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "lang": "Python",
+      "totalStars": 78211,
+      "starsToday": 137,
+      "themeScore": 9,
+      "homepage": "https://dsa.zhulinsen.tech",
+      "pushedAt": "2026-12-21T14:33:34Z",
+      "license": "MIT",
+      "readme": "<div align=\"center\">\n\n# 📈 股票智能分析系统\n\n[![GitHub stars](https://img.shields.io/github/stars/ZhuLinsen/daily_stock_analysis?style=social)](https://github.com/ZhuLinsen/daily_stock_analysis/stargazers)\n[![arXiv](https://img.shields.io/badge/arXiv-2608.26990-b31b1b.svg)](https://arxiv.org/abs/2608.26990)\n[![CI](https://github.com/ZhuLinsen/daily_stock_analysis/actions/workflows/ci.yml/badge.svg)](https://github.com/ZhuLinsen/daily_stock_analysis/actions/workflows/ci.yml)\n[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)\n[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)\n[![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-Ready-2088FF?logo=github-actions&logoColor=white)](https://github.com/features/actions)\n[![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/zhulinsen/daily_stock_analysis)\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/18527?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-18527\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/18527\" alt=\"ZhuLinsen%2Fdaily_stock_analysis | Trendshift\" width=\"250\" height=\"55\"/></a>&nbsp;\n  <a href=\"https://www.star-history.com/zhulinsen/daily_stock_analysis\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star"
+    },
+    {
       "repo": "1jehuang/jcode",
       "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "lang": "Rust",
-      "totalStars": 23047,
-      "starsToday": 180,
+      "totalStars": 23467,
+      "starsToday": 442,
       "themeScore": 6,
       "homepage": "https://jcode.sh",
-      "pushedAt": "2026-12-20T21:01:19Z",
+      "pushedAt": "2026-12-22T01:11:30Z",
       "license": "MIT",
       "readme": "<div align=\"center\">\n\n<p>\n<a href=\"https://trendshift.io/repositories/25042?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-25042\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/25042\" alt=\"1jehuang/jcode | Trendshift\" width=\"250\" height=\"55\"></a>\n</p>\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/brand/jcode-mark-dark.png\">\n  <img src=\"assets/brand/jcode-mark.png\" alt=\"jcode drafted torus logo\" width=\"160\">\n</picture>\n\n# jcode\n\n<p>\n  <strong>High-performance coding agents.</strong><br>\n  Run agents in parallel with one shared background process.\n</p>\n\n[![Last Commit](https://img.shields.io/github/last-commit/1jehuang/jcode/master?style=flat-square&logo=github)](https://github.com/1jehuang/jcode/commits/master)\n[![GitHub Stars](https://img.shields.io/github/stars/1jehuang/jcode?style=flat-square&logo=github)](https://github.com/1jehuang/jcode/stargazers)\n[![GitHub Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2F1jehuang%2Fjcode%2Fmaster%2Fdocs%2Fbadges%2Fdownloads.json&style=flat-square&logo=github)](https://github.com/1jehuang/jcode/releases)\n\n[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/nBe9vGyK9a)\n[![Y Combinator](https://img.shields.io/badge/Y%20Combinator-S26-F26625?style=flat-square&logo=ycombinator&logoColor=white)](https://"
-    },
-    {
-      "repo": "immich-app/immich",
-      "desc": "High performance self-hosted photo and video management solution.",
-      "lang": "TypeScript",
-      "totalStars": 122960,
-      "starsToday": 682,
-      "themeScore": 3,
-      "homepage": "https://immich.app",
-      "pushedAt": "2026-12-20T20:51:38Z",
-      "license": "AGPL-3.0",
-      "readme": "<p align=\"center\"> \n  <br/>\n  <a href=\"https://opensource.org/license/agpl-v3\"><img src=\"https://img.shields.io/badge/License-AGPL_v3-blue.svg?color=3F51B5&style=for-the-badge&label=License&logoColor=000000&labelColor=ececec\" alt=\"License: AGPLv3\"></a>\n  <a href=\"https://discord.immich.app\">\n    <img src=\"https://img.shields.io/discord/979116623879368755.svg?label=Discord&logo=Discord&style=for-the-badge&logoColor=000000&labelColor=ececec\" alt=\"Discord\"/>\n  </a>\n  <br/>\n  <br/>\n</p>\n\n<p align=\"center\">\n  <picture>\n    <img\n      src=\"design/immich-logo-stacked-light.svg\"\n      alt=\"Immich Logo\"\n      width=\"300\"\n    />\n  </picture>\n</p>\n<h3 align=\"center\">High performance self-hosted photo and video management solution</h3>\n<br/>\n<a href=\"https://immich.app\">\n<img src=\"design/immich-screenshots.png\" title=\"Main Screenshot\">\n</a>\n<br/>\n\n<p align=\"center\">\n  <a href=\"readme_i18n/README_ca_ES.md\">Català</a>\n  <a href=\"readme_i18n/README_es_ES.md\">Español</a>\n  <a href=\"readme_i18n/README_fr_FR.md\">Français</a>\n  <a href=\"readme_i18n/README_it_IT.md\">Italiano</a>\n  <a href=\"readme_i18n/README_ja_JP.md\">日本語</a>\n  <a href=\"readme_i18n/README_ko_KR.md\">한국어</a>\n  <a href=\"readme_i18n/README_de_DE.md\">Deutsch</a>\n  <a href=\"readme_i18n/README_nl_NL.md\">Nederlands</a>\n  <a href=\"readme_i18n/README_tr_TR.md\">Türkçe</a>\n  <a href=\"readme_i18n/README_zh_CN.md\">简体中文</a>\n  <a href=\"readme_i18n/README_zh_TW.md\">正體中文</a>\n  <a href=\"readme_i18n/README_uk_UA.md\">Українська</a>\n  <a href=\"readme"
     },
     {
       "repo": "debpalash/VoiceStudio",
       "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.",
       "lang": "Python",
-      "totalStars": 131481,
-      "starsToday": 659,
+      "totalStars": 133272,
+      "starsToday": 1640,
       "themeScore": 3,
       "homepage": "https://voicestudio.sh",
-      "pushedAt": "2026-12-20T16:29:12Z",
+      "pushedAt": "2026-12-22T02:10:17Z",
       "license": "AGPL-3.0",
       "readme": "<div align=\"center\">\n  <h1><sub><img src=\"docs/logo.png\" alt=\"\" width=\"36\" height=\"36\" /></sub> VoiceStudio</h1>\n  <p>\n    <a href=\"https://trendshift.io/repositories/28176?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-28176\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/28176\" alt=\"Trendshift badge showing where VoiceStudio ranks among trending repositories\" width=\"220\" height=\"48\" /></a>\n  </p>\n  <h2>AI voice studio. On your device.</h2>\n  <h3>Clone, design, dub, dictate, transcribe and narrate in 646 languages.</h3>\n  <p>Runs on your laptop, desktop, servers, phone, tablets and more</p>\n  <p>\n    <a href=\"https://voicestudio.sh/?utm_source=github&utm_medium=readme&utm_campaign=project\">Website</a> ·\n    <a href=\"https://github.com/debpalash/VoiceStudio/releases/latest\">Download</a> ·\n    <a href=\"#get-started\">Get started</a> ·\n    <a href=\"#documentation\">Docs</a> ·\n    <a href=\"https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project\">VoiceStudio Pro</a> ·\n    <a href=\"https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project\">VoiceStudio Cloud</a>\n  </p>\n  <!-- README_LANGUAGES_START -->\n  <a id=\"readme-languages\"></a>\n  <p><sub>\n    <strong lang=\"en\">🇬🇧 English</strong> · <a href=\"docs/readme/README_CN.md\" lang=\"zh-CN\">🇨🇳 简体中文</a> · <a href=\"docs/readme/README_JA.md\" lang=\"ja\">🇯🇵 日本語</a> · <a href=\"docs/read"
     },
     {
-      "repo": "google-research/harness2",
-      "desc": "",
+      "repo": "NVIDIA/garak",
+      "desc": "the LLM vulnerability scanner",
       "lang": "Python",
-      "totalStars": 30898,
-      "starsToday": 352,
+      "totalStars": 11966,
+      "starsToday": 678,
       "themeScore": 3,
-      "homepage": "",
-      "pushedAt": "2026-11-02T02:17:27Z",
+      "homepage": "https://discord.gg/uVch4puUCs",
+      "pushedAt": "2026-12-17T23:44:45Z",
       "license": "Apache-2.0",
-      "readme": "<h3 align=\"center\">\n  <img src=\"assets/Harness2-wordmark.png\" alt=\"Harness²\" width=\"360\"><br>\n  Recursive Agent Harnessing for an Open World\n</h3>\n\n<p align=\"center\">\n  <a href=\"https://arxiv.org/pdf/2610.14224\"><img src=\"https://img.shields.io/badge/Paper-arXiv-EA4335?logo=arxiv&logoColor=white\" alt=\"Paper\"></a>\n  <a href=\"https://harness2.github.io\"><img src=\"https://img.shields.io/badge/Website-harness2.github.io-4285F4?logo=googlechrome&logoColor=white\" alt=\"Website\"></a>\n  <a href=\"docs/BENCHMARKS.md\"><img src=\"https://img.shields.io/badge/Docs-Benchmark%20guides-FBBC04\" alt=\"Benchmark guides\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/License-Apache%202.0-34A853\" alt=\"License\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"docs/BENCHMARKS.md#jobbench\">\n    <img src=\"assets/harness2-setup.gif\" alt=\"Install, set up, and run JobBench: uv pip install -e '.[render]', harness2-setup jb, then harness2 --bench jb --k 1 --mode parallel. Click for prerequisites and commands.\" width=\"640\">\n  </a>\n</p>\n\nA **harness** is the system around a model that enables it to act as an agent:\nprompts, tools, memory, skills, orchestration, and more. **Harnessing** is the\nprocess of optimizing that system.\n\nHarness² is a plug-and-play framework for **recursive agent harnessing** in an\nopen world, where agents encounter tasks unseen during harness design. It\nconnects two levels of recursion while keeping model weights fixed:\n\n* **Task-level recursion** refines the execution harness"
+      "readme": "# garak, LLM vulnerability scanner\n\n*Generative AI Red-teaming & Assessment Kit*\n\n`garak` checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and many other weaknesses. If you know `nmap` or `msf` / Metasploit Framework, garak does somewhat similar things.\n\n`garak` works with anything from a bare model to a full application with guardrails and tools around it. It combines static, dynamic, and adaptive probes.\n\n`garak`'s a free tool. We love developing it and are always interested in adding functionality to support applications. \n\n[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)\n[![Tests/Linux](https://github.com/NVIDIA/garak/actions/workflows/test_linux.yml/badge.svg)](https://github.com/NVIDIA/garak/actions/workflows/test_linux.yml)\n[![Tests/Windows](https://github.com/NVIDIA/garak/actions/workflows/test_windows.yml/badge.svg)](https://github.com/NVIDIA/garak/actions/workflows/test_windows.yml)\n[![Tests/OSX](https://github.com/NVIDIA/garak/actions/workflows/test_macos.yml/badge.svg)](https://github.com/NVIDIA/garak/actions/workflows/test_macos.yml)\n[![Documentation Status](https://readthedocs.org/projects/garak/badge/?version=latest)](https://reference.garak.ai/)\n[![arXiv](https://img.shields.io/badge/cs.CL-arXiv%3A2406.11036-b31b1b.svg)]("
     },
     {
-      "repo": "ZigZagBoi1/V14.00-v14.23-Research",
-      "desc": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
-      "lang": "Assembly",
-      "totalStars": 930,
-      "starsToday": 42,
+      "repo": "HuskerMinion/techo5",
+      "desc": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "lang": "Go",
+      "totalStars": 1759,
+      "starsToday": 159,
       "themeScore": 3,
-      "homepage": "http://paypal.me/salwanstudios",
-      "pushedAt": "2026-12-20T19:16:36Z",
-      "license": "NOASSERTION",
-      "readme": "<div align=\"center\">\n\n# PS5 Firmware 14.00 to 14.23 Jailbreak Research\n\n**Open, evidence-graded research toward a tethered PlayStation 5 jailbreak on firmware 14.00 to 14.23.**\n\nWebKit userland exploitation, kernel attack-surface analysis, and a reproducible probe-and-evidence workflow.\n\n[![Firmware](https://img.shields.io/badge/firmware-14.00--14.23-00439C)](findings/state/STATE.md)\n[![Milestone](https://img.shields.io/badge/milestone-100%25-brightgreen)](findings/PROGRESS_AUDIT.md)\n[![Code exec](https://img.shields.io/badge/code%20exec-proven%20on%20retail%2014.00-brightgreen)](findings/state/STATUS.md)\n[![14.00 kernel R/W milestone](https://img.shields.io/badge/14.00%20kernel%20R%2FW%20milestone-100%25-brightgreen)](findings/RETAIL_14_00_KERNEL_RW_2026-12-18.md)\n[![Fat PS5](https://img.shields.io/badge/fat%20PS5%20(CFI--1000)-supported-brightgreen)](#fat-ps5-support)\n[![POCs](https://img.shields.io/badge/proof--of--concept-writeups-informational)](POCs/)\n\n</div>\n\n---\n\n> [!TIP]\n> **New here? Start with the [proof-of-concept writeups in `POCs/`](POCs/) and the [retail 14.00 kernel R/W result](findings/RETAIL_14_00_KERNEL_RW_2026-12-18.md).** Older POCs describe earlier stages and retain their original evidence grades.\n\n## What is in this drop\n\nLegend: **[PROVEN]** demonstrated on a real console, **[ANALYSIS]** designed or decompiled but not yet run on hardware, **[REPORTED]** asserted in notes or external, **[CLOSED]** tested and ruled out.\n\n### Proven on retail hardware\n\n- "
+      "homepage": "",
+      "pushedAt": "2026-12-22T02:20:44Z",
+      "license": "MIT",
+      "readme": "<p align=\"center\">\n  <img src=\"logo/TECHO5_logo.png\" alt=\"TECHO5\" width=\"220\">\n</p>\n\n<h3 align=\"center\">Your Echo, rebuilt. Linux inside, Home Assistant in charge, no Amazon cloud.</h3>\n\n<p align=\"center\">\n  <a href=\"https://github.com/HuskerMinion/techo5/releases/latest\"><img src=\"https://img.shields.io/github/v/release/HuskerMinion/techo5?label=release&color=e9a23b\" alt=\"Latest release\"></a>\n  <img src=\"https://img.shields.io/badge/Linux-Alpine-0D597F?logo=alpinelinux&logoColor=white\" alt=\"Alpine Linux\">\n  <img src=\"https://img.shields.io/badge/Android-none-3a2c22\" alt=\"No Android\">\n  <img src=\"https://img.shields.io/badge/Alexa-none-3a2c22\" alt=\"No Alexa\">\n  <img src=\"https://img.shields.io/badge/Home%20Assistant-ESPHome%20API-41BDF5?logo=homeassistant&logoColor=white\" alt=\"Home Assistant\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-blue\" alt=\"MIT license\"></a>\n  <a href=\"https://buymeacoffee.com/huskerminion\"><img src=\"https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buymeacoffee&logoColor=black\" alt=\"Buy Me a Coffee\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"#what-it-does\">What it does</a> ·\n  <a href=\"#supported-devices\">Devices</a> ·\n  <a href=\"#install\">Install</a> ·\n  <a href=\"#whats-new\">What's new</a> ·\n  <a href=\"#screenshots\">Screenshots</a> ·\n  <a href=\"#stock-vs-techo5\">Stock vs TECHO5</a> ·\n  <a href=\"#made-possible-by\">Credits</a>\n</p>\n\n---\n\n**TECHO5** turns Amazon Echos and a few other smart displays into fast, privat"
+    },
+    {
+      "repo": "scenario-labs/skills",
+      "desc": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "lang": "Python",
+      "totalStars": 5736,
+      "starsToday": 115,
+      "themeScore": 3,
+      "homepage": "https://www.skills.sh/scenario-labs/skills",
+      "pushedAt": "2026-12-20T18:02:05Z",
+      "license": "MIT",
+      "readme": "<p align=\"center\">\n  <a href=\"https://scenario.com\" target=\"_blank\" rel=\"noopener noreferrer\">\n    <img src=\"./resources/scenario-logo.png\" height=\"84\" alt=\"Scenario\" />\n  </a>\n  <br />\n</p>\n<div align=\"center\">\n  <h1>\n    Scenario Agent Skills\n  </h1>\n  <a href=\"https://skills.sh/scenario-labs/skills\">\n    <img alt=\"skills.sh\" src=\"https://skills.sh/b/scenario-labs/skills\" />\n  </a>\n  <a href=\"https://github.com/scenario-labs/skills/releases\">\n    <img alt=\"Latest release\" src=\"https://img.shields.io/github/v/release/scenario-labs/skills\" />\n  </a>\n  <a href=\"https://github.com/scenario-labs/skills/actions/workflows/ci.yml\">\n    <img alt=\"CI\" src=\"https://github.com/scenario-labs/skills/actions/workflows/ci.yml/badge.svg?branch=main\" />\n  </a>\n  <a href=\"https://scorecard.dev/viewer/?uri=github.com/scenario-labs/skills\">\n    <img alt=\"OpenSSF Scorecard\" src=\"https://img.shields.io/ossf-scorecard/github.com/scenario-labs/skills?label=openssf+scorecard&style=flat\" />\n  </a>\n  <a href=\"LICENSE\">\n    <img alt=\"License MIT\" src=\"https://img.shields.io/badge/license-MIT-blue\" />\n  </a>\n  <a href=\"https://mcp.scenario.com/docs\">\n    <img alt=\"MCP documentation\" src=\"https://img.shields.io/badge/documentation-mcp-black.svg\" />\n  </a>\n  <a href=\"https://docs.scenario.com\">\n    <img alt=\"API documentation\" src=\"https://img.shields.io/badge/documentation-api-black.svg\" />\n  </a>\n  <a href=\"https://help.scenario.com\">\n    <img alt=\"App documentation\" src=\"https://img.shields.io/badge/do"
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "lang": "JavaScript",
+      "totalStars": 0,
+      "starsToday": 616,
+      "themeScore": 1
     },
     {
       "repo": "Leonxlnx/cinetic",
       "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "lang": "TypeScript",
-      "totalStars": 6851,
-      "starsToday": 1369,
-      "themeScore": 0,
-      "homepage": "",
-      "pushedAt": "2026-12-19T21:40:49Z",
-      "license": "MIT",
-      "readme": "<h1 align=\"center\">\n  <a href=\"https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.mp4\">\n    <img src=\"https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif\" alt=\"Cinetic v3 · Motion design for coding agents. A wall of moving pictures folds into the Cinetic mark.\" width=\"752\">\n  </a>\n</h1>\n\n<p align=\"center\">\n  <a href=\"https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.mp4\"><b>Watch with sound</b></a> · 60 seconds · 1080p60 ·\n  <a href=\"https://github.com/Leonxlnx/cinetic/blob/media/cinetic-v3-launch.en.vtt\">Captions</a> ·\n  <a href=\"https://github.com/Leonxlnx/cinetic/blob/media/cinetic-v3-launch.credits.md\">Credits</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/sponsors/Leonxlnx\"><img src=\".github/sponsor.svg\" alt=\"Sponsor Leon Lin on GitHub\"></a>\n</p>\n\n**Cinetic v3** is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film **and the code to change it**.\n\nThis one-minute showcase was made with Studio. The clips are examples of films you can make.\n\n<p align=\"center\">\n  <a href=\"#install-studio\">Install Studio</a> ·\n  <a href=\"examples/jump\">Try the edit</a> ·\n  <a href=\"examples/launch\">Study the cut</a> ·\n  <a href=\"docs/studio.md\">Field guide</a>\n</p>\n\n## Install Studio\n\nChoose one installation method. "
-    },
-    {
-      "repo": "google/GNM",
-      "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "lang": "Python",
       "totalStars": 0,
-      "starsToday": 1240,
-      "themeScore": 0
-    },
-    {
-      "repo": "fastrepl/anarlog",
-      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
-      "lang": "Rust",
-      "totalStars": 0,
-      "starsToday": 533,
+      "starsToday": 1926,
       "themeScore": 0
     }
   ],
   "recentTitles": [
-    "0.1+0.2 不等于 0.3？不是电脑算错了，是它根本存不下 0.1",
-    "1 开头的数字占了三成？「本福德定律」能揪出假账，但它不是测谎仪",
     "试衣间对镜连拍 4 张：一套衣服，只换空出来的那只手",
     "短上衣露一截腰怎么拍：4 张图拆手机、手和机位",
     "Meta 新模型能做 30 秒了：为什么 AI 视频越长越容易「崩」",
     "不露脸也能拍出氛围：4 张图拆裁切和机位",
-    "Mistral 新模型 4220 亿参数只用 5.7%：AI 的「专家混合」是什么"
+    "Mistral 新模型 4220 亿参数只用 5.7%：AI 的「专家混合」是什么",
+    "对镜全身照别只会站直：5 张图看光、包和镜框怎么用",
+    "手机怎么塞进 9000mAh 电池的？一加新机背后，是会「膨胀」的硅"
   ],
   "recentOpenings": [
     "weekly-2026-12-13.md: 这一期挑的四篇文章，主题各不相同：一篇测评给工具调用把关的小模型，一篇是做了一年 coding agent 的复盘，一篇是 GitHub 让 Agent 每天审计其他 Agent 的运行记录，还有一份专挑 AI 生成界面毛病的清单。但放在一起读，结论出奇一致：**Agent 干活的那一环越来越强，真正拉开差距的是「谁来检查它」那一环。** 而且检查这件事本身也有门道。守卫模型会漏、会误杀、会给出自",
+    "science-2026-12-22.md: <!-- category: 科技 · 手机与数码 | no: 008 | minutes: 8 --> 12 月 17 日，一加发布 Turbo 7 系列：Pro 版电池 9000mAh，标准版干脆做到 10000mAh。一万毫安时，以前是充电宝的数字，现在装进了手机里。",
     "science-2026-12-21.md: <!-- category: AI · 大模型原理 | no: 007 | minutes: 8 --> 12 月 17 日，法国公司 Mistral 把新一代模型 Mistral 5 Flash 和 Mistral 5 Nano 放上了自家 API，Flash 的权重同时以预览版公开。官方文档里写着两个数字：总参数 4221 亿，激活参数 241 亿。",
     "science-2026-12-20.md: <!-- category: AI · AI 生成与创作工具 | no: 006 | minutes: 9 --> 12 月 16 日，Meta 发布了视频模型 Muse Video 2 和图片模型 Muse Image 2，开始在 Muse 应用和 Meta 的 API 上线。视频这边最显眼的卖点是：一段最长 30 秒，自带和画面同步的声音。",
-    "science-2026-12-19.md: <!-- category: 数学统计 | no: 005 | minutes: 8 --> 随手拿一份数据：全国各县的人口、上市公司的市值、你家一年的电费单、河流的流域面积。只看每个数的**第一位数字**，1 到 9 各自出现多少次？",
-    "science-2026-12-18.md: <!-- category: 科技 · 计算机基础 | no: 004 | minutes: 9 --> 在几乎任何一门编程语言里输入 0.1 + 0.2，得到的都不是 0.3，而是 0.30000000000000004。再问一句「0.1 + 0.2 等于 0.3 吗」，电脑会很干脆地回答：不等于。"
+    "science-2026-12-19.md: <!-- category: 数学统计 | no: 005 | minutes: 8 --> 随手拿一份数据：全国各县的人口、上市公司的市值、你家一年的电费单、河流的流域面积。只看每个数的**第一位数字**，1 到 9 各自出现多少次？"
   ]
 }
