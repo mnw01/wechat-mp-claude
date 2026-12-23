@@ -1,0 +1,81 @@
+{
+ "outDir": "outbox/2026-12-24-science",
+ "figures": [
+  {
+   "name": "fig1-desk",
+   "type": "html",
+   "title": "「空闲」少，不等于不够用",
+   "subtitle": "系统会把用过的内容留在内存里，需要时再腾出来",
+   "foot": "分类依据微软技术博客，略去了占比很小的「已修改」等类别；各块大小为示意 · 本号图解",
+   "html": "<svg width=\"640\" height=\"320\" style=\"font-family:'Noto Sans CJK SC','PingFang SC','DejaVu Sans',sans-serif\"><text x=\"0\" y=\"24\" font-size=\"18\" fill=\"#8C877F\" text-anchor=\"start\">一条内存，分成三块看</text><rect x=\"0\" y=\"44\" width=\"370\" height=\"84\" rx=\"8\" fill=\"#2E4A5C\" /><text x=\"185\" y=\"82\" font-size=\"21\" fill=\"#fff\" text-anchor=\"middle\" font-weight=\"bold\">正在使用</text><text x=\"185\" y=\"110\" font-size=\"16\" fill=\"#fff\" text-anchor=\"middle\">打开的程序和网页</text><rect x=\"376\" y=\"44\" width=\"208\" height=\"84\" rx=\"8\" fill=\"#F3D5CB\" /><text x=\"480\" y=\"82\" font-size=\"21\" fill=\"#C2553A\" text-anchor=\"middle\" font-weight=\"bold\">备用</text><text x=\"480\" y=\"110\" font-size=\"16\" fill=\"#C2553A\" text-anchor=\"middle\">留着，万一还要用</text><rect x=\"590\" y=\"44\" width=\"48\" height=\"84\" rx=\"8\" fill=\"none\" stroke=\"#8C877F\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"614\" y=\"82\" font-size=\"18\" fill=\"#8C877F\" text-anchor=\"middle\">空</text><text x=\"614\" y=\"106\" font-size=\"18\" fill=\"#8C877F\" text-anchor=\"middle\">闲</text><path d=\"M376 144 L376 158 L638 158 L638 144\" fill=\"none\" stroke=\"#C2553A\" stroke-width=\"3\"/><text x=\"507\" y=\"188\" font-size=\"19\" fill=\"#C2553A\" text-anchor=\"middle\" font-weight=\"bold\">这两块合起来，才是「可用」</text><line x1=\"0\" x2=\"640\" y1=\"222\" y2=\"222\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><text x=\"0\" y=\"262\" font-size=\"20\" fill=\"#1F2328\" text-anchor=\"start\" font-weight=\"bold\">只看「空闲」</text><text x=\"200\" y=\"262\" font-size=\"19\" fill=\"#3B3B3B\" text-anchor=\"start\">剩一小条，像是告急</text><text x=\"0\" y=\"304\" font-size=\"20\" fill=\"#C2553A\" text-anchor=\"start\" font-weight=\"bold\">看「可用」</text><text x=\"200\" y=\"304\" font-size=\"19\" fill=\"#3B3B3B\" text-anchor=\"start\">还有不少，随时能让出来</text></svg>"
+  },
+  {
+   "name": "fig2-time",
+   "type": "html",
+   "title": "假如从内存取一次数据要 1 秒",
+   "subtitle": "按同样比例放大，从硬盘取一次要等多久",
+   "foot": "延迟数字来自哈佛 CS61 课程 2018 年讲义，换算和比喻为本号所作；不同型号会有出入",
+   "html": "<svg width=\"640\" height=\"360\" style=\"font-family:'Noto Sans CJK SC','PingFang SC','DejaVu Sans',sans-serif\"><rect x=\"0\" y=\"4\" width=\"640\" height=\"106\" rx=\"8\" fill=\"#fff\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><rect x=\"0\" y=\"4\" width=\"10\" height=\"106\" rx=\"4\" fill=\"#2E4A5C\" /><text x=\"32\" y=\"50\" font-size=\"22\" fill=\"#1F2328\" text-anchor=\"start\" font-weight=\"bold\">内存</text><text x=\"32\" y=\"82\" font-size=\"17\" fill=\"#8C877F\" text-anchor=\"start\">实际 70 纳秒</text><text x=\"616\" y=\"52\" font-size=\"29\" fill=\"#2E4A5C\" text-anchor=\"end\" font-weight=\"bold\">1 秒</text><text x=\"616\" y=\"84\" font-size=\"17\" fill=\"#3B3B3B\" text-anchor=\"end\">像伸手拿桌上的纸</text><rect x=\"0\" y=\"126\" width=\"640\" height=\"106\" rx=\"8\" fill=\"#fff\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><rect x=\"0\" y=\"126\" width=\"10\" height=\"106\" rx=\"4\" fill=\"#C2553A\" /><text x=\"32\" y=\"172\" font-size=\"22\" fill=\"#1F2328\" text-anchor=\"start\" font-weight=\"bold\">固态硬盘</text><text x=\"32\" y=\"204\" font-size=\"17\" fill=\"#8C877F\" text-anchor=\"start\">实际 60 微秒</text><text x=\"616\" y=\"174\" font-size=\"29\" fill=\"#C2553A\" text-anchor=\"end\" font-weight=\"bold\">约 14 分钟</text><text x=\"616\" y=\"206\" font-size=\"17\" fill=\"#3B3B3B\" text-anchor=\"end\">像下楼取一趟快递</text><rect x=\"0\" y=\"248\" width=\"640\" height=\"106\" rx=\"8\" fill=\"#fff\" stroke=\"#E3DDD2\" stroke-width=\"2\"/><rect x=\"0\" y=\"248\" width=\"10\" height=\"106\" rx=\"4\" fill=\"#8C877F\" /><text x=\"32\" y=\"294\" font-size=\"22\" fill=\"#1F2328\" text-anchor=\"start\" font-weight=\"bold\">机械硬盘</text><text x=\"32\" y=\"326\" font-size=\"17\" fill=\"#8C877F\" text-anchor=\"start\">实际 4～13 毫秒</text><text x=\"616\" y=\"296\" font-size=\"29\" fill=\"#8C877F\" text-anchor=\"end\" font-weight=\"bold\">约 16～52 小时</text><text x=\"616\" y=\"328\" font-size=\"17\" fill=\"#3B3B3B\" text-anchor=\"end\">像等一两天的包裹</text></svg>"
+  },
+  {
+   "name": "fig3-cliff",
+   "type": "bars",
+   "title": "只差一点点，也会慢很多",
+   "subtitle": "内存比需要的少多少（横轴）与平均取数耗时（够用时 = 1）",
+   "foot": "本号模拟：4000 份数据，访问频率按 Zipf 分布（指数 1），淘汰最久未用者；共 40 万次访问，前 10 万次预热不计，随机种子 20261224；内存 70 纳秒，固态 60 微秒。未计入压缩和预读，只看趋势",
+   "data": {
+    "series": [
+     "平均耗时倍数"
+    ],
+    "groups": [
+     {
+      "label": "够用",
+      "values": [
+       1
+      ]
+     },
+     {
+      "label": "少 5%",
+      "values": [
+       7.3
+      ]
+     },
+     {
+      "label": "少 10%",
+      "values": [
+       14.7
+      ]
+     },
+     {
+      "label": "少 20%",
+      "values": [
+       31
+      ]
+     },
+     {
+      "label": "少 30%",
+      "values": [
+       49.7
+      ]
+     }
+    ],
+    "max": 60
+   }
+  }
+ ],
+ "cover": {
+  "kicker": "网络与电脑 · No.010",
+  "title": [
+   "内存 80%",
+   "该加吗？"
+  ],
+  "subtitle": [
+   "涨价之后，先分清",
+   "「占用高」和「不够用」"
+  ],
+  "motif": {
+   "type": "html",
+   "html": "<svg width=\"380\" height=\"250\" viewBox=\"0 0 380 250\" style=\"max-height:240px\"><rect x=\"12\" y=\"10\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#2E4A5C\" /><rect x=\"72\" y=\"10\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#2E4A5C\" /><rect x=\"132\" y=\"10\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#2E4A5C\" /><rect x=\"192\" y=\"10\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#2E4A5C\" /><rect x=\"252\" y=\"10\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#2E4A5C\" /><rect x=\"312\" y=\"10\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#2E4A5C\" /><rect x=\"12\" y=\"70\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#2E4A5C\" /><rect x=\"72\" y=\"70\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#2E4A5C\" /><rect x=\"132\" y=\"70\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#2E4A5C\" /><rect x=\"192\" y=\"70\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#2E4A5C\" /><rect x=\"252\" y=\"70\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#2E4A5C\" /><rect x=\"312\" y=\"70\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#2E4A5C\" /><rect x=\"12\" y=\"130\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#2E4A5C\" /><rect x=\"72\" y=\"130\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#2E4A5C\" /><rect x=\"132\" y=\"130\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#2E4A5C\" /><rect x=\"192\" y=\"130\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#C2553A\" /><rect x=\"252\" y=\"130\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#C2553A\" /><rect x=\"312\" y=\"130\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#C2553A\" /><rect x=\"12\" y=\"190\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#C2553A\" /><rect x=\"72\" y=\"190\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#C2553A\" /><rect x=\"132\" y=\"190\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#C2553A\" /><rect x=\"192\" y=\"190\" width=\"50\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"#8C877F\" stroke-width=\"3\" stroke-dasharray=\"7 6\"/><rect x=\"252\" y=\"190\" width=\"50\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"#8C877F\" stroke-width=\"3\" stroke-dasharray=\"7 6\"/><rect x=\"312\" y=\"190\" width=\"50\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"#8C877F\" stroke-width=\"3\" stroke-dasharray=\"7 6\"/></svg>"
+  }
+ }
+}

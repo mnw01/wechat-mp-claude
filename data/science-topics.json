@@ -83,5 +83,15 @@
     "title": "AI 语音聊天为什么总抢你话？谷歌新模型背后的「全双工」",
     "id": "2026-12-23-science",
     "hook": "谷歌 12-16 发布 Gemini Live Duplex 1（其首个全双工语音模型）https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+  },
+  {
+    "no": 10,
+    "date": "2026-12-24",
+    "category": "科技 · 网络、电脑与安全",
+    "track": "科技 · 网络、电脑与安全",
+    "topic": "内存管理：备用缓存、内存压缩与页面文件（内存不足时的性能悬崖）",
+    "title": "内存涨价了，先别急着加：电脑内存占用 80%，到底算不算不够用",
+    "id": "2026-12-24-science",
+    "hook": "内存涨价（快科技 12-18 走访）https://finance.sina.com.cn/tech/roll/2026-12-18/doc-inkephqs6046595.shtml ；Edge 12-16 宣布标签页 15 分钟即休眠 https://blogs.windows.com/msedgedev/2026/12/16/edge-makes-the-most-of-your-memory-with-improved-sleeping-tabs/"
   }
 ]
