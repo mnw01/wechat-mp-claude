@@ -1,42 +1,42 @@
 {
   "ok": true,
-  "runAt": "2026-12-22T23:30:28.363Z",
-  "localDate": "2026-12-23",
+  "runAt": "2026-12-23T23:30:30.051Z",
+  "localDate": "2026-12-24",
   "dryRun": false,
   "results": [
     {
-      "id": "2026-12-23-card-x",
+      "id": "2026-12-24-card-x",
       "type": "card",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "repo": "",
       "attempts": 1,
       "host": "PHQC",
       "status": "pushed",
-      "title": "背景选对，姿势就省一半：4 个地方教你站哪、坐哪、手放哪",
-      "digest": "窗台、健身房、拱形边框、石材墙，四种背景拆给你看：人站哪、手放哪、衣服选什么颜色才不被背景抢走。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yywBOfKnGJvDGqxjLuDk47X1kaA75EeBZw9M51NVcZrcd",
-      "imageCount": 4,
+      "title": "光线一变，站法就要跟着变：树荫、沙滩、白墙、健身房 5 张图拆解",
+      "digest": "树荫、傍晚沙滩、白墙、健身房顶灯，四种光线拆成 5 个站法：脸朝哪边、手放哪里、画面留多少空。",
+      "media_id": "jqOYw9yOal6xfUxrJP0yywLzVZTWd99XY7Fh6THaOO_Qo-j4kXGZrjweVRl3Fr0s",
+      "imageCount": 5,
       "verifyOk": true,
       "verifyIssues": [],
-      "finishedAt": "2026-12-22T23:30:17.631Z",
-      "localDate": "2026-12-23"
+      "finishedAt": "2026-12-23T23:30:18.619Z",
+      "localDate": "2026-12-24"
     },
     {
-      "id": "2026-12-23-science",
+      "id": "2026-12-24-science",
       "type": "science",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "repo": "",
       "attempts": 1,
       "host": "PHQC",
       "status": "pushed",
-      "title": "AI 语音聊天为什么总抢你话？谷歌新模型背后的「全双工」",
-      "digest": "AI 语音为什么一停顿就抢话、一声「嗯」就闭嘴？讲清全双工怎么边听边说，附 4 个少被打断的办法。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yy7utP6mjmTIHDWBf6UPBACaI0TThYEyhk56TZ-4z4C0t",
+      "title": "内存涨价了，先别急着加：电脑内存占用 80%，到底算不算不够用",
+      "digest": "内存涨价，先别急着加。讲清占用高和不够用的区别、电脑为什么会突然变卡，附 4 个先省钱再花钱的判断办法。",
+      "media_id": "jqOYw9yOal6xfUxrJP0yy6l_NbBv5kkWpTMGz5YcTceVD_UStMSUeOCnm_oYPFsY",
       "imageCount": 3,
       "verifyOk": true,
       "verifyIssues": [],
-      "finishedAt": "2026-12-22T23:30:28.360Z",
-      "localDate": "2026-12-23"
+      "finishedAt": "2026-12-23T23:30:30.046Z",
+      "localDate": "2026-12-24"
     }
   ]
 }
