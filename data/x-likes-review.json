@@ -2056,5 +2056,25 @@
     "status": "rejected",
     "reason": "minor",
     "at": "2026-12-24"
+  },
+  "2026-12-24/2135346320810586572-1.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-24"
+  },
+  "2026-12-24/2135446399395500387-1.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-24"
+  },
+  "2026-12-24/2135615995448598770-1.jpg": {
+    "status": "rejected",
+    "reason": "minor",
+    "at": "2026-12-24"
+  },
+  "2026-12-24/2135615995448598770-2.jpg": {
+    "status": "rejected",
+    "reason": "minor",
+    "at": "2026-12-24"
   }
 }
