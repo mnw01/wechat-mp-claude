@@ -93,5 +93,15 @@
     "title": "内存涨价了，先别急着加：电脑内存占用 80%，到底算不算不够用",
     "id": "2026-12-24-science",
     "hook": "内存涨价（快科技 12-18 走访）https://finance.sina.com.cn/tech/roll/2026-12-18/doc-inkephqs6046595.shtml ；Edge 12-16 宣布标签页 15 分钟即休眠 https://blogs.windows.com/msedgedev/2026/12/16/edge-makes-the-most-of-your-memory-with-improved-sleeping-tabs/"
+  },
+  {
+    "no": 11,
+    "date": "2026-12-25",
+    "category": "AI · 用好 AI 的原理",
+    "track": "AI · 用好 AI 的原理",
+    "topic": "提示注入（prompt injection）：指令与资料不分、动作审查与「致命三件套」",
+    "title": "让 AI 帮你看邮件，它可能听了陌生人的话：谷歌为什么给 AI 配「审查员」",
+    "id": "2026-12-25-science",
+    "hook": "谷歌 DeepMind 12-21 公布 AI 智能体动作审查（security oversight agent） https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
   }
 ]
