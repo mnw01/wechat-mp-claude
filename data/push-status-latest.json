@@ -1,42 +1,42 @@
 {
   "ok": true,
-  "runAt": "2026-12-23T23:30:30.051Z",
-  "localDate": "2026-12-24",
+  "runAt": "2026-12-24T23:30:37.559Z",
+  "localDate": "2026-12-25",
   "dryRun": false,
   "results": [
     {
-      "id": "2026-12-24-card-x",
+      "id": "2026-12-25-card-x",
       "type": "card",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "repo": "",
       "attempts": 1,
       "host": "PHQC",
       "status": "pushed",
-      "title": "光线一变，站法就要跟着变：树荫、沙滩、白墙、健身房 5 张图拆解",
-      "digest": "树荫、傍晚沙滩、白墙、健身房顶灯，四种光线拆成 5 个站法：脸朝哪边、手放哪里、画面留多少空。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yywLzVZTWd99XY7Fh6THaOO_Qo-j4kXGZrjweVRl3Fr0s",
-      "imageCount": 5,
+      "title": "给手找个落点，姿势就不僵：镜前、超市、健身房、泳池 4 个示范",
+      "digest": "手不知道放哪，就找个支点：扶胯侧、推购物车、贴腿侧、搭池沿，4 张图拆清手位、站法和光线。",
+      "media_id": "jqOYw9yOal6xfUxrJP0yy8X_L90zDiZGvoJ-9HVX1zaJYEK_xfGigLFnCq7m1Hrg",
+      "imageCount": 4,
       "verifyOk": true,
       "verifyIssues": [],
-      "finishedAt": "2026-12-23T23:30:18.619Z",
-      "localDate": "2026-12-24"
+      "finishedAt": "2026-12-24T23:30:27.106Z",
+      "localDate": "2026-12-25"
     },
     {
-      "id": "2026-12-24-science",
+      "id": "2026-12-25-science",
       "type": "science",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "repo": "",
       "attempts": 1,
       "host": "PHQC",
       "status": "pushed",
-      "title": "内存涨价了，先别急着加：电脑内存占用 80%，到底算不算不够用",
-      "digest": "内存涨价，先别急着加。讲清占用高和不够用的区别、电脑为什么会突然变卡，附 4 个先省钱再花钱的判断办法。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yy6l_NbBv5kkWpTMGz5YcTceVD_UStMSUeOCnm_oYPFsY",
+      "title": "让 AI 帮你看邮件，它可能听了陌生人的话：谷歌为什么给 AI 配「审查员」",
+      "digest": "一封邮件就能让 AI 替你发辞职信？讲清「提示注入」怎么骗过 AI、新防护为何挡不全，附 4 个授权前的做法。",
+      "media_id": "jqOYw9yOal6xfUxrJP0yy2CFsM7bp14HlNdshdefq1s7seT1JBDDk8KymX-_uzI5",
       "imageCount": 3,
       "verifyOk": true,
       "verifyIssues": [],
-      "finishedAt": "2026-12-23T23:30:30.046Z",
-      "localDate": "2026-12-24"
+      "finishedAt": "2026-12-24T23:30:37.554Z",
+      "localDate": "2026-12-25"
     }
   ]
 }
