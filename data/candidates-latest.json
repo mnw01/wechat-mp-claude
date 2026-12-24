@@ -1,23 +1,23 @@
 {
   "ok": true,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "github-trending",
   "since": "daily",
   "theme": {
-    "name": "开发提效 / 编程工具",
+    "name": "内容生产 / 媒体工具",
     "keywords": [
-      "developer",
-      "debug",
-      "code",
-      "test",
-      "review",
-      "cli",
-      "sdk",
-      "terminal",
-      "editor",
-      "git"
+      "video",
+      "screen",
+      "record",
+      "audio",
+      "podcast",
+      "markdown",
+      "document",
+      "pdf",
+      "image",
+      "design"
     ],
-    "description": "优先挑通用开发提效工具，避免连续写同一类 AI 编码助手生态。"
+    "description": "优先挑录屏、视频、文档、图片、音频等内容生产相关项目。"
   },
   "excludedCount": 0,
   "excludedRepos": [],
@@ -33,108 +33,108 @@
   ],
   "candidates": [
     {
+      "repo": "ruvnet/RuView",
+      "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "lang": "Rust",
+      "totalStars": 110072,
+      "starsToday": 649,
+      "themeScore": 6,
+      "homepage": "https://cognitum.one",
+      "pushedAt": "2026-12-24T00:21:57Z",
+      "license": "MIT",
+      "readme": "# π RuView\n\n<p align=\"center\">\n  <a href=\"https://cognitum.one/seed\">\n    <img src=\"assets/ruview-hero-h3-v3.gif\" alt=\"RuView - WiFi DensePose — animated visualization of real-time pose estimation, breathing, and heart-rate sensing through WiFi\" width=\"100%\">\n  </a>\n</p>\n\n[![RuView: spaces become signals, with an animated conceptual RF field](assets/readme/hero-spatial-v6.svg)](docs/user-guide.md)\n\n<table>\n<tr>\n<td align=\"center\" width=\"33%\"><a href=\"docs/user-guide.md\"><img src=\"assets/readme/nav-start-spatial-v4.svg\" width=\"180\" alt=\"Start here\" /></a><br/><a href=\"docs/user-guide.md\">Start here</a></td>\n<td align=\"center\" width=\"33%\"><a href=\"firmware/esp32-csi-node/README.md\"><img src=\"assets/readme/nav-hardware-spatial-v4.svg\" width=\"180\" alt=\"Hardware\" /></a><br/><a href=\"firmware/esp32-csi-node/README.md\">Hardware</a></td>\n<td align=\"center\" width=\"33%\"><a href=\"https://huggingface.co/ruvnet/wifi-densepose-pretrained\"><img src=\"assets/readme/nav-models-spatial-v4.svg\" width=\"180\" alt=\"Models\" /></a><br/><a href=\"https://huggingface.co/ruvnet/wifi-densepose-pretrained\">Models</a></td>\n</tr>\n<tr>\n<td align=\"center\" width=\"33%\"><a href=\"harness/ruview/README.md\"><img src=\"assets/readme/nav-agents-spatial-v4.svg\" width=\"180\" alt=\"AI toolkit\" /></a><br/><a href=\"harness/ruview/README.md\">AI toolkit</a></td>\n<td align=\"center\" width=\"33%\"><a href=\"docs/integrations/home-assistant.md\"><img src=\"assets/readme/nav-home-spatial-v4.svg\" width=\"180\" alt=\"Smart home\" /></a><br/><a "
+    },
+    {
       "repo": "NVIDIA/NOCA",
       "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "lang": "Python",
-      "totalStars": 8835,
-      "starsToday": 2518,
-      "themeScore": 9,
+      "totalStars": 11202,
+      "starsToday": 2957,
+      "themeScore": 3,
       "homepage": "https://docs.nvidia.com/noca/docs/overview",
-      "pushedAt": "2026-12-23T01:14:34Z",
+      "pushedAt": "2026-12-23T04:48:08Z",
       "license": "Apache-2.0",
       "readme": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/readme/noca-dark.svg\">\n    <img src=\"docs/readme/noca-light.svg\" width=\"820\" alt=\"NVIDIA-Labs Open Computer Agent (NOCA)\">\n  </picture>\n</p>\n\n<h3 align=\"center\">Run AI agents across multiple desktops from one terminal.</h3>\n\n<p align=\"center\">\n  <a href=\"https://github.com/NVIDIA\"><img src=\"docs/readme/nvidia.svg\" alt=\"NVIDIA\"></a>\n  <a href=\"https://arxiv.org/abs/2612.29645\"><img src=\"docs/readme/arxiv.svg\" alt=\"arXiv 2612.29645\"></a>\n  <a href=\"https://arxiv.org/pdf/2612.29645\"><img src=\"docs/readme/paper.svg\" alt=\"NOCA paper (PDF)\"></a>\n  <a href=\"https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope\"><img src=\"docs/readme/blog.svg\" alt=\"Blog NVIDIA\"></a>\n  <a href=\"LICENSE\"><img src=\"docs/readme/license.svg\" alt=\"License: Apache 2.0\"></a>\n</p>\n\n<p align=\"center\">\n  <strong>\n  <a href=\"https://nvidia-noca.docs.buildwithfern.com/noca/docs/overview\">Docs</a> &nbsp;·&nbsp;\n  <a href=\"https://nvidia-noca.docs.buildwithfern.com/noca/docs/quickstart\">Quick Start</a> &nbsp;·&nbsp;\n  <a href=\"docs/cli/README.md\">CLI Reference</a> &nbsp;·&nbsp;\n  <a href=\"examples/demos/README.md\">Examples</a> &nbsp;·&nbsp;\n  <a href=\"https://arxiv.org/abs/2612.29645\">Paper</a> &nbsp;·&nbsp;\n  <a href=\"https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope\">Blog</a> &nbsp;·&nbsp;\n  <a href=\"SECURITY.md\">Security</a>\n  </str"
     },
     {
-      "repo": "hacksider/Deep-Live-Cam",
-      "desc": "real time face swap and one-click video deepfake with only a single image",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "lang": "Python",
-      "totalStars": 100677,
-      "starsToday": 417,
-      "themeScore": 6,
-      "homepage": "https://deeplivecam.net/",
-      "pushedAt": "2026-12-20T02:03:05Z",
-      "license": "AGPL-3.0",
-      "readme": "<h1 align=\"center\">Deep-Live-Cam 2.2</h1>\n\n<p align=\"center\">\n  Real-time face swap and video deepfake with a single click and only a single image.\n</p>\n\n<p align=\"center\">\n<a href=\"https://trendshift.io/repositories/11395\" target=\"_blank\"><img src=\"https://trendshift.io/api/badge/repositories/11395\" alt=\"hacksider%2FDeep-Live-Cam | Trendshift\" style=\"width: 250px; height: 55px;\" width=\"250\" height=\"55\"/></a>\n</p>\n\n<p align=\"center\">\n  <img src=\"media/demo.gif\" alt=\"Demo GIF\" width=\"800\">\n</p>\n\n##  Disclaimer\n\nThis deepfake software is designed to be a productive tool for the AI-generated media industry. It can assist artists in animating custom characters, creating engaging content, and even using models for clothing design.\n\nWe are aware of the potential for unethical applications and are committed to preventative measures. A built-in check prevents the program from processing inappropriate media (nudity, graphic content, sensitive material like war footage, etc.). We will continue to develop this project responsibly, adhering to the law and ethics. We may shut down the project or add watermarks if legally required.\n\n- Ethical Use: Users are expected to use this software responsibly and legally. If using a real person's face, obtain their consent and clearly label any output as a deepfake when sharing online.\n\n- Content Restrictions: The software includes built-in checks to prevent processing inappropriate media, such as nudity, graphic content, or sensitive material.\n\n- Le"
-    },
-    {
-      "repo": "1jehuang/jcode",
-      "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "lang": "Rust",
-      "totalStars": 23750,
-      "starsToday": 338,
-      "themeScore": 6,
-      "homepage": "https://jcode.sh",
-      "pushedAt": "2026-12-23T00:51:14Z",
+      "totalStars": 168569,
+      "starsToday": 1249,
+      "themeScore": 3,
+      "homepage": "https://www.uupm.cc/",
+      "pushedAt": "2026-12-23T16:04:40Z",
       "license": "MIT",
-      "readme": "<div align=\"center\">\n\n<p>\n<a href=\"https://trendshift.io/repositories/25042?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-25042\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/25042\" alt=\"1jehuang/jcode | Trendshift\" width=\"250\" height=\"55\"></a>\n</p>\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/brand/jcode-mark-dark.png\">\n  <img src=\"assets/brand/jcode-mark.png\" alt=\"jcode drafted torus logo\" width=\"160\">\n</picture>\n\n# jcode\n\n<p>\n  <strong>High-performance coding agents.</strong><br>\n  Run agents in parallel with one shared background process.\n</p>\n\n[![Last Commit](https://img.shields.io/github/last-commit/1jehuang/jcode/master?style=flat-square&logo=github)](https://github.com/1jehuang/jcode/commits/master)\n[![GitHub Stars](https://img.shields.io/github/stars/1jehuang/jcode?style=flat-square&logo=github)](https://github.com/1jehuang/jcode/stargazers)\n[![GitHub Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2F1jehuang%2Fjcode%2Fmaster%2Fdocs%2Fbadges%2Fdownloads.json&style=flat-square&logo=github)](https://github.com/1jehuang/jcode/releases)\n\n[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/nBe9vGyK9a)\n[![Y Combinator](https://img.shields.io/badge/Y%20Combinator-S26-F26625?style=flat-square&logo=ycombinator&logoColor=white)](https://"
+      "readme": "# [UI UX Pro Max](https://uupm.cc)\n\n<p align=\"center\">\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.az.md\">🇦🇿 Azərbaycanca</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ar.md\">🇸🇦 العربية</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.id.md\">🇮🇩 Bahasa Indonesia</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ja.md\">🇯🇵 日本語</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ko.md\">🇰🇷 한국어</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.vi.md\">🇻🇳 Tiếng Việt</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.zh.md\">🇨🇳 简体中文</a> |\n  <a href=\"README.zh-Hant.md\">🇭🇰 繁體中文</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.md\">🇺🇸 English</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.uk.md\">🇺🇦 Українська</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.fr.md\">🇫🇷 Français</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.fa.md\">🇮🇷 فارسی</a> |\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.tr.md\">🇹🇷 Türkçe</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/nextlevelbuilder/ui-ux"
     },
     {
       "repo": "earendil-works/pi",
       "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "lang": "TypeScript",
-      "totalStars": 128551,
-      "starsToday": 321,
-      "themeScore": 6,
+      "totalStars": 128983,
+      "starsToday": 526,
+      "themeScore": 3,
       "homepage": "",
-      "pushedAt": "2026-12-23T01:19:05Z",
+      "pushedAt": "2026-12-23T23:36:24Z",
       "license": "MIT",
       "readme": "<p align=\"center\">\n  <a href=\"https://pi.dev\">\n    <img alt=\"pi logo\" src=\"https://pi.dev/logo-auto.svg\" width=\"128\">\n  </a>\n</p>\n<p align=\"center\">\n  <a href=\"https://discord.com/invite/3cU7Bz4UPx\"><img alt=\"Discord\" src=\"https://img.shields.io/badge/discord-community-5865F2?style=flat-square&logo=discord&logoColor=white\" /></a>\n  <a href=\"https://www.npmjs.com/package/@earendil-works/pi-coding-agent\"><img alt=\"npm\" src=\"https://img.shields.io/npm/v/@earendil-works/pi-coding-agent?style=flat-square\" /></a>\n</p>\n\n> New issues and PRs from new contributors are auto-closed by default. Maintainers review auto-closed issues daily. See [CONTRIBUTING.md](CONTRIBUTING.md).\n\n# Pi\n\nPi is a minimal, extensible agent harness that you can make your own.\n\nAdapt Pi to your workflows, not the other way around. Customize Pi with [extensions](packages/coding-agent/docs/extensions.md), [skills](packages/coding-agent/docs/skills.md), [prompt templates](packages/coding-agent/docs/prompt-templates.md), and [themes](packages/coding-agent/docs/themes.md). Bundle them as [Pi packages](packages/coding-agent/docs/packages.md) and share via npm or git.\n\nPi ships with powerful defaults but skips features like sub-agents and plan mode. Ask Pi to build what you want, or install a package that does it your way.\n\nUse Pi [interactively](packages/coding-agent/docs/usage.md), automate it in [print or JSON mode](packages/coding-agent/docs/cli.md), control it over [RPC](packages/coding-agent/docs/rpc.md), or bui"
     },
     {
-      "repo": "Leonxlnx/cinetic",
-      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "repo": "n8n-io/n8n",
+      "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "lang": "TypeScript",
-      "totalStars": 10467,
-      "starsToday": 1949,
+      "totalStars": 215145,
+      "starsToday": 139,
       "themeScore": 3,
-      "homepage": "",
-      "pushedAt": "2026-12-19T21:40:49Z",
+      "homepage": "https://n8n.io",
+      "pushedAt": "2026-12-24T00:53:59Z",
+      "license": "NOASSERTION",
+      "readme": "![Banner image](https://raw.githubusercontent.com/n8n-io/n8n/master/assets/readme-banner.jpg)\n\n# n8n – The Platform for AI Agents and Workflow Automation\n\nFair-code platform to build and deploy AI agents and workflows. Combine a visual canvas with custom code, run it self-hosted or in the [cloud](https://app.n8n.cloud/login), and connect to 1500+ integrations. AI automation you can trust with real work, from prototype to production.\n\n![n8n.io - Screenshot](https://raw.githubusercontent.com/n8n-io/n8n/master/assets/n8n-screenshot-readme.png)\n\n## Key Capabilities\n\n- **AI-Native Automation Platform**: Build and operationalize AI workflows and multi-step agents using your own data, models, and tools\n- **Model Flexibility, No Lock-In**: Connect to OpenAI, Anthropic, Google, or open-source models and switch providers without changing your architecture\n- **From Prototype to Production**: Design multi-step AI workflows with logic, tool use, human approvals, and full observability\n- **Code When You Need It**: Combine visual building with JavaScript, Python, and npm packages for advanced AI workflows\n- **Enterprise-Ready AI**: Self-host or deploy securely with role-based access, audit trails, and support for sensitive data\n- **Leverage What Already Exists**: 1500+ integrations and 9,000+ workflow [templates](https://n8n.io/workflows) to connect AI with your existing systems\n\n## Quick Start\n\nTry n8n instantly with our install script (requires [Docker](https://www.docker.com/)):\n\n```sh\nc"
+    },
+    {
+      "repo": "electron/electron",
+      "desc": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "lang": "C++",
+      "totalStars": 124516,
+      "starsToday": 17,
+      "themeScore": 3,
+      "homepage": "https://electronjs.org",
+      "pushedAt": "2026-12-23T13:51:11Z",
       "license": "MIT",
-      "readme": "<h1 align=\"center\">\n  <a href=\"https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.mp4\">\n    <img src=\"https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif\" alt=\"Cinetic v3 · Motion design for coding agents. A wall of moving pictures folds into the Cinetic mark.\" width=\"752\">\n  </a>\n</h1>\n\n<p align=\"center\">\n  <a href=\"https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.mp4\"><b>Watch with sound</b></a> · 60 seconds · 1080p60 ·\n  <a href=\"https://github.com/Leonxlnx/cinetic/blob/media/cinetic-v3-launch.en.vtt\">Captions</a> ·\n  <a href=\"https://github.com/Leonxlnx/cinetic/blob/media/cinetic-v3-launch.credits.md\">Credits</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/sponsors/Leonxlnx\"><img src=\".github/sponsor.svg\" alt=\"Sponsor Leon Lin on GitHub\"></a>\n</p>\n\n**Cinetic v3** is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film **and the code to change it**.\n\nThis one-minute showcase was made with Studio. The clips are examples of films you can make.\n\n<p align=\"center\">\n  <a href=\"#install-studio\">Install Studio</a> ·\n  <a href=\"examples/jump\">Try the edit</a> ·\n  <a href=\"examples/launch\">Study the cut</a> ·\n  <a href=\"docs/studio.md\">Field guide</a>\n</p>\n\n## Install Studio\n\nChoose one installation method. "
+      "readme": "[![Electron Logo](https://electronjs.org/images/electron-logo.svg)](https://electronjs.org)\n\n[![GitHub Actions Build Status](https://github.com/electron/electron/actions/workflows/build.yml/badge.svg)](https://github.com/electron/electron/actions/workflows/build.yml)\n\n:memo: Available Translations: 🇨🇳 🇧🇷 🇪🇸 🇯🇵 🇷🇺 🇫🇷 🇺🇸 🇩🇪.\nView these docs in other languages on our [Crowdin](https://crowdin.com/project/electron) project.\n\nThe Electron framework lets you write cross-platform desktop applications\nusing JavaScript, HTML and CSS. It is based on [Node.js](https://nodejs.org/) and\n[Chromium](https://www.chromium.org) and is used by the\n[Visual Studio Code](https://github.com/Microsoft/vscode/) and many other [apps](https://electronjs.org/apps).\n\nFollow [@electronjs](https://twitter.com/electronjs) on Twitter for important\nannouncements.\n\nThis project adheres to the Contributor Covenant\n[code of conduct](https://github.com/electron/electron/tree/main/CODE_OF_CONDUCT.md).\nBy participating, you are expected to uphold this code. Please report unacceptable\nbehavior to [coc@electronjs.org](mailto:coc@electronjs.org).\n\n## Installation\n\nTo install prebuilt Electron binaries, use [`npm`](https://docs.npmjs.com/).\nThe preferred method is to install Electron as a development dependency in your\napp:\n\n```sh\nnpm install electron --save-dev\n```\n\nFor more installation options and troubleshooting tips, see\n[installation](docs/tutorial/installation.md). For info on how to manage Elect"
     },
     {
-      "repo": "openhackai/OpenHack",
-      "desc": "The #1 Open Source Pentest Harness",
-      "lang": "TypeScript",
-      "totalStars": 5022,
-      "starsToday": 1089,
-      "themeScore": 3,
-      "homepage": "https://openhack.com",
-      "pushedAt": "2026-12-22T22:29:38Z",
-      "license": "AGPL-3.0",
-      "readme": "# OpenHack\n\n<p align=\"center\">\n <a href=\"https://www.star-history.com/openhackai/openhack\">\n  <picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=openhackai/OpenHack&type=rank&theme=dark\" /><source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/badge?repo=openhackai/OpenHack&type=rank\" /><img alt=\"Star History Rank\" src=\"https://api.star-history.com/badge?repo=openhackai/OpenHack&type=rank\" /></picture> <picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=openhackai/OpenHack&type=trending&theme=dark\" /><source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/badge?repo=openhackai/OpenHack&type=trending\" /><img alt=\"GitHub Trending Repository of the Day\" src=\"https://api.star-history.com/badge?repo=openhackai/OpenHack&type=trending\" /></picture>\n </a>\n</p>\n\nOpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your terminal.\n\n![OpenHack v2 demo showing onboarding, scanning, and reviewing findings](docs/assets/openhack-v2-demo.gif)\n\nOpenHack does two things:\n\n- **Source scans** map your codebase, assign focused source reviews, challenge each candidate finding, and judge the evidence. A confirmed finding comes with a proof of concept to run yourself.\n- **Pente"
+      "repo": "mrdoob/three.js",
+      "desc": "JavaScript 3D Library.",
+      "lang": "JavaScript",
+      "totalStars": 0,
+      "starsToday": 150,
+      "themeScore": 0
     },
     {
-      "repo": "google-research/harness2",
-      "desc": "",
+      "repo": "vllm-project/vllm",
+      "desc": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "lang": "Python",
       "totalStars": 0,
-      "starsToday": 510,
-      "themeScore": 3
-    },
-    {
-      "repo": "Jakubantalik/transitions.dev",
-      "desc": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
-      "lang": "HTML",
-      "totalStars": 0,
-      "starsToday": 127,
-      "themeScore": 3
+      "starsToday": 55,
+      "themeScore": 0
     }
   ],
   "recentTitles": [
-    "Meta 新模型能做 30 秒了：为什么 AI 视频越长越容易「崩」",
-    "不露脸也能拍出氛围：4 张图拆裁切和机位",
     "Mistral 新模型 4220 亿参数只用 5.7%：AI 的「专家混合」是什么",
     "对镜全身照别只会站直：5 张图看光、包和镜框怎么用",
     "手机怎么塞进 9000mAh 电池的？一加新机背后，是会「膨胀」的硅",
     "背景选对，姿势就省一半：4 个地方教你站哪、坐哪、手放哪",
-    "AI 语音聊天为什么总抢你话？谷歌新模型背后的「全双工」"
+    "AI 语音聊天为什么总抢你话？谷歌新模型背后的「全双工」",
+    "光线一变，站法就要跟着变：树荫、沙滩、白墙、健身房 5 张图拆解",
+    "内存涨价了，先别急着加：电脑内存占用 80%，到底算不算不够用"
   ],
   "recentOpenings": [
     "weekly-2026-12-13.md: 这一期挑的四篇文章，主题各不相同：一篇测评给工具调用把关的小模型，一篇是做了一年 coding agent 的复盘，一篇是 GitHub 让 Agent 每天审计其他 Agent 的运行记录，还有一份专挑 AI 生成界面毛病的清单。但放在一起读，结论出奇一致：**Agent 干活的那一环越来越强，真正拉开差距的是「谁来检查它」那一环。** 而且检查这件事本身也有门道。守卫模型会漏、会误杀、会给出自",
+    "science-2026-12-24.md: <!-- category: 科技 · 网络、电脑与安全 | no: 010 | minutes: 8 --> 打开任务管理器，看见内存占用 80%，很多人第一反应是：该加内存了。放在前两年，这是小事。今年不一样。",
     "science-2026-12-23.md: <!-- category: AI · 身边的 AI 应用 | no: 009 | minutes: 8 --> 跟 AI 打语音电话，多半碰到过这两种尴尬。你说到一半停下来想个词，它已经抢着回答了；它正讲得起劲，你随口「嗯」了一声，它立刻闭嘴，等你发话。",
     "science-2026-12-22.md: <!-- category: 科技 · 手机与数码 | no: 008 | minutes: 8 --> 12 月 17 日，一加发布 Turbo 7 系列：Pro 版电池 9000mAh，标准版干脆做到 10000mAh。一万毫安时，以前是充电宝的数字，现在装进了手机里。",
-    "science-2026-12-21.md: <!-- category: AI · 大模型原理 | no: 007 | minutes: 8 --> 12 月 17 日，法国公司 Mistral 把新一代模型 Mistral 5 Flash 和 Mistral 5 Nano 放上了自家 API，Flash 的权重同时以预览版公开。官方文档里写着两个数字：总参数 4221 亿，激活参数 241 亿。",
-    "science-2026-12-20.md: <!-- category: AI · AI 生成与创作工具 | no: 006 | minutes: 9 --> 12 月 16 日，Meta 发布了视频模型 Muse Video 2 和图片模型 Muse Image 2，开始在 Muse 应用和 Meta 的 API 上线。视频这边最显眼的卖点是：一段最长 30 秒，自带和画面同步的声音。"
+    "science-2026-12-21.md: <!-- category: AI · 大模型原理 | no: 007 | minutes: 8 --> 12 月 17 日，法国公司 Mistral 把新一代模型 Mistral 5 Flash 和 Mistral 5 Nano 放上了自家 API，Flash 的权重同时以预览版公开。官方文档里写着两个数字：总参数 4221 亿，激活参数 241 亿。"
   ]
 }
