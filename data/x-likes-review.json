@@ -2096,5 +2096,65 @@
     "status": "used",
     "job": "2026-12-25-card-x",
     "at": "2026-12-25"
+  },
+  "2026-12-25/2135610758046327283-1.jpg": {
+    "status": "rejected",
+    "reason": "male",
+    "at": "2026-12-25"
+  },
+  "2026-12-25/2135808954718671155-1.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-25"
+  },
+  "2026-12-25/2135919388473913687-1.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-25"
+  },
+  "2026-12-25/2135919388473913687-10.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-25"
+  },
+  "2026-12-25/2135919388473913687-2.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-25"
+  },
+  "2026-12-25/2135919388473913687-3.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-25"
+  },
+  "2026-12-25/2135919388473913687-4.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-25"
+  },
+  "2026-12-25/2135919388473913687-5.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-25"
+  },
+  "2026-12-25/2135919388473913687-6.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-25"
+  },
+  "2026-12-25/2135919388473913687-7.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-25"
+  },
+  "2026-12-25/2135919388473913687-8.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-25"
+  },
+  "2026-12-25/2135919388473913687-9.jpg": {
+    "status": "rejected",
+    "reason": "no-person",
+    "at": "2026-12-25"
   }
 }

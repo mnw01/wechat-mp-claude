@@ -2,16 +2,6 @@
   "date": "2026-12-25",
   "images": [
     {
-      "file": "2135808954718671155-1.jpg",
-      "sha256": "6f28519b3efc6515a0a5093d24e2dec48b0d142c40a2e2c6a9013347ba25f5ba",
-      "tweetId": "2135808954718671155",
-      "tweetUrl": "https://x.com/bencongli/status/2135808954718671155",
-      "author": "bencongli",
-      "authorName": "",
-      "text": "# 破案了！Telegram 为什么这么丝滑？iOS 源码直接公开了😭\n\n一直很好奇，为什么 Telegram（纸飞机）的 iOS App 能做到这么丝滑？\n\n聊天列表滚动、页面切换、手势反馈、图片预览，甚至一个表情动画，都有种说不出来的跟手感。\n\n最近翻了一下 Telegram 官方开源的 iOS 显示更多",
-      "createdAt": ""
-    },
-    {
       "file": "2136066002605711679-1.jpg",
       "sha256": "3e3553f6afb140934c8c687a960bfd3a29b98ffe1dcf9b8b665ad8fcd9e7c6d9",
       "tweetId": "2136066002605711679",
@@ -59,116 +49,6 @@
       "author": "jupjupnaja3",
       "authorName": "",
       "text": "",
-      "createdAt": ""
-    },
-    {
-      "file": "2135919388473913687-1.jpg",
-      "sha256": "b528e32f9d34293f1db55b330e9bc34b0addbc32f6d19b6f0186281c25b7995d",
-      "tweetId": "2135919388473913687",
-      "tweetUrl": "https://x.com/guanmo_ai/status/2135919388473913687",
-      "author": "guanmo_ai",
-      "authorName": "",
-      "text": "直接抄作业，10 组极致呼吸感柔雾渐变",
-      "createdAt": ""
-    },
-    {
-      "file": "2135919388473913687-2.jpg",
-      "sha256": "51141addaa50c8c74dd0a7e2d1924c17899cfb7d24ad82958dd4ee7b2151fbe5",
-      "tweetId": "2135919388473913687",
-      "tweetUrl": "https://x.com/guanmo_ai/status/2135919388473913687",
-      "author": "guanmo_ai",
-      "authorName": "",
-      "text": "直接抄作业，10 组极致呼吸感柔雾渐变",
-      "createdAt": ""
-    },
-    {
-      "file": "2135919388473913687-3.jpg",
-      "sha256": "712a0be210e8c8e62aa598fe1e203944541eadfd7ae4e6358b2cac1899992f2c",
-      "tweetId": "2135919388473913687",
-      "tweetUrl": "https://x.com/guanmo_ai/status/2135919388473913687",
-      "author": "guanmo_ai",
-      "authorName": "",
-      "text": "直接抄作业，10 组极致呼吸感柔雾渐变",
-      "createdAt": ""
-    },
-    {
-      "file": "2135919388473913687-4.jpg",
-      "sha256": "cb076404c529d70c7d500858748719e79c9a54ad89b975f42730107a72d89218",
-      "tweetId": "2135919388473913687",
-      "tweetUrl": "https://x.com/guanmo_ai/status/2135919388473913687",
-      "author": "guanmo_ai",
-      "authorName": "",
-      "text": "直接抄作业，10 组极致呼吸感柔雾渐变",
-      "createdAt": ""
-    },
-    {
-      "file": "2135919388473913687-5.jpg",
-      "sha256": "f6c5ee4b6ea5e23accca89805a01e49fe8b0f5f8c41a5e1a0925fdf004d7226a",
-      "tweetId": "2135919388473913687",
-      "tweetUrl": "https://x.com/guanmo_ai/status/2135919388473913687",
-      "author": "guanmo_ai",
-      "authorName": "",
-      "text": "直接抄作业，10 组极致呼吸感柔雾渐变",
-      "createdAt": ""
-    },
-    {
-      "file": "2135919388473913687-6.jpg",
-      "sha256": "15956a16a3c032725523ff0bfbbf13731aada618e3482384a213f02d7c3459d5",
-      "tweetId": "2135919388473913687",
-      "tweetUrl": "https://x.com/guanmo_ai/status/2135919388473913687",
-      "author": "guanmo_ai",
-      "authorName": "",
-      "text": "直接抄作业，10 组极致呼吸感柔雾渐变",
-      "createdAt": ""
-    },
-    {
-      "file": "2135919388473913687-7.jpg",
-      "sha256": "5f3ee4af31c4c9adc962624ab1ff14980b2d36cf93dbfbb2a364ed01b71b1fd2",
-      "tweetId": "2135919388473913687",
-      "tweetUrl": "https://x.com/guanmo_ai/status/2135919388473913687",
-      "author": "guanmo_ai",
-      "authorName": "",
-      "text": "直接抄作业，10 组极致呼吸感柔雾渐变",
-      "createdAt": ""
-    },
-    {
-      "file": "2135919388473913687-8.jpg",
-      "sha256": "dfc8bf1123893fc747dc583ce3eca18030321983f0d845d87b96534fd4bb4e77",
-      "tweetId": "2135919388473913687",
-      "tweetUrl": "https://x.com/guanmo_ai/status/2135919388473913687",
-      "author": "guanmo_ai",
-      "authorName": "",
-      "text": "直接抄作业，10 组极致呼吸感柔雾渐变",
-      "createdAt": ""
-    },
-    {
-      "file": "2135919388473913687-9.jpg",
-      "sha256": "916c60113e30ca530a8631495584df923882de73c7ced3e823200bd662850f9b",
-      "tweetId": "2135919388473913687",
-      "tweetUrl": "https://x.com/guanmo_ai/status/2135919388473913687",
-      "author": "guanmo_ai",
-      "authorName": "",
-      "text": "直接抄作业，10 组极致呼吸感柔雾渐变",
-      "createdAt": ""
-    },
-    {
-      "file": "2135919388473913687-10.jpg",
-      "sha256": "de3f216ac249880a5b46a4f68cbb4b1383c4f063533559503888e0e5da66e550",
-      "tweetId": "2135919388473913687",
-      "tweetUrl": "https://x.com/guanmo_ai/status/2135919388473913687",
-      "author": "guanmo_ai",
-      "authorName": "",
-      "text": "直接抄作业，10 组极致呼吸感柔雾渐变",
-      "createdAt": ""
-    },
-    {
-      "file": "2135610758046327283-1.jpg",
-      "sha256": "f4690cf0cdd6eee852d502fa6f4107a7070c16ad141b5ae43b5f128a8ee4028d",
-      "tweetId": "2135610758046327283",
-      "tweetUrl": "https://x.com/uniswap12/status/2135610758046327283",
-      "author": "uniswap12",
-      "authorName": "",
-      "text": "为什么现在越来越多的人开始喜欢《泰坦尼克号》里的卡尔了。\n \n当年露丝家族早已败落，外面欠了一堆外债，日子过得捉襟见肘。\n \n她母亲把所有的希望全压在女儿身上，指望靠联姻还清欠款。 显示更多",
       "createdAt": ""
     },
     {
