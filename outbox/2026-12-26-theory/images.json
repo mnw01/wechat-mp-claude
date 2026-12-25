@@ -1,0 +1,34 @@
+[
+  {
+    "file": "fig1-friends.jpg",
+    "title": "photo-1783124758006-3fc556b42cd3",
+    "author": "Thilina Alagiyawanna",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/people-silhouetted-on-a-bridge-during-sunset-VV5d8JCG7EA"
+  },
+  {
+    "file": "fig2-postcard.jpg",
+    "title": "photo-1565893181327-cd3a5d5752b5",
+    "author": "Annie Spratt",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/white-post-card-PhT7MMnxmfo"
+  },
+  {
+    "file": "fig3-album.jpg",
+    "title": "photo-1528569937393-ee892b976859",
+    "author": "Laura Fuhrman",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/person-opening-photo-album-displaying-grayscale-photos-73OJLcahQHg"
+  },
+  {
+    "file": "fig4-coffee.jpg",
+    "title": "photo-1763308373455-b294636d4e99",
+    "author": "Amin Zabardast",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/two-white-cups-of-coffee-on-a-table-W8gsO9yfgug"
+  }
+]
