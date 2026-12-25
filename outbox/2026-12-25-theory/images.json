@@ -1,0 +1,34 @@
+[
+  {
+    "file": "fig1-kiwi.jpg",
+    "title": "pexels-photo-34654003.jpeg",
+    "author": "halaframe",
+    "source": "Pexels",
+    "license": "Pexels License",
+    "page": "https://www.pexels.com/photo/ripe-kiwi-fruits-displayed-in-abundance-34654003/"
+  },
+  {
+    "file": "fig2-bag.jpg",
+    "title": "photo-1521732813055-61b789f61463",
+    "author": "Kristina Tripkovic",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/bag-of-fruits-fvC5KxA5mPw"
+  },
+  {
+    "file": "fig3-apple.jpg",
+    "title": "pexels-photo-31558767.jpeg",
+    "author": "gustavodenuncio",
+    "source": "Pexels",
+    "license": "Pexels License",
+    "page": "https://www.pexels.com/photo/fresh-red-apples-displayed-on-a-market-stall-31558767/"
+  },
+  {
+    "file": "fig4-stall.jpg",
+    "title": "pexels-photo-38949837.jpeg",
+    "author": "martijn-stoof",
+    "source": "Pexels",
+    "license": "Pexels License",
+    "page": "https://www.pexels.com/photo/vibrant-fresh-fruit-display-at-outdoor-market-38949837/"
+  }
+]
