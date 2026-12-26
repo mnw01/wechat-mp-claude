@@ -1,25 +1,44 @@
 {
-  "ok": true,
-  "runAt": "2026-12-26T01:25:13.638Z",
-  "localDate": "2026-12-26",
+  "ok": false,
+  "runAt": "2026-12-26T23:30:10.631Z",
+  "localDate": "2026-12-27",
   "dryRun": false,
   "results": [
     {
-      "id": "2026-12-26-science",
-      "type": "science",
-      "date": "2026-12-26",
+      "id": "2026-12-27-card-x",
+      "type": "card",
+      "date": "2026-12-27",
       "repo": "",
-      "attempts": 3,
+      "attempts": 1,
       "host": "PHQC",
-      "status": "pushed",
-      "title": "小米说冬天快充变慢是车「故意」的：电动车为什么怕冷，怎么充才不干等",
-      "digest": "冬天快充慢，是车怕电池「析锂」主动降了功率。讲清原理，再给四个少等一会儿的做法。",
-      "media_id": "jqOYw9yOal6xfUxrJP0yy60w2zhVO2JXssMSr2enKLWBFPQr8-rgBRODGKlJHWEM",
-      "imageCount": 4,
-      "verifyOk": true,
-      "verifyIssues": [],
-      "finishedAt": "2026-12-26T01:25:13.615Z",
-      "localDate": "2026-12-26"
+      "status": "failed",
+      "error": "图片上传失败: 微信接口错误 40164: invalid ip 36.68.248.218 ipv6 ::ffff:36.68.248.218, not in whitelist rid: 6b304dfe-502ca40c-21a82cde（当前出口 IP: 36.68.248.218，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
+      "finishedAt": "2026-12-26T23:30:07.264Z",
+      "localDate": "2026-12-27"
+    },
+    {
+      "id": "2026-12-27-science",
+      "type": "science",
+      "date": "2026-12-27",
+      "repo": "",
+      "attempts": 1,
+      "host": "PHQC",
+      "status": "failed",
+      "error": "图片上传失败: 微信接口错误 40164: invalid ip 36.68.248.218 ipv6 ::ffff:36.68.248.218, not in whitelist rid: 6b304dff-4596de68-0ef90e64（当前出口 IP: 36.68.248.218，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
+      "finishedAt": "2026-12-26T23:30:09.200Z",
+      "localDate": "2026-12-27"
+    },
+    {
+      "id": "2026-12-27-theory",
+      "type": "science",
+      "date": "2026-12-27",
+      "repo": "",
+      "attempts": 1,
+      "host": "PHQC",
+      "status": "failed",
+      "error": "图片上传失败: 微信接口错误 40164: invalid ip 36.68.248.218 ipv6 ::ffff:36.68.248.218, not in whitelist rid: 6b304e01-2e8f57be-0d2f0667（当前出口 IP: 36.68.248.218，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
+      "finishedAt": "2026-12-26T23:30:10.629Z",
+      "localDate": "2026-12-27"
     }
   ]
 }

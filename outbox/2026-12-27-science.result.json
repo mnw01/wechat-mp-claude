@@ -1,0 +1,12 @@
+{
+  "id": "2026-12-27-science",
+  "type": "science",
+  "date": "2026-12-27",
+  "repo": "",
+  "attempts": 1,
+  "host": "PHQC",
+  "status": "failed",
+  "error": "图片上传失败: 微信接口错误 40164: invalid ip 36.68.248.218 ipv6 ::ffff:36.68.248.218, not in whitelist rid: 6b304dff-4596de68-0ef90e64（当前出口 IP: 36.68.248.218，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
+  "finishedAt": "2026-12-26T23:30:09.200Z",
+  "localDate": "2026-12-27"
+}
