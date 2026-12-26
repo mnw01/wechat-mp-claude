@@ -24,7 +24,15 @@
  *   }
  * }
  *
- * 输出：<outDir>/<name>.png（1080 宽），cover.png（1800×766，即 900×383 的 2 倍），cover-square.png（1000×1000）。
+ * 照片封面（默认用这个，用户 2026-12-26 定）：cover 里写 photo，不写 motif：
+ *   "cover": { "kicker", "title", "subtitle" 同上,
+ *     "photo": "outbox/<id>/cover-photo.jpg",     // fetch-image.js 下载的照片，--width=1800
+ *     "focus": "60% 40%", "zoom": 1.2, "flip": false,        // 取景：主体放右半边，左半边压暗放字
+ *     "overlay": "<svg width=\"900\" height=\"383\">…</svg>",      // 叠在照片上、点出原理的标记
+ *     "square": { "focus": "50% 50%", "zoom": 1, "overlay": "<svg width=\"500\" height=\"500\">…</svg>" } }
+ *
+ * 输出：<outDir>/<name>.png（1080 宽），cover.png（1800×766，即 900×383 的 2 倍），cover-square.png（1000×1000）；
+ * 照片封面输出 cover.jpg、cover-square.jpg。
  * type=html 时内容区宽 640px、按 1.5 倍截图；自己画 SVG 时用 palette 里的颜色，字号 ≥ 16px。
  */
 
@@ -145,6 +153,35 @@ function coverPages(cv) {
   return { wide, square };
 }
 
+// 照片封面：整张照片铺底，统一压一点饱和度，放字的一侧叠深色渐变，再叠点题的标记
+function photoCoverPages(cv) {
+  const file = path.resolve(ROOT, cv.photo);
+  const mime = /\.png$/i.test(file) ? 'png' : 'jpeg';
+  const src = `data:image/${mime};base64,${fs.readFileSync(file).toString('base64')}`;
+  const column = esc(CONFIG.column || '科普');
+  const page = (w, h, view, shade, text) => {
+    const focus = esc(view.focus || '50% 50%');
+    return `<body style="margin:0"><div id="c" style="width:${w}px;height:${h}px;${FONT}position:relative;overflow:hidden;background:${P.ink};color:#fff">
+ <img src="${src}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:${focus};transform-origin:${focus};transform:scale(${Number(view.zoom) || 1})${view.flip ? ' scaleX(-1)' : ''};filter:saturate(.88) contrast(1.03)">
+ <div style="position:absolute;inset:0;background:${shade}"></div>
+ <div style="position:absolute;inset:0">${view.overlay || ''}</div>
+ ${text}
+</div></body>`;
+  };
+  const shadow = 'text-shadow:0 2px 14px rgba(0,0,0,.45);';
+  const wide = page(900, 383, cv, 'linear-gradient(90deg,rgba(24,28,33,.9) 0%,rgba(24,28,33,.78) 34%,rgba(24,28,33,.22) 62%,rgba(24,28,33,.05) 100%)', `
+ <div style="position:absolute;left:56px;top:52px;font-size:15px;letter-spacing:4px;font-weight:bold;${shadow}">${column}${cv.kicker ? ` <span style="font-weight:normal;opacity:.75">| ${esc(cv.kicker)}</span>` : ''}</div>
+ <div style="position:absolute;left:56px;top:100px;width:46px;height:4px;background:${P.accent}"></div>
+ <div style="position:absolute;left:56px;top:124px;font-size:60px;font-weight:bold;letter-spacing:3px;line-height:1.2;-webkit-text-stroke:1.2px #fff;${shadow}">${lineBreaks(cv.title)}</div>
+ <div style="position:absolute;left:58px;top:286px;width:420px;font-size:18px;letter-spacing:1.5px;line-height:1.6;opacity:.88;${shadow}">${lineBreaks(cv.subtitle)}</div>`);
+  const sq = { focus: cv.focus, zoom: cv.zoom, flip: cv.flip, ...(cv.square || {}) };
+  const square = page(500, 500, sq, 'linear-gradient(180deg,rgba(24,28,33,.88) 0%,rgba(24,28,33,.66) 40%,rgba(24,28,33,.05) 75%)', `
+ <div style="position:absolute;left:44px;top:44px;font-size:14px;letter-spacing:4px;font-weight:bold;${shadow}">${column}</div>
+ <div style="position:absolute;left:44px;top:78px;width:40px;height:4px;background:${P.accent}"></div>
+ <div style="position:absolute;left:44px;top:98px;font-size:56px;font-weight:bold;letter-spacing:3px;line-height:1.2;-webkit-text-stroke:1.2px #fff;${shadow}">${lineBreaks(cv.title)}</div>`);
+  return { wide, square };
+}
+
 async function main() {
   const specArg = (process.argv.find(v => v.startsWith('--spec=')) || '').slice(7);
   if (!specArg) { console.error('用法: node scripts/science-figure.js --spec=spec.json'); process.exit(1); }
@@ -166,13 +203,16 @@ async function main() {
       out.push(path.relative(ROOT, file));
     }
     if (spec.cover) {
-      const { wide, square } = coverPages(spec.cover);
+      const { wide, square } = spec.cover.photo ? photoCoverPages(spec.cover) : coverPages(spec.cover);
+      // 照片存成 PNG 会有几 MB，改用 jpg
+      const ext = spec.cover.photo ? 'jpg' : 'png';
+      const opts = ext === 'jpg' ? { type: 'jpeg', quality: 88 } : {};
       const cp = await browser.newPage({ deviceScaleFactor: 2, viewport: { width: 1000, height: 600 } });
       await cp.setContent(wide);
-      await cp.locator('#c').screenshot({ path: path.join(outDir, 'cover.png') });
+      await cp.locator('#c').screenshot({ ...opts, path: path.join(outDir, `cover.${ext}`) });
       await cp.setContent(square);
-      await cp.locator('#c').screenshot({ path: path.join(outDir, 'cover-square.png') });
-      out.push(path.relative(ROOT, path.join(outDir, 'cover.png')), path.relative(ROOT, path.join(outDir, 'cover-square.png')));
+      await cp.locator('#c').screenshot({ ...opts, path: path.join(outDir, `cover-square.${ext}`) });
+      out.push(path.relative(ROOT, path.join(outDir, `cover.${ext}`)), path.relative(ROOT, path.join(outDir, `cover-square.${ext}`)));
     }
   } finally {
     await browser.close();

@@ -10,7 +10,7 @@
  *   node scripts/fetch-image.js get "File:Gaensehaut.jpg" --out=outbox/<id>/fig1-skin.jpg
  *   node scripts/fetch-image.js get "https://images.pexels.com/photos/…jpeg" --out=… \
  *        --author=作者 --page=图片页地址
- *     下载并缩到 1280px 宽，并把来源记进同目录 images.json
+ *     下载并缩到 1280px 宽（封面照片加 --width=1800），并把来源记进同目录 images.json
  *
  * 只允许 Wikimedia Commons / Pexels / Unsplash（云端网络只放行了这几家，授权也清楚）。
  * 用 curl 而不是 fetch：云端会话出网走代理，Node 自带 fetch 不认代理环境变量。
@@ -24,7 +24,7 @@ const { chromium } = require('playwright');
 
 const UA = 'wechat-mp-article/1.0 (image lookup)';
 const API = 'https://commons.wikimedia.org/w/api.php';
-const WIDTH = 1280;
+const WIDTH = Number((process.argv.find(v => v.startsWith('--width=')) || '').slice(8)) || 1280;
 const MAX_BYTES = 40 * 1024 * 1024;
 const STOCK = {
   'images.pexels.com': { source: 'Pexels', license: 'Pexels License' },

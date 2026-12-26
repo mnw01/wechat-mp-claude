@@ -30,7 +30,7 @@ description: 科普栏目每天第二篇「原理/理论」：不写科技和 AI
 一次 commit 提交并 push 到 main（冲突 pull --rebase 重试，最多 3 次）：
 
 - `outbox/<今天>-theory.md`，首行注释的 `category` 写今天的 `label`，`no` = `data/science-topics.json` 里最大 no + 1（两篇连着编号；push 前 rebase 后再核对一次，被占用就顺延，稿子、封面、记录一起改）
-- `outbox/<今天>-theory/`：正文图、images.json、cover.png、cover-square.png、spec.json（spec 的 `outDir` 也用这个目录）
+- `outbox/<今天>-theory/`：正文图、images.json、cover-photo.jpg、cover.jpg、cover-square.jpg、spec.json（spec 的 `outDir` 也用这个目录）
 - `outbox/<今天>-theory.job.json`：`type` 仍是 `science`，推送脚本靠它选排版和传图；`target` 不能和科技篇相同，否则会覆盖
 
 ```json
@@ -43,13 +43,13 @@ description: 科普栏目每天第二篇「原理/理论」：不写科技和 AI
   "title": "（冗余记录，推送以 md 一级标题为准）",
   "digest": "≤ 60 字摘要，写读者能得到什么（写完数一下字数）",
   "assetsDir": "outbox/2026-12-26-theory",
-  "cover": "outbox/2026-12-26-theory/cover.png",
+  "cover": "outbox/2026-12-26-theory/cover.jpg",
   "author": ""
 }
 ```
 
 - `data/science-topics.json` 追加一条：`no`、`date`、`category`、`track`（今天的 label）、`topic`（理论名）、`title`、`id`、`hook`（没蹭热点写空字符串）
 
-封面 `kicker` 用短名，如「心理 · No.012」，写全会压到右侧图案。
+封面 `kicker` 用短名，如「心理 · No.012」，写全会伸进右侧照片主体。
 
 outbox 已有今天的 `-theory` job：不重复交付。找不到合格选题或配图下载失败：如实汇报，不硬写。**只推草稿，绝不群发。**
