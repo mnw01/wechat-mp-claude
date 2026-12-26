@@ -143,5 +143,15 @@
     "title": "馒头放冰箱一夜就硬了？不全是因为干了，「淀粉回生」最爱冷藏那几度",
     "id": "2026-12-27-theory",
     "hook": ""
+  },
+  {
+    "no": 16,
+    "date": "2026-12-27",
+    "category": "AI · AI 生成与创作工具",
+    "track": "AI · AI 生成与创作工具",
+    "topic": "零样本声音克隆（zero-shot voice cloning）：音频编码与「接着往下说」",
+    "title": "AI 新模型几秒录音就能克隆声音：接陌生电话先沉默三秒，有用吗",
+    "id": "2026-12-27-science",
+    "hook": "Mistral 12-21 发布 Voxtral 3.1（支持声音克隆）https://www.testingcatalog.com/mistral-launches-voxtral-3-1-transcription-and-voice-models/ ；Zyphra 12-22 开源 ZONOS3-Small https://zyphra.com/our-work/zonos3-small"
   }
 ]
