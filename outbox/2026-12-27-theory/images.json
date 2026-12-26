@@ -1,0 +1,42 @@
+[
+  {
+    "file": "fig1-steamer.jpg",
+    "title": "photo-1602143249253-9805c88841ac",
+    "author": "Joan Tran",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/white-bread-on-stainless-steel-strainer-5dtZP2HJUd8"
+  },
+  {
+    "file": "fig2-rice.jpg",
+    "title": "photo-1536304993881-ff6e9eefa2a6",
+    "author": "Pille R. Priske",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/rice-in-bowl-xmuIgjuQG0M"
+  },
+  {
+    "file": "fig3-slices.jpg",
+    "title": "photo-1677825948767-5d379d012bda",
+    "author": "Caramel",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/a-stack-of-four-pieces-of-bread-sitting-on-top-of-a-table-U9-0JVdjCVo"
+  },
+  {
+    "file": "fig4-toast.jpg",
+    "title": "photo-1786500324021-6f8e86df3610",
+    "author": "Mario Gogh",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/toasted-bread-slices-on-grill-pan-QswQwxBF--E"
+  },
+  {
+    "file": "cover-photo.jpg",
+    "title": "photo-1598373182308-3270495d2f58",
+    "author": "Charles Chen",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/brown-bread-on-white-ceramic-plate-e83dQJ-BMog"
+  }
+]
