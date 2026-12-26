@@ -1,6 +1,6 @@
 ---
 name: wechat-science
-description: 科普栏目「拆开世界的螺丝刀」全流程：按星期定领域 → 选一个原理/理论 → 读公开来源 → 写稿 → 自己画数据图和封面 → 自查 → 交付 outbox。适合每天定时触发或手动运行。
+description: 科普栏目「拆开世界的螺丝刀」全流程：按星期定领域 → 选一个原理/理论 → 读公开来源 → 写稿 → 从免费图库找配图、生成封面 → 自查 → 交付 outbox。适合每天定时触发或手动运行。
 ---
 
 # 科普栏目：每天拆开一个原理
@@ -26,7 +26,7 @@ description: 科普栏目「拆开世界的螺丝刀」全流程：按星期定�
 4. 选题标准（按优先级，前两条是硬门槛）：
    - **从具体的东西或场景出发**：一个读者手里的设备、在用的 App/AI、常见的生活场景或一个常问的问题（「为什么手机充到 80% 就变慢」「为什么 AI 会一本正经地编」「Wi‑Fi 为什么隔一堵墙就卡」）。**不从一个理论名词出发**
    - **读完能用**：最后一节必须给 3-4 条具体可做的动作或判断（怎么设置、怎么选、怎么用、怎么避坑），不能只是「了解一下」
-   - **能画成图**：原理图解、过程拆解、数据对比、自己算/模拟的结果
+   - **能找到配图**：主角是拍得到的东西或场景，免费图库里有
    - **有可靠公开来源**：官方技术文档、厂商/标准组织说明、权威机构科普页、原始论文、教科书级资料
 5. **不写**：心理学效应、认知偏差、经济学/博弈论概念、数学定理定律、科学史和冷知识、学术争议（「某某效应其实不存在」）这类离日常操作远的题；纯新闻快讯、产品参数罗列、测评带货也不写（热点只当切入口，见第 2 条）。
 6. 标题从读者的场景或问题切入（蹭热点时标题里带上热点关键词，如产品名、事件名）（「手机」「AI」「充电」「Wi‑Fi」这种具体词要出现），不要以理论名开头。
@@ -65,7 +65,7 @@ description: 科普栏目「拆开世界的螺丝刀」全流程：按星期定�
 
 正文……**加粗关键判断**（排版成砖红色粗体，每节 1-3 处，别满屏加粗）
 
-![图注：一句话说明这张图看什么](science:fig1-xxx.png)
+![图注：一句话说明这张图看什么](science:fig1-xxx.jpg)
 
 > 金句（全文 1-2 处，单独成段，20-35 字）
 
@@ -73,7 +73,7 @@ description: 科普栏目「拆开世界的螺丝刀」全流程：按星期定�
 
 ## 最后一节：知道原理之后，你可以这样做（3-4 条具体动作：怎么设置 / 怎么选 / 怎么用 / 怎么避坑）
 
-注：说明哪些图是本号根据什么数据重画 / 自行模拟的。
+注：文中照片来自哪些图库、仅作示意；自己算的数字写明怎么算的。
 
 ## 参考资料
 
@@ -87,30 +87,38 @@ https://原文链接
 - 只用 `##`、`###`，不用 `####`、不写 HTML 标签（开头那行注释除外）
 - 风格：像一个懂行的朋友在讲，口语但不油；少黑话，专业词第一次出现先用白话解释；不要「首先其次最后」的讲义腔；不要编故事和假数据
 
-## 4. 画图和封面（必须自己画，2-4 张正文图 + 封面）
+## 4. 配图和封面（正文图从网上找，不自己画）
 
-写 spec JSON（放 /tmp，再复制一份到 `outbox/<今天>-science/spec.json` 留档），运行：
+用户 2026-12-25 定：**正文图从网上找，不要自己画**。3-4 张，只用免费可商用图库：
+
+1. **Pexels / Unsplash（首选）**：WebSearch 加 `allowed_domains: ["pexels.com", "unsplash.com"]` 搜英文关键词，或 WebFetch 搜索页（`https://www.pexels.com/search/<关键词>/`、`https://unsplash.com/s/photos/<关键词>`），拿到图片直链、作者、图片页地址。Unsplash+ 的付费图不用
+2. **Wikimedia Commons（备选）**：适合找原理示意图和科学照片，`node scripts/fetch-image.js search "<英文关键词>"`。它常限流（429），等两次不行就换图库
+
+下载（自动缩到 1280px 宽，并把来源记进同目录 `images.json`）：
 
 ```bash
-node scripts/science-figure.js --spec=/tmp/spec.json
+node scripts/fetch-image.js get "<图片直链>" --author="作者" --page="图片页地址" --out=outbox/<id>/fig1-xxx.jpg
+node scripts/fetch-image.js get "File:xxx.jpg" --out=outbox/<id>/fig2-xxx.jpg   # Commons
 ```
 
-格式见脚本头部注释。要点：
+- 新闻、博客、论文、电商、搜索引擎里的图一律不用，授权不明容易被投诉侵权
+- 多下几张候选，用 Read 逐张看过再选：要和那一段讲的东西直接对得上，优先横图；带水印、大段外文、可辨认的陌生人正脸、品牌广告感重的不要
+- **照片只能当示意**：图注不能说图里拍到了它没拍到的东西（品种、型号、实验现场）
+- 图注 = 一句和正文有关的话 + 括号里的来源，如 `![纸袋能留住乙烯，又不会把水果闷坏（Kristina Tripkovic / Unsplash）](science:fig2-bag.jpg)`；Commons 的图还要写授权，如 `（作者 / Wikimedia Commons，CC BY-SA 4.0）`，并在「参考资料」加一条图片页链接
+- 原来靠图讲的数据、分类、步骤，改用正文或列表写清楚，不能因为没有图表就省掉
+- 确实找不到贴切的图，就少放一张，不要硬凑，也不要自己画
 
-- 正文图 `type`：`bars`（分组柱状）、`lines`（折线）、`html`（自己写 640px 宽的 SVG：流程图、结构示意、原理图解）。配色用 `config/science.json` 的 palette，SVG 里字号 ≥ 16px
-- 图要能独立看懂：`title` 一句结论，`subtitle` 说明画的是什么，`foot` 写数据来源和「本号作图 / 本号模拟」
-- 数据图里的每个数字都必须来自读到的来源；**自己做的模拟要写清楚怎么模拟的**（参数、随机种子），并在正文里说明是模拟
-- 至少 1 张图是「原创增量」：自己的模拟、计算、对比或原理图解，而不只是把论文表格重画
-- 封面 `cover`：**公众号封面用 2.35:1 的大图 cover.png（900×383）**（用户 2026-12-16 定，推翻 12-15 的 1:1 小图）；1:1 的 cover-square.png 也照样生成留作备用（大图里 `title` 两行仍要能单独抓人）。`kicker` = `领域 · No.xxx`；`title` 2 行、每行 ≤ 5 个字（全文标题的钩子部分）；`subtitle` 2 行；`motif` 用本期核心图的抽象版（`lines`/`bars` 会自动去掉坐标轴数字，或 `html` 画一个 380×290 的 SVG 示意）
-- 画完用 Read 逐张看 PNG：文字不能重叠、不能出界，看不清就改 spec 重画
+封面照旧用脚本生成（封面不算正文图），写 spec JSON（放 /tmp，再复制一份到 `outbox/<id>/spec.json`），`figures` 留空数组，运行 `node scripts/science-figure.js --spec=/tmp/spec.json`，格式见脚本头部注释：
 
-正文里图片写 `![图注](science:fig1-xxx.png)`，文件名与 spec 的 `name` 对应（加 `.png`）。
+- **公众号封面用 2.35:1 的大图 cover.png（900×383）**（用户 2026-12-16 定）；1:1 的 cover-square.png 也照样生成留作备用
+- `kicker` = `领域 · No.xxx`；`title` 2 行、每行 ≤ 5 个字；`subtitle` 2 行；`motif` 是抽象图案（`lines`/`bars`，或 `html` 画一个 380×290 的 SVG）
+- 用 Read 看一遍 PNG：文字不能重叠、不能出界
 
 ## 5. 自查（不合格就改，最多两轮）
 
 - [ ] 第一行是元信息注释，标题 ≤ 48 字，有「30 秒读懂」和「参考资料」
 - [ ] 正文每个数字、实验细节都能在读到的来源里找到
-- [ ] 图片占位符和 `outbox/<今天>-science/` 里的 PNG 一一对应，cover.png 存在
+- [ ] 图片占位符和 `outbox/<今天>-science/` 里的图片一一对应，每张都在 images.json 里有来源，图注写了作者和图库，cover.png 存在
 - [ ] 选题是读者日常在用的东西，最后一节有 3-4 条具体可做的动作（不是「了解一下」）
 - [ ] 没有医疗建议、投资建议，没有照搬某一篇的结构
 - [ ] 预览一遍：`node scripts/build-science-html.js --markdown=outbox/<今天>-science.md --embed-dir=outbox/<今天>-science --output=/tmp/preview.html`，用 Playwright 截手机宽度（390px）的图看排版
@@ -120,7 +128,7 @@ node scripts/science-figure.js --spec=/tmp/spec.json
 一次 commit 提交并 push 到 main（冲突 pull --rebase 重试，最多 3 次）：
 
 - `outbox/<今天>-science.md`
-- `outbox/<今天>-science/`（正文图 PNG、cover.png、cover-square.png、spec.json）
+- `outbox/<今天>-science/`（正文图、images.json、cover.png、cover-square.png、spec.json）
 - `outbox/<今天>-science.job.json`：
 
 ```json
@@ -146,5 +154,5 @@ node scripts/science-figure.js --spec=/tmp/spec.json
 ## 失败处理
 
 - 找不到满足标准且有可靠来源的选题：换同领域下一个候选；实在没有就如实汇报，不硬写
-- 出图失败（Playwright 报错）：原样贴错误，不交付没有图的稿子
+- 图库全部下不下来，或封面生成失败：原样贴错误，不交付没有图的稿子
 - outbox 已有今天的 science job：不重复交付，直接汇报
