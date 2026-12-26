@@ -10,7 +10,7 @@
 |---|---|---|
 | 每天 05:17 北京（定时触发不可靠，新仓库常漏跑） | GitHub Actions `fetch-trending` | 抓 Trending → 提交 `data/candidates-YYYY-MM-DD.json`；失败则提交 `data/fetch-failed-YYYY-MM-DD.txt` |
 | 每天 06:07 | 云端「科普·原理理论篇」 | 按 wechat-theory 写当天第二篇（不写科技和 AI）→ 提交到 `outbox/`。比科技/AI 篇早半小时，避免两篇抢同一个编号 |
-| 每天 06:37 | 云端「科普·拆开世界的螺丝刀」 | 按 wechat-science 选题、写稿、从免费图库找配图、生成封面 → 提交到 `outbox/` |
+| 每天 06:37 | 云端「科普·拆开世界的螺丝刀」 | 按 wechat-science 选题、写稿、从免费图库找配图、用照片加工封面 → 提交到 `outbox/` |
 | ~~每天 06:37 / 周日 06:13~~ | ~~日更 / 周刊写稿~~ | 2026-12-15 起停用（定时任务已关，流程文件保留） |
 | 每天 06:52 | 云端「公众号图文卡片·写稿」 | 从 X 点赞图池挑图写卡片（见下文「图文卡片：X 点赞图」）；池里合格图不足 3 张就不写 |
 | 每天 07:40 UTC+7（= 北京 08:40） | 本机计划任务 `wechat-daily` | `scripts\run-push.cmd`：git pull → `push-outbox.js` 推草稿 → `fetch-x-likes.js` 用本机浏览器抓 X 点赞新图进 `inbox/x-likes/<日期>/`（失败写 `data/x-likes-failed-<日期>.txt`）→ 提交并 git push |

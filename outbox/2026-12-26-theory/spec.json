@@ -2,6 +2,7 @@
   "outDir": "outbox/2026-12-26-theory",
   "figures": [],
   "cover": {
+    "photo": "outbox/2026-12-26-theory/cover-photo.jpg",
     "kicker": "社会 · No.013",
     "title": [
       "老朋友",
@@ -11,9 +12,13 @@
       "你怕打扰，对方多半更高兴",
       "「休眠关系」经得起放"
     ],
-    "motif": {
-      "type": "html",
-      "html": "<svg width=\"380\" height=\"225\" viewBox=\"0 0 380 225\" style=\"margin-top:22px\"><circle cx=\"66\" cy=\"92\" r=\"30\" fill=\"#C2553A\"/><path d=\"M14 196 a52 58 0 0 1 104 0 z\" fill=\"#C2553A\"/><circle cx=\"314\" cy=\"92\" r=\"30\" fill=\"#B8A68C\"/><path d=\"M262 196 a52 58 0 0 1 104 0 z\" fill=\"#B8A68C\"/><path d=\"M112 84 Q190 24 268 84\" fill=\"none\" stroke=\"#C2553A\" stroke-width=\"4\" stroke-dasharray=\"7 9\" stroke-linecap=\"round\"/><rect x=\"160\" y=\"110\" width=\"60\" height=\"42\" rx=\"4\" fill=\"#F7F4EE\" stroke=\"#2E4A5C\" stroke-width=\"4\"/><path d=\"M162 113 L190 135 L218 113\" fill=\"none\" stroke=\"#2E4A5C\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>"
+    "focus": "6% 62%",
+    "zoom": 1.15,
+    "overlay": "<svg width=\"900\" height=\"383\"><g><rect x=\"664\" y=\"196\" width=\"132\" height=\"44\" rx=\"12\" fill=\"#C2553A\"/><path d=\"M716 238l10 20l12 -20z\" fill=\"#C2553A\"/><text x=\"730.0\" y=\"225\" font-size=\"19\" font-weight=\"bold\" fill=\"#fff\" text-anchor=\"middle\" letter-spacing=\"1\">最近好吗？</text></g></svg>",
+    "square": {
+      "focus": "50% 70%",
+      "zoom": 1,
+      "overlay": "<svg width=\"500\" height=\"500\"><g><rect x=\"346\" y=\"300\" width=\"128\" height=\"44\" rx=\"12\" fill=\"#C2553A\"/><path d=\"M384 342l6 20l14 -20z\" fill=\"#C2553A\"/><text x=\"410.0\" y=\"329\" font-size=\"19\" font-weight=\"bold\" fill=\"#fff\" text-anchor=\"middle\" letter-spacing=\"1\">最近好吗？</text></g></svg>"
     }
   }
 }

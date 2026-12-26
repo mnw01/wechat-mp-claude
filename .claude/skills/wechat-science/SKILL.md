@@ -1,6 +1,6 @@
 ---
 name: wechat-science
-description: 科普栏目「拆开世界的螺丝刀」全流程：按星期定领域 → 选一个原理/理论 → 读公开来源 → 写稿 → 从免费图库找配图、生成封面 → 自查 → 交付 outbox。适合每天定时触发或手动运行。
+description: 科普栏目「拆开世界的螺丝刀」全流程：按星期定领域 → 选一个原理/理论 → 读公开来源 → 写稿 → 从免费图库找配图、用照片加工封面 → 自查 → 交付 outbox。适合每天定时触发或手动运行。
 ---
 
 # 科普栏目：每天拆开一个原理
@@ -108,17 +108,22 @@ node scripts/fetch-image.js get "File:xxx.jpg" --out=outbox/<id>/fig2-xxx.jpg   
 - 原来靠图讲的数据、分类、步骤，改用正文或列表写清楚，不能因为没有图表就省掉
 - 确实找不到贴切的图，就少放一张，不要硬凑，也不要自己画
 
-封面照旧用脚本生成（封面不算正文图），写 spec JSON（放 /tmp，再复制一份到 `outbox/<id>/spec.json`），`figures` 留空数组，运行 `node scripts/science-figure.js --spec=/tmp/spec.json`，格式见脚本头部注释：
+### 封面：网上的照片 + 加工点题
 
-- **公众号封面用 2.35:1 的大图 cover.png（900×383）**（用户 2026-12-16 定）；1:1 的 cover-square.png 也照样生成留作备用
-- `kicker` = `领域 · No.xxx`；`title` 2 行、每行 ≤ 5 个字；`subtitle` 2 行；`motif` 是抽象图案（`lines`/`bars`，或 `html` 画一个 380×290 的 SVG）
-- 用 Read 看一遍 PNG：文字不能重叠、不能出界
+用户 2026-12-26 定：**封面也用网上找的照片，再加工到和正文呼应**，不再用纯图形封面。
+
+1. 找一张 **主体单一、留得出左半边放字** 的横图（同样只用上面三家图库），可以和正文图同一张。下载：`node scripts/fetch-image.js get … --width=1800 --out=outbox/<id>/cover-photo.jpg`
+2. 写 spec JSON（放 /tmp，再复制一份到 `outbox/<id>/spec.json`），`figures` 留空数组，`cover` 写 `photo`，格式见 `scripts/science-figure.js` 头部注释，运行 `node scripts/science-figure.js --spec=/tmp/spec.json`，得到 cover.jpg（公众号用的 900×383 大图）和 cover-square.jpg（备用）
+3. `kicker` = `短领域名 · No.xxx`；`title` 2 行、每行 ≤ 5 个字；`subtitle` 2 行。`focus` / `zoom` 调取景，让主体落在右半边、不被字压住
+4. **`overlay` 必须有，用一个标记点出这篇的原理**，一眼看懂、只做一件事，颜色用砖红或白。做过的例子：一堆猕猴桃里只把一颗染红、向外画虚线波纹（乙烯传话）；一群人的剪影旁，给落单看手机的人加对话框「最近好吗？」（休眠关系）；雪地充电枪上方画只亮一格的电池加雪花（低温慢充）。标记里不写没有来源的数字
+5. 先不带 overlay 出一版看主体在哪，再按坐标加标记；用 Read 看大图和方图：标记对准主体，文字清楚、不出界、不压到人脸
+6. 在正文「注」里加一句「封面照片：作者 / 图库，经裁切、调色和加标记」。Commons 上带 ND（禁止改动）授权的不能做封面
 
 ## 5. 自查（不合格就改，最多两轮）
 
 - [ ] 第一行是元信息注释，标题 ≤ 48 字，有「30 秒读懂」和「参考资料」
 - [ ] 正文每个数字、实验细节都能在读到的来源里找到
-- [ ] 图片占位符和 `outbox/<今天>-science/` 里的图片一一对应，每张都在 images.json 里有来源，图注写了作者和图库，cover.png 存在
+- [ ] 图片占位符和 `outbox/<今天>-science/` 里的图片一一对应，每张都在 images.json 里有来源，图注写了作者和图库，cover.jpg 存在，封面标记和正文讲的原理对得上
 - [ ] 选题是读者日常在用的东西，最后一节有 3-4 条具体可做的动作（不是「了解一下」）
 - [ ] 没有医疗建议、投资建议，没有照搬某一篇的结构
 - [ ] 预览一遍：`node scripts/build-science-html.js --markdown=outbox/<今天>-science.md --embed-dir=outbox/<今天>-science --output=/tmp/preview.html`，用 Playwright 截手机宽度（390px）的图看排版
@@ -128,7 +133,7 @@ node scripts/fetch-image.js get "File:xxx.jpg" --out=outbox/<id>/fig2-xxx.jpg   
 一次 commit 提交并 push 到 main（冲突 pull --rebase 重试，最多 3 次）：
 
 - `outbox/<今天>-science.md`
-- `outbox/<今天>-science/`（正文图、images.json、cover.png、cover-square.png、spec.json）
+- `outbox/<今天>-science/`（正文图、images.json、cover-photo.jpg、cover.jpg、cover-square.jpg、spec.json）
 - `outbox/<今天>-science.job.json`：
 
 ```json
@@ -141,7 +146,7 @@ node scripts/fetch-image.js get "File:xxx.jpg" --out=outbox/<id>/fig2-xxx.jpg   
   "title": "（冗余记录，推送以 md 一级标题为准）",
   "digest": "≤ 60 字摘要，写读者能得到什么（写完数一下字数）",
   "assetsDir": "outbox/2026-12-16-science",
-  "cover": "outbox/2026-12-16-science/cover.png",
+  "cover": "outbox/2026-12-16-science/cover.jpg",
   "author": ""
 }
 ```
