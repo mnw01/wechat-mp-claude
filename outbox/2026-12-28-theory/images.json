@@ -1,0 +1,42 @@
+[
+  {
+    "file": "fig1-clothes.jpg",
+    "title": "photo-1604072374690-0e7d7bddd54e",
+    "author": "Alejo Reinoso",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/pile-of-assorted-denim-and-shirts--IlmDnJg5cg"
+  },
+  {
+    "file": "fig2-mop.jpg",
+    "title": "photo-1758273238594-9a9d6c20eaa2",
+    "author": "Vitaly Gariev",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/woman-mopping-floor-while-listening-to-music-2RpE13rIbAM"
+  },
+  {
+    "file": "fig3-fold.jpg",
+    "title": "photo-1567113463300-102a7eb3cb26",
+    "author": "Sarah Brown",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/assorted-color-apparels-oa7pqZmmhuA"
+  },
+  {
+    "file": "fig4-list.jpg",
+    "title": "photo-1754039985008-a15410211b67",
+    "author": "Jakub Żerdzicki",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/someone-is-checking-items-off-a-checklist-weJ7qyjHYwk"
+  },
+  {
+    "file": "cover-photo.jpg",
+    "title": "photo-1549675584-c22bde15df72",
+    "author": "CHUTTERSNAP",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/alarm-clock-at-1010-qoFukU0sOio"
+  }
+]
