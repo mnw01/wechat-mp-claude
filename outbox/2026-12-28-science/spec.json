@@ -1,0 +1,24 @@
+{
+  "outDir": "outbox/2026-12-28-science",
+  "figures": [],
+  "cover": {
+    "photo": "outbox/2026-12-28-science/cover-photo.jpg",
+    "kicker": "AI 大模型 · No.018",
+    "title": [
+      "聊得越久",
+      "AI 越糊涂"
+    ],
+    "subtitle": [
+      "你每问一句新的",
+      "它都要把前面从头再读一遍"
+    ],
+    "focus": "50% 50%",
+    "zoom": 1.0,
+    "overlay": "<svg width=\"900\" height=\"383\"><rect x=\"508\" y=\"74\" width=\"120\" height=\"42\" rx=\"16.153846153846153\" fill=\"#C2553A\"/><path d=\"M559.0 115h18l-9 13z\" fill=\"#C2553A\"/><text x=\"568.0\" y=\"102.92\" font-size=\"22\" font-weight=\"bold\" fill=\"#fff\" text-anchor=\"middle\" style=\"font-family:'Noto Sans CJK SC','WenQuanYi Zen Hei',sans-serif\">新的一句</text><path d=\"M700 142h13V366h-13\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"692.1\" y=\"195.0\" width=\"41.8\" height=\"118\" rx=\"13.2\" fill=\"#fff\"/><text x=\"713\" y=\"229.36\" font-size=\"22\" font-weight=\"bold\" fill=\"#1F2328\" text-anchor=\"middle\" style=\"font-family:'Noto Sans CJK SC','WenQuanYi Zen Hei',sans-serif\">全</text><text x=\"713\" y=\"251.36\" font-size=\"22\" font-weight=\"bold\" fill=\"#1F2328\" text-anchor=\"middle\" style=\"font-family:'Noto Sans CJK SC','WenQuanYi Zen Hei',sans-serif\">部</text><text x=\"713\" y=\"273.36\" font-size=\"22\" font-weight=\"bold\" fill=\"#1F2328\" text-anchor=\"middle\" style=\"font-family:'Noto Sans CJK SC','WenQuanYi Zen Hei',sans-serif\">重</text><text x=\"713\" y=\"295.36\" font-size=\"22\" font-weight=\"bold\" fill=\"#1F2328\" text-anchor=\"middle\" style=\"font-family:'Noto Sans CJK SC','WenQuanYi Zen Hei',sans-serif\">读</text></svg>",
+    "square": {
+      "focus": "50% 50%",
+      "zoom": 1,
+      "overlay": "<svg width=\"500\" height=\"500\"><rect x=\"326\" y=\"146\" width=\"98\" height=\"36\" rx=\"13.846153846153845\" fill=\"#C2553A\"/><path d=\"M366.9 181h16.2l-8.1 11.700000000000001z\" fill=\"#C2553A\"/><text x=\"375.0\" y=\"170.48\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\" text-anchor=\"middle\" style=\"font-family:'Noto Sans CJK SC','WenQuanYi Zen Hei',sans-serif\">新的一句</text><path d=\"M464 212h11.700000000000001V484h-11.700000000000001\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"458.59999999999997\" y=\"298.5\" width=\"34.199999999999996\" height=\"99.0\" rx=\"10.799999999999999\" fill=\"#fff\"/><text x=\"475.7\" y=\"327.84\" font-size=\"18\" font-weight=\"bold\" fill=\"#1F2328\" text-anchor=\"middle\" style=\"font-family:'Noto Sans CJK SC','WenQuanYi Zen Hei',sans-serif\">全</text><text x=\"475.7\" y=\"345.84\" font-size=\"18\" font-weight=\"bold\" fill=\"#1F2328\" text-anchor=\"middle\" style=\"font-family:'Noto Sans CJK SC','WenQuanYi Zen Hei',sans-serif\">部</text><text x=\"475.7\" y=\"363.84\" font-size=\"18\" font-weight=\"bold\" fill=\"#1F2328\" text-anchor=\"middle\" style=\"font-family:'Noto Sans CJK SC','WenQuanYi Zen Hei',sans-serif\">重</text><text x=\"475.7\" y=\"381.84000000000003\" font-size=\"18\" font-weight=\"bold\" fill=\"#1F2328\" text-anchor=\"middle\" style=\"font-family:'Noto Sans CJK SC','WenQuanYi Zen Hei',sans-serif\">读</text></svg>"
+    }
+  }
+}
