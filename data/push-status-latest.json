@@ -1,44 +1,68 @@
 {
   "ok": false,
-  "runAt": "2026-12-26T23:30:10.631Z",
-  "localDate": "2026-12-27",
+  "runAt": "2026-12-27T23:30:35.563Z",
+  "localDate": "2026-12-28",
   "dryRun": false,
   "results": [
-    {
-      "id": "2026-12-27-card-x",
-      "type": "card",
-      "date": "2026-12-27",
-      "repo": "",
-      "attempts": 1,
-      "host": "PHQC",
-      "status": "failed",
-      "error": "图片上传失败: 微信接口错误 40164: invalid ip 36.68.248.218 ipv6 ::ffff:36.68.248.218, not in whitelist rid: 6b304dfe-502ca40c-21a82cde（当前出口 IP: 36.68.248.218，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
-      "finishedAt": "2026-12-26T23:30:07.264Z",
-      "localDate": "2026-12-27"
-    },
     {
       "id": "2026-12-27-science",
       "type": "science",
       "date": "2026-12-27",
       "repo": "",
-      "attempts": 1,
+      "attempts": 2,
       "host": "PHQC",
       "status": "failed",
-      "error": "图片上传失败: 微信接口错误 40164: invalid ip 36.68.248.218 ipv6 ::ffff:36.68.248.218, not in whitelist rid: 6b304dff-4596de68-0ef90e64（当前出口 IP: 36.68.248.218，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
-      "finishedAt": "2026-12-26T23:30:09.200Z",
-      "localDate": "2026-12-27"
+      "error": "图片上传失败: 微信接口错误 40164: invalid ip 36.68.248.218 ipv6 ::ffff:36.68.248.218, not in whitelist rid: 6b319f7f-1d48e746-7f2ecec4（当前出口 IP: 36.68.248.218，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
+      "finishedAt": "2026-12-27T23:30:10.008Z",
+      "localDate": "2026-12-28"
     },
     {
       "id": "2026-12-27-theory",
       "type": "science",
       "date": "2026-12-27",
       "repo": "",
+      "attempts": 2,
+      "host": "PHQC",
+      "status": "failed",
+      "error": "图片上传失败: 微信接口错误 40164: invalid ip 36.68.248.218 ipv6 ::ffff:36.68.248.218, not in whitelist rid: 6b319f85-75a8428f-4c517824（当前出口 IP: 36.68.248.218，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
+      "finishedAt": "2026-12-27T23:30:17.005Z",
+      "localDate": "2026-12-28"
+    },
+    {
+      "id": "2026-12-28-card-x",
+      "type": "card",
+      "date": "2026-12-28",
+      "repo": "",
       "attempts": 1,
       "host": "PHQC",
       "status": "failed",
-      "error": "图片上传失败: 微信接口错误 40164: invalid ip 36.68.248.218 ipv6 ::ffff:36.68.248.218, not in whitelist rid: 6b304e01-2e8f57be-0d2f0667（当前出口 IP: 36.68.248.218，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
-      "finishedAt": "2026-12-26T23:30:10.629Z",
-      "localDate": "2026-12-27"
+      "error": "图片上传失败: 微信接口错误 40164: invalid ip 36.68.248.218 ipv6 ::ffff:36.68.248.218, not in whitelist rid: 6b319f8c-252d99b2-0b8551a6（当前出口 IP: 36.68.248.218，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
+      "finishedAt": "2026-12-27T23:30:23.644Z",
+      "localDate": "2026-12-28"
+    },
+    {
+      "id": "2026-12-28-science",
+      "type": "science",
+      "date": "2026-12-28",
+      "repo": "",
+      "attempts": 1,
+      "host": "PHQC",
+      "status": "failed",
+      "error": "图片上传失败: 微信接口错误 40164: invalid ip 36.68.248.218 ipv6 ::ffff:36.68.248.218, not in whitelist rid: 6b319f91-17246c3f-4803744b（当前出口 IP: 36.68.248.218，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
+      "finishedAt": "2026-12-27T23:30:28.284Z",
+      "localDate": "2026-12-28"
+    },
+    {
+      "id": "2026-12-28-theory",
+      "type": "science",
+      "date": "2026-12-28",
+      "repo": "",
+      "attempts": 1,
+      "host": "PHQC",
+      "status": "failed",
+      "error": "图片上传失败: 微信接口错误 40164: invalid ip 36.68.248.218 ipv6 ::ffff:36.68.248.218, not in whitelist rid: 6b319f96-0aee7f19-783034f8（当前出口 IP: 36.68.248.218，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
+      "finishedAt": "2026-12-27T23:30:35.559Z",
+      "localDate": "2026-12-28"
     }
   ]
 }

@@ -3,10 +3,10 @@
   "type": "science",
   "date": "2026-12-27",
   "repo": "",
-  "attempts": 1,
+  "attempts": 2,
   "host": "PHQC",
   "status": "failed",
-  "error": "图片上传失败: 微信接口错误 40164: invalid ip 36.68.248.218 ipv6 ::ffff:36.68.248.218, not in whitelist rid: 6b304e01-2e8f57be-0d2f0667（当前出口 IP: 36.68.248.218，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
-  "finishedAt": "2026-12-26T23:30:10.629Z",
-  "localDate": "2026-12-27"
+  "error": "图片上传失败: 微信接口错误 40164: invalid ip 36.68.248.218 ipv6 ::ffff:36.68.248.218, not in whitelist rid: 6b319f85-75a8428f-4c517824（当前出口 IP: 36.68.248.218，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
+  "finishedAt": "2026-12-27T23:30:17.005Z",
+  "localDate": "2026-12-28"
 }
