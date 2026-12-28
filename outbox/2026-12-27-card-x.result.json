@@ -3,10 +3,15 @@
   "type": "card",
   "date": "2026-12-27",
   "repo": "",
-  "attempts": 1,
+  "attempts": 2,
   "host": "PHQC",
-  "status": "failed",
-  "error": "图片上传失败: 微信接口错误 40164: invalid ip 36.68.248.218 ipv6 ::ffff:36.68.248.218, not in whitelist rid: 6b304dfe-502ca40c-21a82cde（当前出口 IP: 36.68.248.218，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
-  "finishedAt": "2026-12-26T23:30:07.264Z",
-  "localDate": "2026-12-27"
+  "status": "pushed",
+  "title": "外套别老老实实穿好：披着、敞开、滑下肩的 5 种拍法",
+  "digest": "外套怎么穿更上镜：披肩、全敞、挂臂弯、格子衬衫当外套、滑到手肘，5 张图拆清手位、站位和光线。",
+  "media_id": "jqOYw9yOal6xfUxrJP0yyy2Lx14EEzNO0xM6xQE0eAFFcNkmmEWXASIyh9-oW-p0",
+  "imageCount": 5,
+  "verifyOk": true,
+  "verifyIssues": [],
+  "finishedAt": "2026-12-28T00:58:37.025Z",
+  "localDate": "2026-12-28"
 }
