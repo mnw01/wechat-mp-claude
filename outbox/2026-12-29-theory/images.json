@@ -1,0 +1,42 @@
+[
+  {
+    "file": "fig1-table.jpg",
+    "title": "photo-1789999375823-87fa75e49ff1",
+    "author": "Zoshua Colah",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/people-sharing-meal-of-tofu-GjOOyePlMqM"
+  },
+  {
+    "file": "fig2-menu.jpg",
+    "title": "photo-1645536107287-59088714a788",
+    "author": "Hyoshin Choi",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/two-people-sitting-at-a-table-with-a-menu-in-front-of-them-eIgwkkVW53o"
+  },
+  {
+    "file": "fig3-lobster.jpg",
+    "title": "photo-1758796626175-cfbb6ed524d5",
+    "author": "Julie Sd",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/two-halves-of-cooked-lobster-in-butter-sauce-cVNTVHKgb6c"
+  },
+  {
+    "file": "fig4-meters.jpg",
+    "title": "photo-1684684383508-261dd0e8f467",
+    "author": "Han-Hsing Tu",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/a-bunch-of-electrical-meters-are-stacked-on-top-of-each-other-PeGyRpDKQy4"
+  },
+  {
+    "file": "cover-photo.jpg",
+    "title": "photo-1703945530505-2f06e3e1cf97",
+    "author": "Yihan Wang",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/a-table-topped-with-lots-of-different-types-of-food-zy92yz3sW0E"
+  }
+]
