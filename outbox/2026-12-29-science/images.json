@@ -1,0 +1,42 @@
+[
+  {
+    "file": "fig1-stage.jpg",
+    "title": "photo-1633093038156-207feffe17fc",
+    "author": "Martin Olsson",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/a-crowd-of-people-standing-around-a-stage-5bjhCWIHVhE"
+  },
+  {
+    "file": "fig2-lenses.jpg",
+    "title": "photo-1707438095934-03acf670887e",
+    "author": "Evgeny Opanasenko",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/a-close-up-of-a-cell-phone-with-four-buttons-yzDvgXN3nIY"
+  },
+  {
+    "file": "fig3-tele.jpg",
+    "title": "photo-1508770232642-16d4252d4a40",
+    "author": "Jeroen den Otter",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/black-mobile-phone-lens-on-brown-surface-iKmm0okt6Q4"
+  },
+  {
+    "file": "fig4-dark.jpg",
+    "title": "photo-1600478171372-89ef5082ddef",
+    "author": "Umur Batur Kocak",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/person-holding-black-smartphone-during-night-time-kL9Xvuv7Xb4"
+  },
+  {
+    "file": "cover-photo.jpg",
+    "title": "photo-1501281668745-f7f57925c3b4",
+    "author": "Noiseporn",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/person-holding-smartphone-taking-video-of-a-concert-near-stage-with-lights-during-nighttime-JNuKyKXLh8U"
+  }
+]
