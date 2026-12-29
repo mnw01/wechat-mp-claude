@@ -1,0 +1,42 @@
+[
+  {
+    "file": "fig1-toy.jpg",
+    "title": "photo-1645319378432-e4ef642d600d",
+    "author": "Emmanuel Phaeton",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/a-red-and-white-toy-bus-on-a-table-PthphUIoyWc"
+  },
+  {
+    "file": "fig2-records.jpg",
+    "title": "photo-1616663395731-d70897355fd8",
+    "author": "Jonas Leupe",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/person-holding-white-picture-frame-P7kcWEYy4n8"
+  },
+  {
+    "file": "fig3-earphones.jpg",
+    "title": "photo-1619972899619-d94cb196b37a",
+    "author": "Abdul Artega",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/white-iphone-5-c-beside-white-earbuds-tsFN5tmgJPw"
+  },
+  {
+    "file": "fig4-phone.jpg",
+    "title": "photo-1527150122806-f682d2fd8b09",
+    "author": "Fath",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/person-holding-iphone-6-turned-on-3NgcTH0CFJg"
+  },
+  {
+    "file": "cover-photo.jpg",
+    "title": "photo-1505740106531-4243f3831c78",
+    "author": "C D-X",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/black-wireless-headphones-dBwadhWa-lI"
+  }
+]
