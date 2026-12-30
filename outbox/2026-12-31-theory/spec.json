@@ -1,0 +1,24 @@
+{
+  "outDir": "outbox/2026-12-31-theory",
+  "figures": [],
+  "cover": {
+    "photo": "outbox/2026-12-31-theory/cover-photo.jpg",
+    "kicker": "数学 · No.023",
+    "title": [
+      "隔壁队",
+      "总更快？"
+    ],
+    "subtitle": [
+      "不是你倒霉",
+      "是概率站在那边"
+    ],
+    "focus": "44% 88%",
+    "zoom": 1.25,
+    "square": {
+      "focus": "55% 90%",
+      "zoom": 1,
+      "overlay": "<svg width=\"500\" height=\"500\"><g><path d=\"M376.5 251 L370 274 L405.4 251 Z\" fill=\"#C2553A\"/><rect x=\"300\" y=\"205\" width=\"170\" height=\"48\" rx=\"14\" fill=\"#C2553A\"/><text x=\"385.0\" y=\"237.28\" font-size=\"23\" font-weight=\"bold\" fill=\"#fff\" text-anchor=\"middle\" font-family=\"Noto Sans CJK SC,WenQuanYi Zen Hei,sans-serif\">隔壁又动了？</text></g></svg>"
+    },
+    "overlay": "<svg width=\"900\" height=\"383\"><g transform=\"translate(66,0)\"><path d=\"M675.5 80 L735 108 L707.8 80 Z\" fill=\"#C2553A\"/><rect x=\"590\" y=\"28\" width=\"190\" height=\"54\" rx=\"14\" fill=\"#C2553A\"/><text x=\"685.0\" y=\"64.36\" font-size=\"26\" font-weight=\"bold\" fill=\"#fff\" text-anchor=\"middle\" font-family=\"Noto Sans CJK SC,WenQuanYi Zen Hei,sans-serif\">隔壁又动了？</text></g></svg>"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "2026-12-31-theory",
+  "type": "science",
+  "date": "2026-12-31",
+  "markdown": "2026-12-31-theory.md",
+  "target": "theory-2026-12-31.md",
+  "title": "排队总是隔壁更快？三条队里，你本来就有三分之二的机会站错",
+  "digest": "结账总觉得隔壁队更快？讲清背后的概率，再教你怎么挑队、该不该换队，以及为什么错开高峰最省时间。",
+  "assetsDir": "outbox/2026-12-31-theory",
+  "cover": "outbox/2026-12-31-theory/cover.jpg",
+  "author": ""
+}

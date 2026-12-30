@@ -1,0 +1,42 @@
+[
+  {
+    "file": "fig1-queue.jpg",
+    "title": "photo-1648691175490-f27c283e5b59",
+    "author": "Xiangkun ZHU",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/a-group-of-people-standing-on-a-sidewalk-U0QaV_H8-R4"
+  },
+  {
+    "file": "fig2-cashier.jpg",
+    "title": "photo-1641029956071-272caab5857a",
+    "author": "sq lim",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/a-woman-standing-at-a-cash-register-in-a-store-HaZhm6xIUgs"
+  },
+  {
+    "file": "fig3-single-line.jpg",
+    "title": "photo-1613018274564-bec35a774995",
+    "author": "Lisanto 李奕良",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/people-sitting-on-chair-in-restaurant-pT4gB7T6tog"
+  },
+  {
+    "file": "fig4-cart.jpg",
+    "title": "photo-1601598851547-4302969d0614",
+    "author": "Eduardo Soares",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/shopping-cart-in-grocery-store-QsYXYSwV3NU"
+  },
+  {
+    "file": "cover-photo.jpg",
+    "title": "photo-1663786056091-fcb790594901",
+    "author": "Meizhi Lang",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/a-group-of-people-standing-outside-a-building-R72P3yZyYJ8"
+  }
+]
