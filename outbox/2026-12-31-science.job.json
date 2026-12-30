@@ -1,0 +1,12 @@
+{
+  "id": "2026-12-31-science",
+  "type": "science",
+  "date": "2026-12-31",
+  "markdown": "2026-12-31-science.md",
+  "target": "science-2026-12-31.md",
+  "title": "微软承认 Win11 搜索要大修：同一个文件，为什么这边一秒找到，那边要等八分钟",
+  "digest": "同一个文件，换个地方搜就快几百倍？讲清电脑搜索靠的「索引」，再教你把常用文件夹加进去，搜不到时该查哪几处。",
+  "assetsDir": "outbox/2026-12-31-science",
+  "cover": "outbox/2026-12-31-science/cover.jpg",
+  "author": ""
+}
