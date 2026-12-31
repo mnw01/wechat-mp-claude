@@ -1,0 +1,24 @@
+{
+  "outDir": "outbox/2027-01-01-theory",
+  "figures": [],
+  "cover": {
+    "photo": "outbox/2027-01-01-theory/cover-photo.jpg",
+    "kicker": "生物 · No.025",
+    "title": [
+      "家里有味",
+      "你闻不到"
+    ],
+    "subtitle": [
+      "鼻子没坏",
+      "它把老味道当成背景"
+    ],
+    "focus": "20% 80%",
+    "zoom": 1.2,
+    "square": {
+      "focus": "45% 70%",
+      "zoom": 1,
+      "overlay": "<svg width=\"500\" height=\"500\"><path d=\"M195.3 360 q-8.549999999999999 -8.36 0 -16.72 t0 -16.72 t0 -16.72 t0 -16.72\" fill=\"none\" stroke=\"#C2553A\" stroke-width=\"5.7\" stroke-linecap=\"round\"/><path d=\"M220.0 360 q-8.549999999999999 -10.45 0 -20.9 t0 -20.9 t0 -20.9 t0 -20.9\" fill=\"none\" stroke=\"#C2553A\" stroke-width=\"5.7\" stroke-linecap=\"round\"/><path d=\"M244.7 360 q-8.549999999999999 -8.36 0 -16.72 t0 -16.72 t0 -16.72 t0 -16.72\" fill=\"none\" stroke=\"#C2553A\" stroke-width=\"5.7\" stroke-linecap=\"round\"/></svg>"
+    },
+    "overlay": "<svg width=\"900\" height=\"383\"><path d=\"M412.1 250 q-10.35 -10.12 0 -20.24 t0 -20.24 t0 -20.24 t0 -20.24\" fill=\"none\" stroke=\"#C2553A\" stroke-width=\"6.9\" stroke-linecap=\"round\"/><path d=\"M442.0 250 q-10.35 -12.649999999999999 0 -25.299999999999997 t0 -25.299999999999997 t0 -25.299999999999997 t0 -25.299999999999997\" fill=\"none\" stroke=\"#C2553A\" stroke-width=\"6.9\" stroke-linecap=\"round\"/><path d=\"M471.9 250 q-10.35 -10.12 0 -20.24 t0 -20.24 t0 -20.24 t0 -20.24\" fill=\"none\" stroke=\"#C2553A\" stroke-width=\"6.9\" stroke-linecap=\"round\"/></svg>"
+  }
+}
