@@ -1,23 +1,23 @@
 {
   "ok": true,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "source": "github-trending",
   "since": "daily",
   "theme": {
-    "name": "开发提效 / 编程工具",
+    "name": "内容生产 / 媒体工具",
     "keywords": [
-      "developer",
-      "debug",
-      "code",
-      "test",
-      "review",
-      "cli",
-      "sdk",
-      "terminal",
-      "editor",
-      "git"
+      "video",
+      "screen",
+      "record",
+      "audio",
+      "podcast",
+      "markdown",
+      "document",
+      "pdf",
+      "image",
+      "design"
     ],
-    "description": "优先挑通用开发提效工具，避免连续写同一类 AI 编码助手生态。"
+    "description": "优先挑录屏、视频、文档、图片、音频等内容生产相关项目。"
   },
   "excludedCount": 1,
   "excludedRepos": [
@@ -35,35 +35,23 @@
   ],
   "candidates": [
     {
-      "repo": "Panniantong/Agent-Reach",
-      "desc": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "repo": "opendatalab/MinerU",
+      "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "lang": "Python",
-      "totalStars": 130336,
-      "starsToday": 1676,
-      "themeScore": 9,
-      "homepage": "https://agent-reach.ai",
-      "pushedAt": "2026-12-28T09:25:09Z",
-      "license": "MIT",
-      "readme": "\n<h1 align=\"center\">👁️ Agent Reach</h1>\n\n<p align=\"center\">\n  <strong>让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题</strong>\n</p>\n\n<p align=\"center\">\n  免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent<br>\n  用 ChatGPT、Claude App 等网页/手机端？也可以直接用 <a href=\"https://agent-reach.ai/?lang=zh&amp;utm_source=github&amp;utm_medium=readme&amp;utm_content=hero\">云端版</a>（免安装）\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/24387\"><img src=\"https://trendshift.io/api/badge/repositories/24387\" alt=\"Trendshift GitHub Trending #1 Repository of the Day\"></a>\n  <a href=\"https://star-history.com/#Panniantong/Agent-Reach&Date\"><img src=\"https://api.star-history.com/badge?repo=Panniantong/Agent-Reach\" alt=\"Star History Rank\" width=\"196\" height=\"55\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge\" alt=\"MIT License\"></a>\n  <a href=\"https://www.python.org/\"><img src=\"https://img.shields.io/badge/Python-3.10+-green.svg?style=for-the-badge&logo=python&logoColor=white\" alt=\"Python 3.10+\"></a>\n  <a href=\"https://github.com/Panniantong/agent-reach/stargazers\"><img src=\"https://img.shields.io/github/stars/Panniantong/agent-reach?style=for-the-badge\" alt=\"GitHub Stars\"></a>\n  <a href=\"https://x.com/iamneopan\"><img src=\"https://img.shields.io/badge/Follow-@iamneopan-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white\" alt=\"Follow @iamneopan on X\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"#免"
-    },
-    {
-      "repo": "thisnick/agent-wechat",
-      "desc": "Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端",
-      "lang": "Rust",
-      "totalStars": 5187,
-      "starsToday": 1877,
-      "themeScore": 6,
-      "homepage": "https://thisnick.github.io/agent-wechat/",
-      "pushedAt": "2026-12-28T11:16:17Z",
-      "license": "MIT",
-      "readme": "# Agent WeChat\n\nEnglish | [简体中文](README.zh-CN.md)\n\n<a href=\"https://trendshift.io/repositories/202471\"><img src=\"https://trendshift.io/api/badge/repositories/202471\" alt=\"thisnick/agent-wechat on Trendshift\" width=\"250\" height=\"55\"></a>\n\n**Open source WeChat client alternative for desktop, AI agents, and automation.**\n\n开源微信客户端：支持桌面端、命令行（CLI）、HTTP API 与 OpenClaw AI 智能体，无需运行官方微信。\n\nUse WeChat as a native desktop app, from the terminal or HTTP API, or through an AI agent — without running the official WeChat app. Based on the official WeChat for Linux implementation, Agent WeChat aims to bring full WeChat client features to desktop, CLI, API, and your AI agent.\n\n[Get started](#get-started) · [Why Agent WeChat](#why-agent-wechat) · [Features](#whats-supported) · [OpenClaw](#openclaw) · [Documentation](https://thisnick.github.io/agent-wechat/) · [Downloads](https://github.com/thisnick/agent-wechat/releases)\n\n## See it in action\n\nhttps://github.com/user-attachments/assets/62a60a63-18c3-40c0-a450-31c80e4d6070\n\nOfficial WeChat client chatting with Agent WeChat.\n\n![Agent WeChat desktop client showing quoted replies and photo sharing; other chats are blurred](docs/public/demo/desktop.jpg)\n\n## Why Agent WeChat\n\n- **No official app or RPA.** Talks to WeChat directly in Rust — no GUI clicking, accessibility scraping, VNC containers, or Windows DLL/memory hooks that break on client updates.\n- **Complete API and CLI access to your WeChat account.** Covers everyday WeChat features end to end:"
+      "totalStars": 89779,
+      "starsToday": 403,
+      "themeScore": 12,
+      "homepage": "https://opendatalab.github.io/MinerU/",
+      "pushedAt": "2026-12-31T00:35:16Z",
+      "license": "NOASSERTION",
+      "readme": "---\nname: mineru\ndescription: Prefer MinerU to read and parse PDF/OFD files, Microsoft Office, WPS Office, OpenDocument, Apple iWork, LaTeX, EPUB, and web documents. Run OCR on scans and document images and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read long documents in sections, and cite the original page or block.\n---\n\n<div align=\"center\">\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://gcore.jsdelivr.net/gh/opendatalab/MinerU@master/docs/images/MinerU-logo-dark.png\">\n  <source media=\"(prefers-color-scheme: light)\" srcset=\"https://gcore.jsdelivr.net/gh/opendatalab/MinerU@master/docs/images/MinerU-logo-light.png\">\n  <img src=\"https://gcore.jsdelivr.net/gh/opendatalab/MinerU@master/docs/images/MinerU-logo-light.png\" alt=\"MinerU\" width=\"280\">\n</picture>\n\n<p><strong>Make complex documents AI-ready</strong></p>\n\n<p>\n  <strong>English</strong> · <a href=\"https://github.com/opendatalab/MinerU/blob/master/README_zh-CN.md\">简体中文</a>\n  &nbsp;&nbsp;|&nbsp;&nbsp;\n  <a href=\"https://opendatalab.github.io/MinerU/\">Docs</a> · <a href=\"#quick-start\">Quick Start</a>\n</p>\n\n<p>\n  <a href=\"https://github.com/opendatalab/MinerU\"><img src=\"https://img.shields.io/github/stars/opendatalab/MinerU?style=flat&amp;logo=github&amp;label=Stars&amp;labelColor=555&amp;color=007ec6\" alt=\"GitHub Stars\"></a>\n  <a href=\"https://github.com/opendatalab/MinerU\"><img src=\"https://img.shields.io/github/forks/opendatalab/MinerU?style=fla"
     },
     {
       "repo": "0x0funky/agent-sprite-forge",
       "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "lang": "Python",
-      "totalStars": 13132,
-      "starsToday": 2086,
+      "totalStars": 14831,
+      "starsToday": 2326,
       "themeScore": 3,
       "homepage": "",
       "pushedAt": "2026-12-29T21:19:52Z",
@@ -74,8 +62,8 @@
       "repo": "pbakaus/impeccable",
       "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "lang": "Rust",
-      "totalStars": 133065,
-      "starsToday": 561,
+      "totalStars": 134041,
+      "starsToday": 1065,
       "themeScore": 3,
       "homepage": "https://impeccable.style",
       "pushedAt": "2026-12-29T15:40:39Z",
@@ -83,35 +71,47 @@
       "readme": "# Impeccable\n\nThe bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's new, and checks the result with `critique` and `audit`.\n\nFrom your project root:\n\n```bash\nnpx impeccable install\n```\n\nIt installs the skills for your coding tools. No account needed.\n\nReload your coding tool, then run `/impeccable init` in your agent (`$impeccable init` on Codex).\n\nWorks with Claude Code, Grok Build, Codex CLI, GitHub Copilot, Devin, Replit Agent, Gemini CLI, OpenCode, Google Antigravity, Kiro, Trae, Rovo Dev, Qoder, Mistral Vibe, Pi, Hermes Agent, DeepSeek Harness, Veto, and Muse. Full docs live at [impeccable.style/docs](https://impeccable.style/docs).\n\n| Without Impeccable | With Impeccable |\n|---|---|\n| ![Villa Castagneto built without Impeccable: cream background, a thin serif headline with an italic accent, two pill buttons, and flat vector illustrations in rounded cards](https://github.com/pbakaus/impeccable/raw/main/docs/images/readme-without.webp) | ![Villa Castagneto built with Impeccable: a full-bleed engraved night scene of the villa on its cliff above the sea, a condensed cream and vermilion headline, and a month strip along the bottom](https://github.com/pbakaus/impeccable/raw/main/docs/images/readme-with.webp) |\n\nSame model (Fable 5.1), same brief: a fourteen-room family guesthouse on the Ligurian coast. Without Impeccable, it builds the tasteful default: cream page, thin serif, italic accent, "
     },
     {
-      "repo": "shinyobjectz/raea",
-      "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-      "lang": "TypeScript",
-      "totalStars": 7885,
-      "starsToday": 295,
+      "repo": "yushui2022/Moltskin-Browser",
+      "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).",
+      "lang": "Python",
+      "totalStars": 2831,
+      "starsToday": 520,
       "themeScore": 3,
-      "homepage": "https://raea.io",
-      "pushedAt": "2026-12-30T01:01:28Z",
-      "license": "NOASSERTION",
-      "readme": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/logo/cat-white.svg\">\n    <img src=\"docs/logo/cat-black.svg\" width=\"72\" alt=\"raea's cat\">\n  </picture>\n</p>\n\n<h1 align=\"center\">raea</h1>\n\n<p align=\"center\"><b>Render Anything Engine</b> <i>(for Anyone)</i></p>\n\n<p align=\"center\">\n  Tell your AI what to make. Videos, motion graphics, 3D and games, written as React and TypeScript<br>\n  (the code your AI already writes) and rendered on your own GPU.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://raea.io\">raea.io</a> ·\n  <a href=\"https://raea.io/made/\">Made in raea</a> ·\n  <a href=\"https://raea.io/why/\">Why raea</a> ·\n  <a href=\"https://raea.io/learn/\">Docs</a> ·\n  <a href=\"https://github.com/shinyobjectz/raea/releases\">Releases</a>\n</p>\n\n<p align=\"center\">\n  <img alt=\"licence FSL-1.1-ALv2\" src=\"https://img.shields.io/badge/licence-FSL--1.1--ALv2-black\">\n  <img alt=\"latest release\" src=\"https://img.shields.io/github/v/release/shinyobjectz/raea?label=release&color=black\">\n  <img alt=\"macOS, Apple Silicon\" src=\"https://img.shields.io/badge/macOS-Apple%20Silicon-black\">\n  <img alt=\"Linux x86_64\" src=\"https://img.shields.io/badge/Linux-x86__64-black\">\n  <img alt=\"Windows x86_64\" src=\"https://img.shields.io/badge/Windows-x86__64-black\">\n</p>\n\n---\n\n> raea releases experimentally and often, so the newest release is always on\n> [Releases](https://github.com/shinyobjectz/raea/releases). The app is unstable for now, especially on Linux and\n> Windows: "
+      "homepage": "https://moltskin.org/zh/",
+      "pushedAt": "2026-12-31T00:56:01Z",
+      "license": "MIT",
+      "readme": "<div align=\"center\">\n\n<picture>\n  <img src=\"docs/logo-wordmark.svg\" width=\"280\" alt=\"Moltskin\">\n</picture>\n\n### Open-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents\n\n<p>\n  <a href=\"https://trendshift.io/repositories/400561?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-400561\" target=\"_blank\" rel=\"noopener noreferrer\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://trendshift.io/api/badge/repositories/400561?theme=dark\">\n      <img src=\"https://trendshift.io/api/badge/repositories/400561\" alt=\"yushui2022/Moltskin-Browser | Trendshift\" width=\"250\" height=\"55\">\n    </picture>\n  </a>\n</p>\n\n<p>\n  <a href=\"https://github.com/yushui2022/Moltskin-Browser/releases/tag/v1.0.21\"><img src=\"https://img.shields.io/badge/Release-v1.0.21-2563eb?style=flat-square\" alt=\"Release v1.0.21\"></a>\n  <a href=\"https://github.com/yushui2022/Moltskin-Browser/releases\"><img src=\"https://img.shields.io/github/downloads/yushui2022/Moltskin-Browser/total?style=flat-square&amp;label=Downloads&amp;color=brightgreen\" alt=\"GitHub Downloads\"></a>\n  <img src=\"https://img.shields.io/badge/Chromium-159.0.8154.113-0f172a?style=flat-square\" alt=\"Chromium 159.0.8154.113\">\n  <img src=\"https://img.shields.io/badge/OS-macOS_arm64_%7C_Windows_x64_%7C_Linux_x86__64-475569?style=flat-square\" alt=\"OS\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/License-MIT-16a34a?style=flat-square\" alt=\"MIT License\"></a>\n</p>\n\n<p>\n  <s"
+    },
+    {
+      "repo": "OpenBMB/VoxCPM",
+      "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "lang": "Python",
+      "totalStars": 46740,
+      "starsToday": 495,
+      "themeScore": 3,
+      "homepage": "https://voxcpm.com",
+      "pushedAt": "2026-11-09T07:36:59Z",
+      "license": "Apache-2.0",
+      "readme": "<h2 align=\"center\">VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning</h2>\n\n<p align=\"center\">\n  <b>English</b> | <a href=\"./README_zh.md\">中文</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/OpenBMB/VoxCPM/\"><img src=\"https://img.shields.io/badge/Project%20Page-GitHub-blue\" alt=\"Project Page\"></a>\n  <a href=\"https://huggingface.co/spaces/OpenBMB/VoxCPM-Demo\"><img src=\"https://img.shields.io/badge/Live%20Playground-Demo-orange\" alt=\"Live Playground\"></a>\n  <a href=\"https://voxcpm.readthedocs.io/en/latest/\"><img src=\"https://img.shields.io/badge/Docs-ReadTheDocs-8CA1AF\" alt=\"Documentation\"></a>\n  <a href=\"https://huggingface.co/openbmb/VoxCPM2\"><img src=\"https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-VoxCPM2-yellow\" alt=\"Hugging Face\"></a>\n  <a href=\"https://modelscope.cn/models/OpenBMB/VoxCPM2\"><img src=\"https://img.shields.io/badge/ModelScope-VoxCPM2-purple\" alt=\"ModelScope\"></a>\n  <a href=\"https://openbmb.github.io/voxcpm2-demopage/\"><img src=\"https://img.shields.io/badge/DemoPage-Audio Samples-red\" alt=\"DemoPage\"></a>\n  <a href=\"https://arxiv.org/abs/2606.06928\"><img src=\"https://img.shields.io/badge/arXiv-VoxCPM2%20Technical%20Report-red\" alt=\"VoxCPM2 Technical Report\"></a>\n</p>\n\n<div align=\"center\">\n  <img src=\"assets/voxcpm_logo.png\" alt=\"VoxCPM Logo\" width=\"35%\">\n  <br><br>\n  <a href=\"https://trendshift.io/repositories/17704\" target=\"_blank\"><img src=\"https://trendshift.io/api/badge/repos"
+    },
+    {
+      "repo": "cursor/plugins",
+      "desc": "Cursor plugin specification and official plugins",
+      "lang": "TypeScript",
+      "totalStars": 32749,
+      "starsToday": 2574,
+      "themeScore": 0,
+      "homepage": "",
+      "pushedAt": "2026-12-31T01:12:41Z",
+      "license": "",
+      "readme": "# Cursor plugins\n\nOfficial Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own `.cursor-plugin/plugin.json` manifest.\n\n## Plugins\n\n| `name` | Plugin | Author | Category | `description` (from marketplace) |\n|:-------|:-------|:-------|:---------|:-------------------------------------|\n| `teaching` | [Teaching](teaching/) | Cursor | Utilities | Skill mapping, practice plans, and learning retrospectives. |\n| `continual-learning` | [Continual Learning](continual-learning/) | Eric Zakariasson | Developer Tools | Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. |\n| `cursor-team-kit` | [Cursor Team Kit](cursor-team-kit/) | Eric Zakariasson | Developer Tools | Internal team workflows for CI, code review, shipping, local automation, and verification. |\n| `thermos` | [Thermos](thermos/) | Cursor | Developer Tools | Thermo-nuclear branch review: deep security/correctness audits, harsh code-quality rubrics, parallel subagents, thermos orchestration, and optional merge-ready PR flows. |\n| `create-plugin` | [Create Plugin](create-plugin/) | Cursor | Developer Tools | Scaffold and validate new agent plugins. |\n| `ralph-loop` | [Ralph Loop](ralph-loop/) | Cursor | Developer Tools | Iterative self-referential AI loops using the Ralph Wiggum technique. |\n| `agent-compatibility` | [Agent Compatibility](agent-compatibility/) | Cursor | Developer Tools |"
     },
     {
       "repo": "BitterSecurity/Decepticon",
       "desc": "Autonomous Hacking Agent for Red Team",
       "lang": "Python",
-      "totalStars": 30474,
-      "starsToday": 2508,
-      "themeScore": 0,
-      "homepage": "https://decepticon.red",
-      "pushedAt": "2026-12-30T01:29:25Z",
-      "license": "Apache-2.0",
-      "readme": "<a href=\"README.md\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-English-blue?style=for-the-badge&amp;labelColor=30363d\"/>\n    <img src=\"https://img.shields.io/badge/Language-English-blue?style=for-the-badge\" alt=\"English\"/>\n  </picture>\n</a>\n<a href=\"README_KO.md\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-한국어-red?style=for-the-badge&amp;labelColor=30363d\"/>\n    <img src=\"https://img.shields.io/badge/Language-한국어-red?style=for-the-badge\" alt=\"한국어\"/>\n  </picture>\n</a>\n<a href=\"README_TR.md\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-Türkçe-teal?style=for-the-badge&amp;labelColor=30363d\"/>\n    <img src=\"https://img.shields.io/badge/Language-Türkçe-teal?style=for-the-badge\" alt=\"Türkçe\"/>\n  </picture>\n</a>\n<a href=\"https://zdoc.app/de/BitterSecurity/Decepticon\" title=\"Deutsch — external automatic translation\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-Deutsch-B8860B?style=for-the-badge&amp;labelColor=30363d\"/>\n    <img src=\"https://img.shields.io/badge/Language-Deutsch-B8860B?style=for-the-badge\" alt=\"Deutsch\"/>\n  </picture>\n</a>\n<a href=\"https://zdoc.app/es/BitterSecurity/Decepticon\" title=\"Español — external automatic translation\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/"
-    },
-    {
-      "repo": "Thysrael/Horizon",
-      "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "lang": "Python",
       "totalStars": 0,
-      "starsToday": 1197,
+      "starsToday": 2052,
       "themeScore": 0
     },
     {
@@ -119,24 +119,24 @@
       "desc": "Skills for Real Engineers. Straight from my .agents directory.",
       "lang": "Shell",
       "totalStars": 0,
-      "starsToday": 1134,
+      "starsToday": 1689,
       "themeScore": 0
     }
   ],
   "recentTitles": [
-    "外套别老老实实穿好：披着、敞开、滑下肩的 5 种拍法",
-    "一身衣服别超过三个颜色：5 张对镜照看同色、呼应和提亮",
-    "租手机拍演唱会火了：同样放大十倍，为什么有的看得清脸，有的只剩色块",
     "六个人聚餐 AA，为什么总会越点越多？「搭便车」：多点一道菜，你只付六分之一",
     "冬天的毛衣怎么拍不臃肿：5 张示范看收腰、领口和机位",
     "网易云年度报告刷屏：给孩子放了几天儿歌，App 怎么就认定你爱听",
-    "冬天一开门就「啪」一下？先拿手掌贴墙，别伸手指：静电疼不疼，看它从哪儿走"
+    "冬天一开门就「啪」一下？先拿手掌贴墙，别伸手指：静电疼不疼，看它从哪儿走",
+    "斜肩、一字肩怎么拍才不别扭：6 张示范看领口、头发和手",
+    "微软承认 Win11 搜索要大修：同一个文件，为什么这边一秒找到，那边要等八分钟",
+    "排队总是隔壁更快？三条队里，你本来就有三分之二的机会站错"
   ],
   "recentOpenings": [
     "weekly-2026-12-13.md: 这一期挑的四篇文章，主题各不相同：一篇测评给工具调用把关的小模型，一篇是做了一年 coding agent 的复盘，一篇是 GitHub 让 Agent 每天审计其他 Agent 的运行记录，还有一份专挑 AI 生成界面毛病的清单。但放在一起读，结论出奇一致：**Agent 干活的那一环越来越强，真正拉开差距的是「谁来检查它」那一环。** 而且检查这件事本身也有门道。守卫模型会漏、会误杀、会给出自",
+    "theory-2026-12-31.md: <!-- category: 数学 · 概率与统计 | no: 023 | minutes: 8 --> 元旦前后去超市，结账口开了三个，队伍看着一样长。你挑了中间那条，站定，然后眼看着左边那条一个接一个往前走。",
     "theory-2026-12-30.md: <!-- category: 物理 · 身边的力热声光 | no: 021 | minutes: 7 --> 走到门口，手刚伸向门把手，「啪」。手指一缩，下一次再开门，人就有点犹豫了。",
     "theory-2026-12-29.md: <!-- category: 经济 · 博弈与价格 | no: 019 | minutes: 7 --> 年底约饭，六个人坐下来，有人先说一句：「今天 AA 啊，别客气。」",
-    "theory-2026-12-28.md: <!-- category: 心理 · 判断与决策 | no: 017 | minutes: 7 --> 元旦前的周末，你盘算得好好的：上午收衣柜，下午擦窗拖地，晚上还能出去吃顿饭。",
-    "theory-2026-12-27.md: <!-- category: 化学 · 厨房与清洁 | no: 015 | minutes: 7 --> 周末蒸了一锅馒头，吃不完，装进保鲜袋，扎紧，放进冷藏室。第二天早上拿出来一捏，硬了，掰开还掉渣。"
+    "theory-2026-12-28.md: <!-- category: 心理 · 判断与决策 | no: 017 | minutes: 7 --> 元旦前的周末，你盘算得好好的：上午收衣柜，下午擦窗拖地，晚上还能出去吃顿饭。"
   ]
 }
