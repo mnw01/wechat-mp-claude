@@ -1,0 +1,24 @@
+{
+ "outDir": "outbox/2027-01-01-science",
+ "figures": [],
+ "cover": {
+  "photo": "outbox/2027-01-01-science/cover-photo.jpg",
+  "kicker": "用好 AI · No.026",
+  "title": [
+   "AI 为什么",
+   "总顺着你"
+  ],
+  "subtitle": [
+   "叮嘱它别讨好",
+   "不如换一种问法"
+  ],
+  "focus": "100% 100%",
+  "zoom": 1,
+  "overlay": "<svg width=\"900\" height=\"383\"><path d=\"M430 296 L462 296 L508 250 Z\" fill=\"#C2553A\"/><rect x=\"318\" y=\"284\" width=\"166\" height=\"60\" rx=\"16\" fill=\"#C2553A\"/><text x=\"401.0\" y=\"323.72\" font-size=\"27\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\" font-family=\"Noto Sans CJK SC,WenQuanYi Zen Hei,sans-serif\">你说得对！</text></svg>",
+  "square": {
+   "focus": "100% 100%",
+   "zoom": 1,
+   "overlay": "<svg width=\"500\" height=\"500\"><path d=\"M110 412 L145 412 L172 356 Z\" fill=\"#C2553A\"/><rect x=\"24\" y=\"400\" width=\"160\" height=\"58\" rx=\"16\" fill=\"#C2553A\"/><text x=\"104.0\" y=\"438.36\" font-size=\"26\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\" font-family=\"Noto Sans CJK SC,WenQuanYi Zen Hei,sans-serif\">你说得对！</text></svg>"
+  }
+ }
+}

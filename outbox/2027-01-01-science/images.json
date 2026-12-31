@@ -1,0 +1,42 @@
+[
+  {
+    "file": "fig1-thumb.jpg",
+    "title": "photo-1596230529625-7ee10f7b09b6",
+    "author": "Jan Antonin Kolar",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/persons-hand-on-white-round-board-uYmF6ncEgLY"
+  },
+  {
+    "file": "fig2-mirror.jpg",
+    "title": "photo-1690434715190-304ef9abbda6",
+    "author": "Chase Kennedy",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/a-person-reaching-out-their-hand-to-touch-a-mirror-uvmTg80KJ4o"
+  },
+  {
+    "file": "fig3-letter.jpg",
+    "title": "photo-1634562876572-5abe57afcceb",
+    "author": "Towfiqu barbhuiya",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/a-pen-sitting-on-top-of-a-piece-of-paper-6FpGIdn45_A"
+  },
+  {
+    "file": "fig4-pencil.jpg",
+    "title": "photo-1581431886288-e216ea4ccf3f",
+    "author": "Kelly Sikkema",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/person-holding-red-pencil-writing-on-white-paper-Plso5cHu9w0"
+  },
+  {
+    "file": "cover-photo.jpg",
+    "title": "photo-1774493417870-5b7a9865f8da",
+    "author": "David Clode",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/a-red-macaw-parrot-with-green-background-cf2tYcXkmlI"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "id": "2027-01-01-science",
+  "type": "science",
+  "date": "2027-01-01",
+  "markdown": "2027-01-01-science.md",
+  "target": "science-2027-01-01.md",
+  "title": "AI 年终信刷屏：明明叮嘱它「别讨好我」，为什么它还是句句在夸你",
+  "digest": "AI 爱顺着人说，是训练时学来的。为什么「别讨好我」不太管用，「你确定吗」反而坏事，附 5 个能直接用的问法",
+  "assetsDir": "outbox/2027-01-01-science",
+  "cover": "outbox/2027-01-01-science/cover.jpg",
+  "author": ""
+}
