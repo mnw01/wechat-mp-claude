@@ -1,0 +1,12 @@
+{
+  "id": "2027-01-02-card-x",
+  "type": "card",
+  "date": "2027-01-02",
+  "repo": "",
+  "attempts": 1,
+  "host": "PHQC",
+  "status": "failed",
+  "error": "图片上传失败: 微信接口错误 40164: invalid ip 36.76.250.241 ipv6 ::ffff:36.76.250.241, not in whitelist rid: 6b383701-0f380036-434c90d2（当前出口 IP: 36.76.250.241，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
+  "finishedAt": "2027-01-01T23:30:09.794Z",
+  "localDate": "2027-01-02"
+}

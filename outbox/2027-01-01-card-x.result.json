@@ -3,10 +3,10 @@
   "type": "card",
   "date": "2027-01-01",
   "repo": "",
-  "attempts": 1,
+  "attempts": 2,
   "host": "PHQC",
   "status": "failed",
-  "error": "图片上传失败: 微信接口错误 40164: invalid ip 36.76.250.241 ipv6 ::ffff:36.76.250.241, not in whitelist rid: 6b36e57d-14f5e84e-02f4e7c5（当前出口 IP: 36.76.250.241，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
-  "finishedAt": "2026-12-31T23:30:05.846Z",
-  "localDate": "2027-01-01"
+  "error": "图片上传失败: 微信接口错误 40164: invalid ip 36.76.250.241 ipv6 ::ffff:36.76.250.241, not in whitelist rid: 6b3836fd-3c66fdc7-7ec5f6bf（当前出口 IP: 36.76.250.241，请添加到 公众号后台→设置与开发→基本配置→IP白名单）",
+  "finishedAt": "2027-01-01T23:30:07.081Z",
+  "localDate": "2027-01-02"
 }
