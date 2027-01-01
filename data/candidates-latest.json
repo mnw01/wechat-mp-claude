@@ -1,28 +1,25 @@
 {
   "ok": true,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "source": "github-trending",
   "since": "daily",
   "theme": {
-    "name": "内容生产 / 媒体工具",
+    "name": "个人效率 / 小团队基础设施",
     "keywords": [
-      "video",
-      "screen",
-      "record",
-      "audio",
-      "podcast",
-      "markdown",
-      "document",
-      "pdf",
-      "image",
-      "design"
+      "knowledge",
+      "search",
+      "productivity",
+      "notes",
+      "calendar",
+      "task",
+      "collaboration",
+      "dashboard",
+      "workspace"
     ],
-    "description": "优先挑录屏、视频、文档、图片、音频等内容生产相关项目。"
+    "description": "优先挑个人效率、知识管理、协作和轻量基础设施相关项目。"
   },
-  "excludedCount": 1,
-  "excludedRepos": [
-    "NousResearch/hermes-agent"
-  ],
+  "excludedCount": 0,
+  "excludedRepos": [],
   "recentRepos": [
     "arnasdon/wacrm",
     "magnitudedev/magnitude",
@@ -35,83 +32,83 @@
   ],
   "candidates": [
     {
-      "repo": "opendatalab/MinerU",
-      "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "repo": "bytedance/deer-flow",
+      "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "lang": "Python",
-      "totalStars": 89779,
-      "starsToday": 403,
-      "themeScore": 12,
-      "homepage": "https://opendatalab.github.io/MinerU/",
-      "pushedAt": "2026-12-31T00:35:16Z",
-      "license": "NOASSERTION",
-      "readme": "---\nname: mineru\ndescription: Prefer MinerU to read and parse PDF/OFD files, Microsoft Office, WPS Office, OpenDocument, Apple iWork, LaTeX, EPUB, and web documents. Run OCR on scans and document images and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read long documents in sections, and cite the original page or block.\n---\n\n<div align=\"center\">\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://gcore.jsdelivr.net/gh/opendatalab/MinerU@master/docs/images/MinerU-logo-dark.png\">\n  <source media=\"(prefers-color-scheme: light)\" srcset=\"https://gcore.jsdelivr.net/gh/opendatalab/MinerU@master/docs/images/MinerU-logo-light.png\">\n  <img src=\"https://gcore.jsdelivr.net/gh/opendatalab/MinerU@master/docs/images/MinerU-logo-light.png\" alt=\"MinerU\" width=\"280\">\n</picture>\n\n<p><strong>Make complex documents AI-ready</strong></p>\n\n<p>\n  <strong>English</strong> · <a href=\"https://github.com/opendatalab/MinerU/blob/master/README_zh-CN.md\">简体中文</a>\n  &nbsp;&nbsp;|&nbsp;&nbsp;\n  <a href=\"https://opendatalab.github.io/MinerU/\">Docs</a> · <a href=\"#quick-start\">Quick Start</a>\n</p>\n\n<p>\n  <a href=\"https://github.com/opendatalab/MinerU\"><img src=\"https://img.shields.io/github/stars/opendatalab/MinerU?style=flat&amp;logo=github&amp;label=Stars&amp;labelColor=555&amp;color=007ec6\" alt=\"GitHub Stars\"></a>\n  <a href=\"https://github.com/opendatalab/MinerU\"><img src=\"https://img.shields.io/github/forks/opendatalab/MinerU?style=fla"
+      "totalStars": 88307,
+      "starsToday": 376,
+      "themeScore": 9,
+      "homepage": "https://deerflow.tech",
+      "pushedAt": "2027-01-01T01:48:20Z",
+      "license": "MIT",
+      "readme": "English | [中文](README_zh.md) | [日本語](README_ja.md) | [Français](README_fr.md) | [Русский](README_ru.md) | [Português](README_pt.md) | [한국어](README_ko.md)\n\n[![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)](backend/pyproject.toml)\n[![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933?logo=node.js&logoColor=white)](Makefile)\n[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)\n\n<a href=\"https://trendshift.io/repositories/14699\" target=\"_blank\"><img src=\"https://trendshift.io/api/badge/repositories/14699\" alt=\"bytedance%2Fdeer-flow | Trendshift\" style=\"width: 250px; height: 55px;\" width=\"250\" height=\"55\"/></a>\n> On February 28th, 2026, DeerFlow claimed the 🏆 #1 spot on GitHub Trending following the launch of version 2. Thanks a million to our incredible community — you made this happen! 💪🔥\n\nDeerFlow (**D**eep **E**xploration and **E**fficient **R**esearch **Flow**) is an open-source **super agent harness** that orchestrates **sub-agents**, **memory**, and **sandboxes** to do almost anything — powered by **extensible skills**.\n\nhttps://github.com/user-attachments/assets/a8bcadc4-e040-4cf2-8fda-dd768b999c18\n\n> [!NOTE]\n> **DeerFlow 2.0 is a ground-up rewrite.** It shares no code with v1. If you're looking for the original Deep Research framework, it's maintained on the [`1.x` branch](https://github.com/bytedance/deer-flow/tree/main-1.x) — contributions there are still welcome. Active development has move"
+    },
+    {
+      "repo": "hatchet-dev/hatchet",
+      "desc": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "lang": "Go",
+      "totalStars": 8781,
+      "starsToday": 35,
+      "themeScore": 6,
+      "homepage": "https://hatchet.run",
+      "pushedAt": "2026-12-31T23:09:59Z",
+      "license": "MIT",
+      "readme": "<div align=\"center\">\n<a href =\"https://hatchet.run?utm_source=github&utm_campaign=readme\">\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/hatchet_logo_dark.svg\">\n  <img width=\"200\" alt=\"Hatchet Logo\" src=\"./assets/hatchet_logo_light.svg\">\n</picture>\n</a>\n\n### An orchestration engine for background tasks, AI agents, and durable workflows\n\n[![Docs](https://img.shields.io/badge/docs-docs.hatchet.run-3F16E4)](https://docs.hatchet.run) [![License: MIT](https://img.shields.io/badge/License-MIT-purple.svg)](https://opensource.org/licenses/MIT) [![Go Reference](https://pkg.go.dev/badge/github.com/hatchet-dev/hatchet.svg)](https://pkg.go.dev/github.com/hatchet-dev/hatchet) [![NPM Downloads](https://img.shields.io/npm/dm/%40hatchet-dev%2Ftypescript-sdk)](https://www.npmjs.com/package/@hatchet-dev/typescript-sdk)\n\n[![Discord](https://img.shields.io/discord/1088927970518909068?style=social&logo=discord)](https://hatchet.run/discord)\n[![Twitter](https://img.shields.io/twitter/url/https/twitter.com/hatchet-dev.svg?style=social&label=Follow%20%40hatchet-dev)](https://twitter.com/hatchet_dev)\n[![GitHub Repo stars](https://img.shields.io/github/stars/hatchet-dev/hatchet?style=social)](https://github.com/hatchet-dev/hatchet)\n\n  <p align=\"center\">\n    <a href=\"https://cloud.hatchet.run?utm_source=github&utm_medium=readme\">Hatchet Cloud</a>\n    ·\n    <a href=\"https://docs.hatchet.run\">Documentation</a>\n    ·\n    <a href=\"https://hatchet.run\">Website</a>\n    ·\n    <a hr"
     },
     {
       "repo": "0x0funky/agent-sprite-forge",
       "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "lang": "Python",
-      "totalStars": 14831,
-      "starsToday": 2326,
+      "totalStars": 15980,
+      "starsToday": 1260,
       "themeScore": 3,
       "homepage": "",
-      "pushedAt": "2026-12-29T21:19:52Z",
+      "pushedAt": "2026-12-31T19:33:36Z",
       "license": "MIT",
-      "readme": "# Agent Sprite Forge\n\nLanguages: [English](./README.md) | [繁體中文](./README.zh-TW.md) | [简体中文](./README.zh-CN.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md) | [Français](./README.fr.md) | [Tiếng Việt](./README.vi.md)\n\n<p align=\"center\">\n  <img src=\"./src/banner.png\" alt=\"Agent Sprite Forge banner\" width=\"900\" />\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/42911?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-42911\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/42911\" alt=\"0x0funky%2Fagent-sprite-forge | Trendshift\" width=\"250\" height=\"55\"/></a>\n</p>\n\n<p align=\"center\">\n  <strong>Agent skills that turn a request into 2D game art: characters, moves, maps, and whole games you can play in the browser.</strong>\n  <br />\n  For Claude Code, Codex, Grok and Antigravity. <a href=\"#one-ai-subscription-is-enough\">One AI subscription is enough</a>, and you need no API key.\n</p>\n\n<p align=\"center\">\n  <a href=\"#the-film-piece-by-piece\">See it move</a> ·\n  <a href=\"#one-ai-subscription-is-enough\">Which AI?</a> ·\n  <a href=\"#quickstart\">Quickstart</a> ·\n  <a href=\"#what-it-makes\">What it makes</a> ·\n  <a href=\"#what-to-say\">Prompts</a> ·\n  <a href=\"#games-made-with-it\">Games</a> ·\n  <a href=\"#all-pages\">All pages</a> ·\n  <a href=\"./CHANGELOG.md\">Changelog</a>\n</p>\n\nhttps://github.com/user-attachments/assets/bb634632-095b-49b0-a449-2b556d8c60c4\n\n<p align=\"center\">\n  The scenes, "
+      "readme": "# Agent Sprite Forge\n\nLanguages: [English](./README.md) | [繁體中文](./README.zh-TW.md) | [简体中文](./README.zh-CN.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md) | [Français](./README.fr.md) | [Tiếng Việt](./README.vi.md) | [Türkçe](./README.tr.md)\n\n<p align=\"center\">\n  <img src=\"./src/banner.png\" alt=\"Agent Sprite Forge banner\" width=\"900\" />\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/42911?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-42911\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/42911\" alt=\"0x0funky%2Fagent-sprite-forge | Trendshift\" width=\"250\" height=\"55\"/></a>\n</p>\n\n<p align=\"center\">\n  <strong>Agent skills that turn a request into 2D game art in the style you want: characters, moves, maps, and whole games you can play in the browser.</strong>\n  <br />\n  For Claude Code, Codex, Grok and Antigravity. <a href=\"#one-ai-subscription-is-enough\">One AI subscription is enough</a>, and you need no API key.\n</p>\n\n<p align=\"center\">\n  <a href=\"#one-fight-eight-styles\">Eight styles</a> ·\n  <a href=\"#the-film-piece-by-piece\">See it move</a> ·\n  <a href=\"#one-ai-subscription-is-enough\">Which AI?</a> ·\n  <a href=\"#quickstart\">Quickstart</a> ·\n  <a href=\"#what-it-makes\">What it makes</a> ·\n  <a href=\"#what-to-say\">Prompts</a> ·\n  <a href=\"#games-made-with-it\">Games</a> ·\n  <a href=\"#all-pages\">All pages</a> ·\n  <a href=\"./CHANGELOG.md\">Changelog</a>\n</p>\n\nhttps://gi"
     },
     {
-      "repo": "pbakaus/impeccable",
-      "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "lang": "Rust",
-      "totalStars": 134041,
-      "starsToday": 1065,
-      "themeScore": 3,
-      "homepage": "https://impeccable.style",
-      "pushedAt": "2026-12-29T15:40:39Z",
-      "license": "Apache-2.0",
-      "readme": "# Impeccable\n\nThe bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's new, and checks the result with `critique` and `audit`.\n\nFrom your project root:\n\n```bash\nnpx impeccable install\n```\n\nIt installs the skills for your coding tools. No account needed.\n\nReload your coding tool, then run `/impeccable init` in your agent (`$impeccable init` on Codex).\n\nWorks with Claude Code, Grok Build, Codex CLI, GitHub Copilot, Devin, Replit Agent, Gemini CLI, OpenCode, Google Antigravity, Kiro, Trae, Rovo Dev, Qoder, Mistral Vibe, Pi, Hermes Agent, DeepSeek Harness, Veto, and Muse. Full docs live at [impeccable.style/docs](https://impeccable.style/docs).\n\n| Without Impeccable | With Impeccable |\n|---|---|\n| ![Villa Castagneto built without Impeccable: cream background, a thin serif headline with an italic accent, two pill buttons, and flat vector illustrations in rounded cards](https://github.com/pbakaus/impeccable/raw/main/docs/images/readme-without.webp) | ![Villa Castagneto built with Impeccable: a full-bleed engraved night scene of the villa on its cliff above the sea, a condensed cream and vermilion headline, and a month strip along the bottom](https://github.com/pbakaus/impeccable/raw/main/docs/images/readme-with.webp) |\n\nSame model (Fable 5.1), same brief: a fourteen-room family guesthouse on the Ligurian coast. Without Impeccable, it builds the tasteful default: cream page, thin serif, italic accent, "
-    },
-    {
-      "repo": "yushui2022/Moltskin-Browser",
-      "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).",
-      "lang": "Python",
-      "totalStars": 2831,
-      "starsToday": 520,
-      "themeScore": 3,
-      "homepage": "https://moltskin.org/zh/",
-      "pushedAt": "2026-12-31T00:56:01Z",
-      "license": "MIT",
-      "readme": "<div align=\"center\">\n\n<picture>\n  <img src=\"docs/logo-wordmark.svg\" width=\"280\" alt=\"Moltskin\">\n</picture>\n\n### Open-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents\n\n<p>\n  <a href=\"https://trendshift.io/repositories/400561?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-400561\" target=\"_blank\" rel=\"noopener noreferrer\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://trendshift.io/api/badge/repositories/400561?theme=dark\">\n      <img src=\"https://trendshift.io/api/badge/repositories/400561\" alt=\"yushui2022/Moltskin-Browser | Trendshift\" width=\"250\" height=\"55\">\n    </picture>\n  </a>\n</p>\n\n<p>\n  <a href=\"https://github.com/yushui2022/Moltskin-Browser/releases/tag/v1.0.21\"><img src=\"https://img.shields.io/badge/Release-v1.0.21-2563eb?style=flat-square\" alt=\"Release v1.0.21\"></a>\n  <a href=\"https://github.com/yushui2022/Moltskin-Browser/releases\"><img src=\"https://img.shields.io/github/downloads/yushui2022/Moltskin-Browser/total?style=flat-square&amp;label=Downloads&amp;color=brightgreen\" alt=\"GitHub Downloads\"></a>\n  <img src=\"https://img.shields.io/badge/Chromium-159.0.8154.113-0f172a?style=flat-square\" alt=\"Chromium 159.0.8154.113\">\n  <img src=\"https://img.shields.io/badge/OS-macOS_arm64_%7C_Windows_x64_%7C_Linux_x86__64-475569?style=flat-square\" alt=\"OS\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/License-MIT-16a34a?style=flat-square\" alt=\"MIT License\"></a>\n</p>\n\n<p>\n  <s"
-    },
-    {
-      "repo": "OpenBMB/VoxCPM",
-      "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
-      "lang": "Python",
-      "totalStars": 46740,
-      "starsToday": 495,
-      "themeScore": 3,
-      "homepage": "https://voxcpm.com",
-      "pushedAt": "2026-11-09T07:36:59Z",
-      "license": "Apache-2.0",
-      "readme": "<h2 align=\"center\">VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning</h2>\n\n<p align=\"center\">\n  <b>English</b> | <a href=\"./README_zh.md\">中文</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/OpenBMB/VoxCPM/\"><img src=\"https://img.shields.io/badge/Project%20Page-GitHub-blue\" alt=\"Project Page\"></a>\n  <a href=\"https://huggingface.co/spaces/OpenBMB/VoxCPM-Demo\"><img src=\"https://img.shields.io/badge/Live%20Playground-Demo-orange\" alt=\"Live Playground\"></a>\n  <a href=\"https://voxcpm.readthedocs.io/en/latest/\"><img src=\"https://img.shields.io/badge/Docs-ReadTheDocs-8CA1AF\" alt=\"Documentation\"></a>\n  <a href=\"https://huggingface.co/openbmb/VoxCPM2\"><img src=\"https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-VoxCPM2-yellow\" alt=\"Hugging Face\"></a>\n  <a href=\"https://modelscope.cn/models/OpenBMB/VoxCPM2\"><img src=\"https://img.shields.io/badge/ModelScope-VoxCPM2-purple\" alt=\"ModelScope\"></a>\n  <a href=\"https://openbmb.github.io/voxcpm2-demopage/\"><img src=\"https://img.shields.io/badge/DemoPage-Audio Samples-red\" alt=\"DemoPage\"></a>\n  <a href=\"https://arxiv.org/abs/2606.06928\"><img src=\"https://img.shields.io/badge/arXiv-VoxCPM2%20Technical%20Report-red\" alt=\"VoxCPM2 Technical Report\"></a>\n</p>\n\n<div align=\"center\">\n  <img src=\"assets/voxcpm_logo.png\" alt=\"VoxCPM Logo\" width=\"35%\">\n  <br><br>\n  <a href=\"https://trendshift.io/repositories/17704\" target=\"_blank\"><img src=\"https://trendshift.io/api/badge/repos"
-    },
-    {
-      "repo": "cursor/plugins",
-      "desc": "Cursor plugin specification and official plugins",
+      "repo": "firecrawl/firecrawl",
+      "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "lang": "TypeScript",
-      "totalStars": 32749,
-      "starsToday": 2574,
-      "themeScore": 0,
-      "homepage": "",
-      "pushedAt": "2026-12-31T01:12:41Z",
-      "license": "",
-      "readme": "# Cursor plugins\n\nOfficial Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own `.cursor-plugin/plugin.json` manifest.\n\n## Plugins\n\n| `name` | Plugin | Author | Category | `description` (from marketplace) |\n|:-------|:-------|:-------|:---------|:-------------------------------------|\n| `teaching` | [Teaching](teaching/) | Cursor | Utilities | Skill mapping, practice plans, and learning retrospectives. |\n| `continual-learning` | [Continual Learning](continual-learning/) | Eric Zakariasson | Developer Tools | Incremental transcript-driven memory updates for AGENTS.md using high-signal bullet points only. |\n| `cursor-team-kit` | [Cursor Team Kit](cursor-team-kit/) | Eric Zakariasson | Developer Tools | Internal team workflows for CI, code review, shipping, local automation, and verification. |\n| `thermos` | [Thermos](thermos/) | Cursor | Developer Tools | Thermo-nuclear branch review: deep security/correctness audits, harsh code-quality rubrics, parallel subagents, thermos orchestration, and optional merge-ready PR flows. |\n| `create-plugin` | [Create Plugin](create-plugin/) | Cursor | Developer Tools | Scaffold and validate new agent plugins. |\n| `ralph-loop` | [Ralph Loop](ralph-loop/) | Cursor | Developer Tools | Iterative self-referential AI loops using the Ralph Wiggum technique. |\n| `agent-compatibility` | [Agent Compatibility](agent-compatibility/) | Cursor | Developer Tools |"
+      "totalStars": 227399,
+      "starsToday": 1189,
+      "themeScore": 3,
+      "homepage": "https://firecrawl.dev",
+      "pushedAt": "2026-12-31T20:42:32Z",
+      "license": "AGPL-3.0",
+      "readme": "<h3 align=\"center\">\n  <a name=\"readme-top\"></a>\n  <img\n    src=\"https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/firecrawl_logo.png\"\n    height=\"200\"\n  >\n</h3>\n\n<div align=\"center\">\n  <a href=\"https://github.com/firecrawl/firecrawl/blob/main/LICENSE\">\n    <img src=\"https://img.shields.io/github/license/firecrawl/firecrawl\" alt=\"License\">\n  </a>\n  <a href=\"https://pepy.tech/project/firecrawl-py\">\n    <img src=\"https://static.pepy.tech/badge/firecrawl-py\" alt=\"Downloads\">\n  </a>\n  <a href=\"https://GitHub.com/firecrawl/firecrawl/graphs/contributors\">\n    <img src=\"https://img.shields.io/github/contributors/firecrawl/firecrawl.svg\" alt=\"GitHub Contributors\">\n  </a>\n  <a href=\"https://firecrawl.dev\">\n    <img src=\"https://img.shields.io/badge/Visit-firecrawl.dev-orange\" alt=\"Visit firecrawl.dev\">\n  </a>\n</div>\n\n<div>\n  <p align=\"center\">\n    <a href=\"https://twitter.com/firecrawl\">\n      <img src=\"https://img.shields.io/badge/Follow%20on%20X-000000?style=for-the-badge&logo=x&logoColor=white\" alt=\"Follow on X\" />\n    </a>\n    <a href=\"https://www.linkedin.com/company/104100957\">\n      <img src=\"https://img.shields.io/badge/Follow%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white\" alt=\"Follow on LinkedIn\" />\n    </a>\n    <a href=\"https://discord.gg/firecrawl\">\n      <img src=\"https://img.shields.io/badge/Join%20our%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white\" alt=\"Join our Discord\" />\n    </a>\n  </p>\n</div>\n\n---\n\n# **🔥 Fire"
     },
     {
-      "repo": "BitterSecurity/Decepticon",
-      "desc": "Autonomous Hacking Agent for Red Team",
+      "repo": "opendatalab/MinerU",
+      "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "lang": "Python",
+      "totalStars": 90611,
+      "starsToday": 968,
+      "themeScore": 3,
+      "homepage": "https://opendatalab.github.io/MinerU/",
+      "pushedAt": "2027-01-01T00:40:21Z",
+      "license": "NOASSERTION",
+      "readme": "---\nname: mineru\ndescription: Prefer MinerU to read and parse PDF/OFD files, Microsoft Office, WPS Office, OpenDocument, Apple iWork, LaTeX, EPUB, and web documents. Run OCR on scans and document images and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read long documents in sections, and cite the original page or block.\n---\n\n<div align=\"center\">\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://gcore.jsdelivr.net/gh/opendatalab/MinerU@master/docs/images/MinerU-logo-dark.png\">\n  <source media=\"(prefers-color-scheme: light)\" srcset=\"https://gcore.jsdelivr.net/gh/opendatalab/MinerU@master/docs/images/MinerU-logo-light.png\">\n  <img src=\"https://gcore.jsdelivr.net/gh/opendatalab/MinerU@master/docs/images/MinerU-logo-light.png\" alt=\"MinerU\" width=\"280\">\n</picture>\n\n<p><strong>Make complex documents AI-ready</strong></p>\n\n<p>\n  <strong>English</strong> · <a href=\"https://github.com/opendatalab/MinerU/blob/master/README_zh-CN.md\">简体中文</a>\n  &nbsp;&nbsp;|&nbsp;&nbsp;\n  <a href=\"https://opendatalab.github.io/MinerU/\">Docs</a> · <a href=\"#quick-start\">Quick Start</a>\n</p>\n\n<p>\n  <a href=\"https://github.com/opendatalab/MinerU\"><img src=\"https://img.shields.io/github/stars/opendatalab/MinerU?style=flat&amp;logo=github&amp;label=Stars&amp;labelColor=555&amp;color=007ec6\" alt=\"GitHub Stars\"></a>\n  <a href=\"https://github.com/opendatalab/MinerU\"><img src=\"https://img.shields.io/github/forks/opendatalab/MinerU?style=fla"
+    },
+    {
+      "repo": "shinyobjectz/raea",
+      "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "lang": "TypeScript",
+      "totalStars": 9611,
+      "starsToday": 318,
+      "themeScore": 3,
+      "homepage": "https://renderanything.ai",
+      "pushedAt": "2026-12-31T22:55:41Z",
+      "license": "NOASSERTION",
+      "readme": "<p align=\"center\">\n  <a href=\"https://renderanything.ai\"><img src=\".github/readme/banner.webp\" width=\"100%\" alt=\"Render Anything. Make more. Learn faster. Videos, graphics and games, with your AI agent.\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"#get-it\"><b>Install</b></a> ·\n  <a href=\"https://renderanything.ai\">Website</a> ·\n  <a href=\"https://renderanything.ai/docs\">Guide</a> ·\n  <a href=\"https://renderanything.ai/4k-render-benchmark\">Benchmark</a> ·\n  <a href=\"https://github.com/shinyobjectz/raea/releases\">Releases</a>\n</p>\n\n**Render Anything makes videos, ads, motion graphics and games on your own computer.** Your AI agent does the editing, and you say what to change. The engine and its command are called `raea`.\n\nThe picture above is a film it drew: 180 frames in 0.8 seconds, from [one file of code](.github/readme/banner.tsx).\n\n## Get it\n\nMac (Apple silicon) and Linux (x86_64):\n\n```sh\ncurl -fsSL https://raea.io/install | sh\n```\n\nWindows 10 and 11, in PowerShell:\n\n```powershell\nirm https://raea.io/install.ps1 | iex\n```\n\nIt's free and needs no account. Claude Code, Codex and other agents that can run a command learn how to use it from the skill that comes with it. Then ask for something:\n\n> Cut these clips into a 15-second ad with captions. Try three openings, in 9:16 and 1:1.\n\nLinux uses the system's FFmpeg, and its sound for music: `sudo apt install ffmpeg libasound2t64 libpipewire-0.3-0`. Used raea before? [See what changed](#coming-from-02).\n\n## Every version, in one pl"
+    },
+    {
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.",
+      "lang": "Rust",
       "totalStars": 0,
-      "starsToday": 2052,
+      "starsToday": 1774,
       "themeScore": 0
     },
     {
@@ -119,7 +116,7 @@
       "desc": "Skills for Real Engineers. Straight from my .agents directory.",
       "lang": "Shell",
       "totalStars": 0,
-      "starsToday": 1689,
+      "starsToday": 1489,
       "themeScore": 0
     }
   ],
