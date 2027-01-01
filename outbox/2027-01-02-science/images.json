@@ -1,0 +1,42 @@
+[
+  {
+    "file": "cover-photo.jpg",
+    "title": "photo-1652509179522-08ecda58c593",
+    "author": "Ivan Kazlouskij",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/a-close-up-of-a-cars-handle-pJj5_deWzKA"
+  },
+  {
+    "file": "fig1-handle.jpg",
+    "title": "photo-1652509179522-08ecda58c593",
+    "author": "Ivan Kazlouskij",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/a-close-up-of-a-cars-handle-pJj5_deWzKA"
+  },
+  {
+    "file": "fig2-battery.jpg",
+    "title": "photo-1765211003026-f7666ea3a948",
+    "author": "Wesley Tingey",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/close-up-of-a-car-battery-with-wires-connected-E4Oz0TZUDe8"
+  },
+  {
+    "file": "fig3-panel.jpg",
+    "title": "photo-1797682956580-180862688cd7",
+    "author": "Andreas Conrad",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/car-interior-door-panel-with-trim-SqLUNegPYzY"
+  },
+  {
+    "file": "fig4-snow.jpg",
+    "title": "photo-1704716360529-41a8ca2accc2",
+    "author": "Luis Cortés",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/a-car-covered-in-snow-with-a-door-handle-frnpyqg96tE"
+  }
+]

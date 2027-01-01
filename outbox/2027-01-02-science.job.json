@@ -1,0 +1,12 @@
+{
+  "id": "2027-01-02-science",
+  "type": "science",
+  "date": "2027-01-02",
+  "markdown": "2027-01-02-science.md",
+  "target": "science-2027-01-02.md",
+  "title": "车门把手新国标元旦实施：车没电了门怎么开？先找到你车里那根机械拉手",
+  "digest": "按钮开门靠的是12伏小电瓶，不是大电池。讲清新国标改了什么，教你找到机械拉手、确认后排出路、选对破窗器。",
+  "assetsDir": "outbox/2027-01-02-science",
+  "cover": "outbox/2027-01-02-science/cover.jpg",
+  "author": ""
+}

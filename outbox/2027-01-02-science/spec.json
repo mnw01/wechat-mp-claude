@@ -1,0 +1,24 @@
+{
+  "outDir": "outbox/2027-01-02-science",
+  "figures": [],
+  "cover": {
+    "photo": "outbox/2027-01-02-science/cover-photo.jpg",
+    "kicker": "家电与出行 · No.028",
+    "title": [
+      "车没电了",
+      "门怎么开"
+    ],
+    "subtitle": [
+      "车门把手新国标元旦实施",
+      "先找到你车里那根机械拉手"
+    ],
+    "focus": "50% 66%",
+    "zoom": 1,
+    "overlay": "<svg width=\"900\" height=\"383\"><g stroke-linecap=\"round\"><rect x=\"588\" y=\"32\" width=\"116\" height=\"52\" rx=\"9\" fill=\"rgba(24,28,33,.6)\" stroke=\"#fff\" stroke-width=\"3.5\"/><rect x=\"707\" y=\"48\" width=\"8\" height=\"20\" rx=\"3\" fill=\"#fff\"/><rect x=\"596\" y=\"40\" width=\"12\" height=\"36\" rx=\"3\" fill=\"#E2694B\"/><path d=\"M650 88L650 170\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-dasharray=\"3 8\"/><g stroke=\"#E2694B\" stroke-width=\"6.5\"><path d=\"M639 121L661 143M661 121L639 143\"/></g></g></svg>",
+    "square": {
+      "focus": "100% 76%",
+      "zoom": 1,
+      "overlay": "<svg width=\"500\" height=\"500\"><g stroke-linecap=\"round\"><rect x=\"338\" y=\"150\" width=\"116\" height=\"52\" rx=\"9\" fill=\"rgba(24,28,33,.6)\" stroke=\"#fff\" stroke-width=\"3.5\"/><rect x=\"457\" y=\"166\" width=\"8\" height=\"20\" rx=\"3\" fill=\"#fff\"/><rect x=\"346\" y=\"158\" width=\"12\" height=\"36\" rx=\"3\" fill=\"#E2694B\"/><path d=\"M400 206L400 275\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-dasharray=\"3 8\"/><g stroke=\"#E2694B\" stroke-width=\"6.5\"><path d=\"M389 232.5L411 254.5M411 232.5L389 254.5\"/></g></g></svg>"
+    }
+  }
+}
