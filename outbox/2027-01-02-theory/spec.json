@@ -1,0 +1,24 @@
+{
+  "outDir": "outbox/2027-01-02-theory",
+  "figures": [],
+  "cover": {
+    "photo": "outbox/2027-01-02-theory/cover-photo.jpg",
+    "kicker": "社会 · No.027",
+    "title": [
+      "人那么多",
+      "没人帮？"
+    ],
+    "subtitle": [
+      "别喊「谁来帮我」",
+      "要点名一个人"
+    ],
+    "focus": "40% 50%",
+    "zoom": 1.5,
+    "overlay": "<svg width=\"900\" height=\"383\"><ellipse cx=\"478\" cy=\"250\" rx=\"52\" ry=\"15\" fill=\"none\" stroke=\"#C2553A\" stroke-width=\"4\"/><path d=\"M468 92 L470 108 L494 92 Z\" fill=\"#C2553A\"/><rect x=\"420\" y=\"44\" width=\"206\" height=\"50\" rx=\"13\" fill=\"#C2553A\"/><text x=\"523.0\" y=\"78.0\" font-size=\"25\" font-weight=\"bold\" fill=\"#fff\" text-anchor=\"middle\" font-family=\"Noto Sans CJK SC,WenQuanYi Zen Hei,sans-serif\">穿红衣服的这位</text></svg>",
+    "square": {
+      "focus": "52% 0%",
+      "zoom": 1.45,
+      "overlay": "<svg width=\"500\" height=\"500\"><ellipse cx=\"224\" cy=\"414\" rx=\"48\" ry=\"13\" fill=\"none\" stroke=\"#C2553A\" stroke-width=\"4\"/><path d=\"M212 276 L214 294 L236 276 Z\" fill=\"#C2553A\"/><rect x=\"190\" y=\"236\" width=\"186\" height=\"42\" rx=\"12\" fill=\"#C2553A\"/><text x=\"283\" y=\"265\" font-size=\"22\" font-weight=\"bold\" fill=\"#fff\" text-anchor=\"middle\" font-family=\"Noto Sans CJK SC,WenQuanYi Zen Hei,sans-serif\">穿红衣服的这位</text></svg>"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "file": "fig1-stairs.jpg",
+    "title": "photo-1575386134368-1db6bf19f11a",
+    "author": "Dovile Ramoskaite",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/woman-walking-on-stairway-while-holding-luggage-DPgjlapD8pU"
+  },
+  {
+    "file": "fig2-passage.jpg",
+    "title": "photo-1611765871030-fb2fdc660d2e",
+    "author": "Jorge Flores",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/people-walking-on-white-floor-tiles-5MXCspKvj50"
+  },
+  {
+    "file": "fig3-crowd.jpg",
+    "title": "photo-1765468199240-a80d53e0ce15",
+    "author": "Yosuke Ota",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/crowd-of-people-crossing-a-busy-street-intersection-Il4C96qFvPQ"
+  },
+  {
+    "file": "fig4-beach.jpg",
+    "title": "photo-1752993199361-e51d6de1ec41",
+    "author": "Ananda Capeletti",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/beach-essentials-on-a-towel-ready-for-a-relaxing-day-qNHW0i4k7Q4"
+  },
+  {
+    "file": "cover-photo.jpg",
+    "title": "photo-1714939951838-773c02737bbd",
+    "author": "mikael bäckvall",
+    "source": "Unsplash",
+    "license": "Unsplash License",
+    "page": "https://unsplash.com/photos/a-group-of-people-walking-across-a-street-Bue9JLAQFdM"
+  }
+]
