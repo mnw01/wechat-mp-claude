@@ -1,0 +1,141 @@
+{
+  "ok": true,
+  "date": "2027-01-02",
+  "source": "github-trending",
+  "since": "daily",
+  "theme": {
+    "name": "混合精选",
+    "keywords": [
+      "automation",
+      "workflow",
+      "productivity",
+      "content",
+      "tool",
+      "platform",
+      "search",
+      "data",
+      "media"
+    ],
+    "description": "不强卡单一主题，优先挑当天榜单里最值得发、最有实用性的项目，并主动避开近期连续出现的同类 AI 编码助手。"
+  },
+  "excludedCount": 1,
+  "excludedRepos": [
+    "AlexsJones/llmfit"
+  ],
+  "recentRepos": [
+    "arnasdon/wacrm",
+    "magnitudedev/magnitude",
+    "langbot-app/langbot",
+    "nousresearch/hermes-agent",
+    "xtool-org/xtool",
+    "koala73/worldmonitor",
+    "abhinavxd/libredesk",
+    "alexsjones/llmfit"
+  ],
+  "candidates": [
+    {
+      "repo": "hatchet-dev/hatchet",
+      "desc": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "lang": "Go",
+      "totalStars": 9154,
+      "starsToday": 309,
+      "themeScore": 6,
+      "homepage": "https://hatchet.run",
+      "pushedAt": "2027-01-02T00:01:42Z",
+      "license": "MIT",
+      "readme": "<div align=\"center\">\n<a href =\"https://hatchet.run?utm_source=github&utm_campaign=readme\">\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/hatchet_logo_dark.svg\">\n  <img width=\"200\" alt=\"Hatchet Logo\" src=\"./assets/hatchet_logo_light.svg\">\n</picture>\n</a>\n\n### An orchestration engine for background tasks, AI agents, and durable workflows\n\n[![Docs](https://img.shields.io/badge/docs-docs.hatchet.run-3F16E4)](https://docs.hatchet.run) [![License: MIT](https://img.shields.io/badge/License-MIT-purple.svg)](https://opensource.org/licenses/MIT) [![Go Reference](https://pkg.go.dev/badge/github.com/hatchet-dev/hatchet.svg)](https://pkg.go.dev/github.com/hatchet-dev/hatchet) [![NPM Downloads](https://img.shields.io/npm/dm/%40hatchet-dev%2Ftypescript-sdk)](https://www.npmjs.com/package/@hatchet-dev/typescript-sdk)\n\n[![Discord](https://img.shields.io/discord/1088927970518909068?style=social&logo=discord)](https://hatchet.run/discord)\n[![Twitter](https://img.shields.io/twitter/url/https/twitter.com/hatchet-dev.svg?style=social&label=Follow%20%40hatchet-dev)](https://twitter.com/hatchet_dev)\n[![GitHub Repo stars](https://img.shields.io/github/stars/hatchet-dev/hatchet?style=social)](https://github.com/hatchet-dev/hatchet)\n\n  <p align=\"center\">\n    <a href=\"https://cloud.hatchet.run?utm_source=github&utm_medium=readme\">Hatchet Cloud</a>\n    ·\n    <a href=\"https://docs.hatchet.run\">Documentation</a>\n    ·\n    <a href=\"https://hatchet.run\">Website</a>\n    ·\n    <a hr"
+    },
+    {
+      "repo": "LadybirdBrowser/ladybird",
+      "desc": "Truly independent web browser",
+      "lang": "Rust",
+      "totalStars": 73641,
+      "starsToday": 161,
+      "themeScore": 3,
+      "homepage": "https://ladybird.org",
+      "pushedAt": "2027-01-02T01:48:27Z",
+      "license": "BSD-2-Clause",
+      "readme": "# Ladybird\n\n[Ladybird](https://ladybird.org) is a truly independent web browser, using a novel engine based on web standards.\n\n> [!IMPORTANT]\n> Ladybird is alpha software, so some websites won’t work, and it will crash sometimes.\n> When that happens, tell us! You can report a broken site from inside the browser.\n> After a crash, you can read the crash report and decide whether to send it.\n> Our [privacy policy](https://ladybird.org/privacy/) has the details.\n\n## Features\n\nWe aim to build a complete, usable browser for the modern web.\n\nLadybird uses a [multi-process architecture](Documentation/ProcessArchitecture.md) with a main UI process,\nWebContent renderer processes, and helper processes for tasks such as networking, image decoding, compositing and media.\n\nDocuments from different sites run in separate renderer processes, each sandboxed from the rest of the system.\nImage decoding and network connections are done out of process, separately for each site, to be more robust against\nmalicious content.\n\nAt the moment, many core library support components are inherited from SerenityOS:\n\n- LibWeb: Web rendering engine\n- LibJS: JavaScript engine\n- LibWasm: WebAssembly implementation\n- LibCrypto/LibTLS: Cryptography primitives and Transport Layer Security\n- LibHTTP: HTTP/1.1 client\n- LibGfx: 2D Graphics Library, Image Decoding and Rendering\n- LibUnicode: Unicode and locale support\n- LibMedia: Audio and video playback\n- LibCore: Event loop, OS abstraction layer\n- LibIPC: Inter-proce"
+    },
+    {
+      "repo": "google/osv-scanner",
+      "desc": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "lang": "Go",
+      "totalStars": 12660,
+      "starsToday": 144,
+      "themeScore": 3,
+      "homepage": "https://google.github.io/osv-scanner/",
+      "pushedAt": "2027-01-01T21:17:15Z",
+      "license": "Apache-2.0",
+      "readme": "<picture>\n    <source srcset=\"/docs/images/osv-scanner-full-logo-darkmode.svg\"  media=\"(prefers-color-scheme: dark)\">\n    <!-- markdown-link-check-disable-next-line -->\n    <img src=\"/docs/images/osv-scanner-full-logo-lightmode.svg\">\n</picture>\n\n---\n\n[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/google/osv-scanner/badge)](https://scorecard.dev/viewer/?uri=github.com/google/osv-scanner)\n[![Checks](https://img.shields.io/github/actions/workflow/status/google/osv-scanner/checks.yml?branch=main&label=checks&logo=go&logoColor=white)](https://github.com/google/osv-scanner/actions/workflows/checks.yml)\n[![codecov](https://codecov.io/gh/google/osv-scanner/graph/badge.svg?token=C8IDVX9LP5)](https://codecov.io/gh/google/osv-scanner)\n[![SLSA 3](https://slsa.dev/images/gh-badge-level3.svg)](https://slsa.dev)\n[![GitHub Release](https://img.shields.io/github/v/release/google/osv-scanner)](https://github.com/google/osv-scanner/releases)\n\nUse OSV-Scanner to find existing vulnerabilities affecting your project's dependencies.\nOSV-Scanner provides an officially supported frontend to the [OSV database](https://osv.dev/) and CLI interface to [OSV-Scalibr](https://github.com/google/osv-scalibr) that connects a project’s list of dependencies with the vulnerabilities that affect them.\n\nOSV-Scanner supports a wide range of project types, package managers and features, including but not limited to:\n\n- **Languages:** C/C++, Dart, Elixir, Go, Java, Javascript, PHP, Python"
+    },
+    {
+      "repo": "t8y2/motty",
+      "desc": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "lang": "Go",
+      "totalStars": 6945,
+      "starsToday": 124,
+      "themeScore": 3,
+      "homepage": "https://motty.page",
+      "pushedAt": "2027-01-01T15:49:42Z",
+      "license": "Apache-2.0",
+      "readme": "<div align=\"center\">\n  <p>English | <a href=\"README.zh-CN.md\">简体中文</a> | <a href=\"README.ja.md\">日本語</a> | <a href=\"README.ru.md\">Русский</a></p>\n\n  <p>\n    <a href=\"https://qm.qq.com/cgi-bin/qm/qr?k=&group_code=1131573299\"><img src=\"assets/badge-qq.svg\" alt=\"QQ 群 1131573299\" /></a>\n    <a href=\"https://docs.qq.com/doc/DVXBGYnFFdm9UWkVP\"><img src=\"assets/badge-wechat.svg\" alt=\"微信群\" /></a>\n    <a href=\"https://discord.gg/6s5tn9H4p2\"><img src=\"assets/badge-discord.svg\" alt=\"Discord\" /></a>\n    <a href=\"https://linux.do/t/topic/3086528/1\"><img src=\"assets/badge-linuxdo.svg\" alt=\"LINUX DO Community\" /></a>\n    <a href=\"https://hub.docker.com/r/t8y2/motty-web\"><img src=\"assets/badge-docker.svg\" alt=\"Docker Hub: t8y2/motty-web\" /></a>\n  </p>\n\n  <p>\n    <a href=\"https://hellogithub.com/repository/t8y2/motty\" target=\"_blank\"><img src=\"https://api.hellogithub.com/v1/widgets/recommend.svg?rid=fbc1633f6fa949a5bd4e360f16e2bb68&amp;claim_uid=p0UjnC1TLtyvWSx&amp;theme=neutral\" alt=\"Featured｜HelloGitHub\" width=\"250\" height=\"54\" /></a>\n    <a href=\"https://trendshift.io/repositories/324140?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-324140\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/324140/daily?language=Go\" alt=\"t8y2%2Fmotty | Trendshift\" width=\"250\" height=\"55\" /></a>\n    <a href=\"https://atomgit.com/t8y2/motty\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://atomgit.com/t8y2/"
+    },
+    {
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.",
+      "lang": "Rust",
+      "totalStars": 9670,
+      "starsToday": 1564,
+      "themeScore": 0,
+      "homepage": "https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html",
+      "pushedAt": "2027-01-01T20:25:42Z",
+      "license": "GPL-2.0",
+      "readme": "# nv-uefi-unlocker 之 老黄刀法回退器  · [常见问题 FAQ](docs/faq.md) · [文档导航](docs/README.md) · [Wiki](https://github.com/physicsdolphin/nv-uefi-unlocker/wiki)\n\n## UPDATE:2026/12/31 UTC+8 GTX 1650（TU106 版 `1f0a`）解锁成满血 TU106：14→36 SM（CUDA 核心 +157%）、7→18 TPC、3/3 GPC；Tensor / RT 阵列随 SM 全部恢复，Tensor 路径从死到活（HMMA 0.79→45.41/61.43 TFLOPS；Cyberpunk DLSS/RT ×1.39–3.54）——GTX 变 RTX！（[#449](https://github.com/physicsdolphin/nv-uefi-unlocker/issues/449)）\n## UPDATE:2026/12/29 UTC+8 开核大赛，今天起正式开赛！（16/20/40全系支持，赶快抽奖吧）\n\n## UPDATE:2026/11/12 UTC+8 不是哥们，怎么给老黄职位也回退了？？！！\n## UPDATE:2026/11/24 UTC+8 原来给老黄写0x88888888就离职了，写0x00000000就复职了\n\n[中文](README.md) | [English](README.en.md) | [Türkçe](README.tr.md) | [Русский](README.ru.md)\n\n**被阉割核心单元的 GeForce 正以半速跑 AI——这个工具在驱动加载前把它修复。**\n\n## **[“震惊！老黄刀法还能被回退？？？”](https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html)**\n\n> 新用户走 [Wiki 导航](https://github.com/physicsdolphin/nv-uefi-unlocker/wiki) 进来：安装、按型号查卡（[GPU-Lookup](https://github.com/physicsdolphin/nv-uefi-unlocker/wiki/GPU-Lookup)）、排障与术语都在那。\n\n[![version](https://img.shields.io/badge/version-2.3.0--rc8-brightgreen)](https://github.com/physicsdolphin/nv-uefi-unlocker/releases/tag/v2.3.0-rc8)\n[![GeForce](https://img.shields.io/badge/GeForce-GTX%2016%20%7C%20RTX%2020%2F30%2F40-green)](docs/compatibility.md)\n[![platform](https://img.shields.io/badge/platform-UEFI%20%E9%A2%84%E9%A9%B1%E5%8A%A8%20%7C%20Win%20%2F%20Linux%20%2F%20Hackintosh-blue)](docs/faq.md)\n[![license](https://img.shields.io/badge/license-G"
+    },
+    {
+      "repo": "mattpocock/skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "lang": "Shell",
+      "totalStars": 364907,
+      "starsToday": 1051,
+      "themeScore": 0,
+      "homepage": "https://aihero.dev/skills",
+      "pushedAt": "2026-12-28T16:13:44Z",
+      "license": "MIT",
+      "readme": "<p>\n  <a href=\"https://www.aihero.dev/s/skills-newsletter\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skills-repo-dark_2x.png\">\n      <source media=\"(prefers-color-scheme: light)\" srcset=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png\">\n      <img alt=\"Skills\" src=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png\" width=\"369\">\n    </picture>\n  </a>\n</p>\n\n# Skills For Real Engineers\n\n[![skills.sh](https://skills.sh/b/mattpocock/skills)](https://skills.sh/mattpocock/skills)\n\nMy agent skills that I use every day to do real engineering - not vibe coding.\n\nDeveloping real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve.\n\nThese skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy.\n\nIf you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter:\n\n[Sign Up To The Newsletter](https://www.aihero.dev/s/skills-newsletter)\n\n## Installation (30-second setup)\n\nA plugin updates itself. [skills.sh](https://skills.sh/mattpocock/skills) copies editable files into your "
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "lang": "TypeScript",
+      "totalStars": 0,
+      "starsToday": 909,
+      "themeScore": 0
+    },
+    {
+      "repo": "soxoj/maigret",
+      "desc": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "lang": "Python",
+      "totalStars": 0,
+      "starsToday": 684,
+      "themeScore": 0
+    }
+  ],
+  "recentTitles": [
+    "六个人聚餐 AA，为什么总会越点越多？「搭便车」：多点一道菜，你只付六分之一",
+    "冬天的毛衣怎么拍不臃肿：5 张示范看收腰、领口和机位",
+    "网易云年度报告刷屏：给孩子放了几天儿歌，App 怎么就认定你爱听",
+    "冬天一开门就「啪」一下？先拿手掌贴墙，别伸手指：静电疼不疼，看它从哪儿走",
+    "斜肩、一字肩怎么拍才不别扭：6 张示范看领口、头发和手",
+    "微软承认 Win11 搜索要大修：同一个文件，为什么这边一秒找到，那边要等八分钟",
+    "排队总是隔壁更快？三条队里，你本来就有三分之二的机会站错"
+  ],
+  "recentOpenings": [
+    "weekly-2026-12-13.md: 这一期挑的四篇文章，主题各不相同：一篇测评给工具调用把关的小模型，一篇是做了一年 coding agent 的复盘，一篇是 GitHub 让 Agent 每天审计其他 Agent 的运行记录，还有一份专挑 AI 生成界面毛病的清单。但放在一起读，结论出奇一致：**Agent 干活的那一环越来越强，真正拉开差距的是「谁来检查它」那一环。** 而且检查这件事本身也有门道。守卫模型会漏、会误杀、会给出自",
+    "theory-2026-12-31.md: <!-- category: 数学 · 概率与统计 | no: 023 | minutes: 8 --> 元旦前后去超市，结账口开了三个，队伍看着一样长。你挑了中间那条，站定，然后眼看着左边那条一个接一个往前走。",
+    "theory-2026-12-30.md: <!-- category: 物理 · 身边的力热声光 | no: 021 | minutes: 7 --> 走到门口，手刚伸向门把手，「啪」。手指一缩，下一次再开门，人就有点犹豫了。",
+    "theory-2026-12-29.md: <!-- category: 经济 · 博弈与价格 | no: 019 | minutes: 7 --> 年底约饭，六个人坐下来，有人先说一句：「今天 AA 啊，别客气。」",
+    "theory-2026-12-28.md: <!-- category: 心理 · 判断与决策 | no: 017 | minutes: 7 --> 元旦前的周末，你盘算得好好的：上午收衣柜，下午擦窗拖地，晚上还能出去吃顿饭。"
+  ]
+}
